@@ -108,7 +108,7 @@ def page(fname, title, desc, body, page_id, scripts=("app.js",)):
         f'<li><a href="{h}"{" class=\"nav-join\"" if h == "join.html" else ""}{" aria-current=\"page\"" if h == fname else ""}>{t}</a></li>'
         for h, t in NAV)
     full_title = "Kaslin Lab · University of Turku" if fname == "index.html" else f"{title} · Kaslin Lab"
-    js = "".join(f'<script src="assets/js/{s}?v=202612101745" defer></script>' for s in ("config.js", "i18n.js") + tuple(scripts))
+    js = "".join(f'<script src="assets/js/{s}?v=202612101749" defer></script>' for s in ("config.js", "i18n.js") + tuple(scripts))
     url = SITE if fname == "index.html" else SITE + fname
     ld = JSONLD if fname == "index.html" else ""
     return f'''<!DOCTYPE html>
@@ -133,7 +133,7 @@ def page(fname, title, desc, body, page_id, scripts=("app.js",)):
 <meta name="theme-color" content="#0f2e4d">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/familjengrotesk-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/site.css?v=202612101745">
+<link rel="stylesheet" href="assets/css/site.css?v=202612101749">
 <script>(function(d){{d.classList.add("js");try{{var l=new URLSearchParams(location.search).get("lang")||localStorage.getItem("kaslinlab-lang");if(l==="fi"||l==="sv"){{d.classList.add("i18n-wait");setTimeout(function(){{d.classList.remove("i18n-wait")}},1500)}}}}catch(e){{}}}})(document.documentElement)</script>
 {js}
 {ld}
@@ -157,7 +157,7 @@ def page(fname, title, desc, body, page_id, scripts=("app.js",)):
       <div>
         <h2>Kaslin Lab</h2>
         <address data-address>Institute of Biomedicine<br>University of Turku<br>Turku, Finland</address>
-        <p class="footer-links"><a data-email href="join.html">Get in touch</a> <a href="join.html#find-us">Map and directions</a> <a href="feed.xml">News feed (RSS)</a></p>
+        <p class="footer-links"><a data-email href="join.html">Get in touch</a> <a href="join.html#find-us">Map and directions</a> <a href="news.html#follow">Follow our news</a></p>
       </div>
       <div>
         <h2>Explore</h2>
@@ -354,7 +354,7 @@ news = f'''
 <section class="masthead">
   <div class="wrap">
     <h1>News and lab life</h1>
-    <p>Papers, people, prizes and everyday moments from the lab. <a class="rss-link" href="feed.xml">Follow with RSS</a></p>
+    <p>Papers, people, prizes and everyday moments from the lab. <a class="rss-link" href="#follow">Follow our news</a></p>
   </div>
   {fish_mark("#f6cf72")}
 </section>
@@ -362,6 +362,19 @@ news = f'''
   <div class="wrap">
     <h2 class="visually-hidden">All news</h2>
     <ul class="news news-archive" data-news data-limit="999"></ul>
+  </div>
+</section>
+<section class="section section-water" id="follow">
+  <div class="wrap follow">
+    <div>
+      <h2>Follow our news</h2>
+      <p>Get new posts automatically in a news reader app such as Feedly, Inoreader or NetNewsWire. Copy the address below and add it in the app as a new feed.</p>
+    </div>
+    <div class="follow-box">
+      <code translate="no">https://kaslinlab.github.io/feed.xml</code>
+      <button class="btn btn-ink" type="button" data-copy-feed>Copy feed address</button>
+      <p class="status-msg" data-feed-status aria-live="polite"></p>
+    </div>
   </div>
 </section>
 '''

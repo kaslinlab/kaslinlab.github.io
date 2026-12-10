@@ -317,7 +317,11 @@ window.I18N_DICT = {
   "lab retreat": "laboratorion virkistyspäivä",
   "Paper list": "Julkaisuluettelo",
   "No upcoming events right now. Check back soon.": "Ei tulevia tapahtumia juuri nyt. Katso myöhemmin uudelleen.",
-  "Map: Medisiina A–C, University of Turku": "Kartta: Medisiina A–C, Turun yliopisto"
+  "Map: Medisiina A–C, University of Turku": "Kartta: Medisiina A–C, Turun yliopisto",
+  "Follow our news": "Seuraa uutisiamme",
+  "Get new posts automatically in a news reader app such as Feedly, Inoreader or NetNewsWire. Copy the address below and add it in the app as a new feed.": "Saat uudet julkaisut automaattisesti uutistenlukusovellukseen, kuten Feedlyyn, Inoreaderiin tai NetNewsWireen. Kopioi alla oleva osoite ja lisää se sovellukseen uutena syötteenä.",
+  "Copy feed address": "Kopioi syötteen osoite",
+  "Copied. Paste it into your news reader.": "Kopioitu. Liitä se uutistenlukijaasi."
  },
  "sv": {
   "Skip to content": "Hoppa till innehållet",
@@ -633,6 +637,10 @@ window.I18N_DICT = {
   "lab retreat": "labbets internat",
   "Paper list": "Publikationslista",
   "No upcoming events right now. Check back soon.": "Inga kommande evenemang just nu. Titta in senare.",
-  "Map: Medisiina A–C, University of Turku": "Karta: Medisiina A–C, Åbo universitet"
+  "Map: Medisiina A–C, University of Turku": "Karta: Medisiina A–C, Åbo universitet",
+  "Follow our news": "Följ våra nyheter",
+  "Get new posts automatically in a news reader app such as Feedly, Inoreader or NetNewsWire. Copy the address below and add it in the app as a new feed.": "Få nya inlägg automatiskt i en nyhetsläsare som Feedly, Inoreader eller NetNewsWire. Kopiera adressen nedan och lägg till den i appen som ett nytt flöde.",
+  "Copy feed address": "Kopiera flödesadressen",
+  "Copied. Paste it into your news reader.": "Kopierat. Klistra in den i din nyhetsläsare."
  }
 };

@@ -219,7 +219,10 @@
       } catch (e) { failed(news, "news"); }
     }
   }
-  const news = renderNews;
+  async function news() {
+    $("[data-copy-feed]")?.addEventListener("click", () => copy("https://kaslinlab.github.io/feed.xml", $("[data-feed-status]"), "Copied. Paste it into your news reader."));
+    await renderNews();
+  }
 
   function newsItem(n) {
     const [y, m] = String(n.date).split("-");

@@ -20,9 +20,9 @@
 <meta name="theme-color" content="#0f2e4d">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/familjengrotesk-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/site.css?v=202612101745">
+<link rel="stylesheet" href="assets/css/site.css?v=202612101749">
 <script>(function(d){d.classList.add("js");try{var l=new URLSearchParams(location.search).get("lang")||localStorage.getItem("kaslinlab-lang");if(l==="fi"||l==="sv"){d.classList.add("i18n-wait");setTimeout(function(){d.classList.remove("i18n-wait")},1500)}}catch(e){}})(document.documentElement)</script>
-<script src="assets/js/config.js?v=202612101745" defer></script><script src="assets/js/i18n.js?v=202612101745" defer></script><script src="assets/js/app.js?v=202612101745" defer></script>
+<script src="assets/js/config.js?v=202612101749" defer></script><script src="assets/js/i18n.js?v=202612101749" defer></script><script src="assets/js/app.js?v=202612101749" defer></script>
 
 </head>
 <body data-page="news">
@@ -40,7 +40,7 @@
 <section class="masthead">
   <div class="wrap">
     <h1>News and lab life</h1>
-    <p>Papers, people, prizes and everyday moments from the lab. <a class="rss-link" href="feed.xml">Follow with RSS</a></p>
+    <p>Papers, people, prizes and everyday moments from the lab. <a class="rss-link" href="#follow">Follow our news</a></p>
   </div>
   <svg class="cut" viewBox="30 60 920 370" aria-hidden="true"><path d="M792,232 C830,200 880,150 940,118 C922,180 914,224 930,250 C914,276 922,320 942,384 C884,352 830,304 792,270Z" fill="#f6cf72"/><path d="M520,128 C548,80 620,66 668,74 C656,104 662,140 672,166 C620,150 566,136 520,128Z" fill="#f6cf72"/><path d="M520,368 C560,410 630,424 690,418 C672,390 664,360 666,330 C618,350 566,362 520,368Z" fill="#f6cf72"/><path d="M440,368 C456,398 486,414 516,414 C504,392 492,376 480,364Z" fill="#f6cf72"/><path d="M40,250 C52,180 140,128 290,118 C450,108 600,140 720,196 C750,208 776,218 800,226 L800,274 C776,282 750,292 720,304 C600,356 450,384 290,376 C140,368 52,320 40,250Z" fill="#f6cf72"/><path d="M250,318 C266,360 312,392 360,398 C348,366 326,336 302,318Z" fill="#f6cf72"/></svg>
 </section>
@@ -48,6 +48,19 @@
   <div class="wrap">
     <h2 class="visually-hidden">All news</h2>
     <ul class="news news-archive" data-news data-limit="999"></ul>
+  </div>
+</section>
+<section class="section section-water" id="follow">
+  <div class="wrap follow">
+    <div>
+      <h2>Follow our news</h2>
+      <p>Get new posts automatically in a news reader app such as Feedly, Inoreader or NetNewsWire. Copy the address below and add it in the app as a new feed.</p>
+    </div>
+    <div class="follow-box">
+      <code translate="no">https://kaslinlab.github.io/feed.xml</code>
+      <button class="btn btn-ink" type="button" data-copy-feed>Copy feed address</button>
+      <p class="status-msg" data-feed-status aria-live="polite"></p>
+    </div>
   </div>
 </section>
 
@@ -58,7 +71,7 @@
       <div>
         <h2>Kaslin Lab</h2>
         <address data-address>Institute of Biomedicine<br>University of Turku<br>Turku, Finland</address>
-        <p class="footer-links"><a data-email href="join.html">Get in touch</a> <a href="join.html#find-us">Map and directions</a> <a href="feed.xml">News feed (RSS)</a></p>
+        <p class="footer-links"><a data-email href="join.html">Get in touch</a> <a href="join.html#find-us">Map and directions</a> <a href="news.html#follow">Follow our news</a></p>
       </div>
       <div>
         <h2>Explore</h2>
