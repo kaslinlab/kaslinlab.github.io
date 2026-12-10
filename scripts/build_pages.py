@@ -117,7 +117,7 @@ def page(fname, title, desc, body, page_id, scripts=("app.js",)):
         f'<li><a href="{h}"{" class=\"nav-join\"" if h == "join.html" else ""}{" aria-current=\"page\"" if h == fname else ""}>{t}</a></li>'
         for h, t in NAV)
     full_title = "Kaslin Lab · University of Turku" if fname == "index.html" else f"{title} · Kaslin Lab"
-    js = "".join(f'<script src="assets/js/{s}?v=202612101817" defer></script>' for s in ("config.js", "i18n.js") + tuple(scripts))
+    js = "".join(f'<script src="assets/js/{s}?v=202612101824" defer></script>' for s in ("config.js", "i18n.js") + tuple(scripts))
     url = SITE if fname == "index.html" else SITE + fname
     ld = JSONLD if fname == "index.html" else ""
     return f'''<!DOCTYPE html>
@@ -142,7 +142,7 @@ def page(fname, title, desc, body, page_id, scripts=("app.js",)):
 <meta name="theme-color" content="#0f2e4d">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/familjengrotesk-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/site.css?v=202612101817">
+<link rel="stylesheet" href="assets/css/site.css?v=202612101824">
 <script>(function(d){{d.classList.add("js");try{{var l=new URLSearchParams(location.search).get("lang")||localStorage.getItem("kaslinlab-lang");if(l==="fi"||l==="sv"){{d.classList.add("i18n-wait");setTimeout(function(){{d.classList.remove("i18n-wait")}},1500)}}}}catch(e){{}}}})(document.documentElement)</script>
 {js}
 {ld}

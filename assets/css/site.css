@@ -538,3 +538,18 @@ p { margin: 0 0 1em; text-wrap: pretty; }
   .theme-block .shape[data-shape="shark"], .theme-block .shape[data-shape="spinalcord"], .theme-block .shape[data-shape="fish"] { width: 100%; max-width: 26rem; }
   .theme-block h2 { margin-top: .8rem; }
 }
+/* research shapes: icon-sized, next to the title */
+.theme-block .shape { width: 9rem; aspect-ratio: auto; height: auto; max-height: 9rem; }
+.theme-block .shape[data-shape="shark"], .theme-block .shape[data-shape="spinalcord"], .theme-block .shape[data-shape="fish"] { width: 15rem; max-width: 100%; max-height: none; }
+@media (max-width: 800px) {
+  .theme-block > div:first-child { display: flex; align-items: center; gap: 1rem; }
+  .theme-block .shape { width: 4.5rem; max-height: 4.5rem; flex: none; }
+  .theme-block .shape[data-shape="shark"], .theme-block .shape[data-shape="spinalcord"], .theme-block .shape[data-shape="fish"] { width: 7rem; }
+  .theme-block h2 { margin: 0; font-size: var(--step-2); }
+}
+@media (max-width: 760px) {
+  .masthead .cut { width: min(42vw, 11rem); margin: 0 var(--gutter) 2.6rem auto; }
+  .masthead svg.cut[viewBox^="0 20"] { width: min(52vw, 13rem); }
+  .masthead svg.cut[viewBox^="86"], .masthead svg.cut[viewBox^="212"] { width: min(28vw, 7rem); }
+}
+@media (min-width: 801px) { .theme-block > div:first-child { position: sticky; top: 2rem; align-self: start; } }
