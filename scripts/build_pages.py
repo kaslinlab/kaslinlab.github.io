@@ -80,18 +80,27 @@ def fish_svg():
     o.append('</g></svg>')
     return "".join(o)
 
+SPRITE = ('<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>'
+  '<linearGradient id="g-shade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".34"/><stop offset=".38" stop-color="#fff" stop-opacity="0"/><stop offset=".62" stop-color="#0b2440" stop-opacity="0"/><stop offset="1" stop-color="#0b2440" stop-opacity=".4"/></linearGradient>'
+  '<linearGradient id="g-finshade" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#0b2440" stop-opacity=".32"/></linearGradient>'
+  '<radialGradient id="g-blob" cx=".38" cy=".32" r=".78"><stop offset="0" stop-color="#fff" stop-opacity=".34"/><stop offset=".42" stop-color="#fff" stop-opacity="0"/><stop offset=".78" stop-color="#0b2440" stop-opacity=".06"/><stop offset="1" stop-color="#0b2440" stop-opacity=".34"/></radialGradient>'
+  '</defs></svg>')
+
+def shaded(d, fill, grad="g-shade"):
+    return f'<path d="{d}" fill="{fill}"/><path d="{d}" fill="url(#{grad})"/>'
+
 def fish_mark(fill, cls="cut", stripes_on=True):
-    body = "".join(f'<path d="{FISH[k]}" fill="{fill}"/>' for k in ("tail", "dorsal", "anal", "pelvic", "body", "pectoral"))
+    body = "".join(shaded(FISH[k], fill, "g-finshade") for k in ("tail", "dorsal", "anal", "pelvic")) + shaded(FISH["body"], fill) + shaded(FISH["pectoral"], fill, "g-finshade")
     return f'<svg class="{cls}" viewBox="30 60 920 370" aria-hidden="true">{body}</svg>'
 
 def shark_mark(fill, cls="cut"):
-    return f'<svg class="{cls}" viewBox="0 20 640 210" aria-hidden="true"><path d="{SHARK}" fill="{fill}"/></svg>'
+    return f'<svg class="{cls}" viewBox="0 20 640 210" aria-hidden="true">{shaded(SHARK, fill)}</svg>'
 
 def cut(region, cls="cut", viewbox=None):
     vb = {"telencephalon": "86 132 170 170", "tectum": "212 70 250 200", "cerebellum": "390 60 145 160", "hypothalamus": "228 248 150 104"}[region]
-    return f'<svg class="{cls}" viewBox="{vb}" aria-hidden="true">{shape(region)}</svg>'
+    return f'<svg class="{cls}" viewBox="{vb}" aria-hidden="true">{shape(region)}{shape(region).replace(f'fill="{FILL[region]}"', 'fill="url(#g-blob)"')}</svg>'
 
-LOGO = ('<svg viewBox="30 60 920 370" aria-hidden="true"><defs><clipPath id="logoclip"><path d="' + FISH["body"] + '"/><path d="' + FISH["tail"] + '"/></clipPath></defs>' + "".join(f'<path d="{FISH[k]}" fill="{GOLD}"/>' for k in ("tail", "dorsal", "anal", "body")) + '<g clip-path="url(#logoclip)"><path d="M200,190 C500,184 760,194 960,190 M200,262 C500,256 760,266 960,262 M200,334 C500,328 760,338 960,334" stroke="#3f82bf" stroke-width="30" fill="none"/></g><circle cx="94" cy="246" r="22" fill="#0b2440"/></svg>')
+LOGO = ('<svg viewBox="30 60 920 370" aria-hidden="true"><defs><linearGradient id="g-logo" x1="0" y1="0" x2="0" y2="1"><stop offset=".2" stop-color="#fff" stop-opacity=".4"/><stop offset=".45" stop-color="#fff" stop-opacity="0"/><stop offset=".6" stop-color="#0b2440" stop-opacity="0"/><stop offset=".85" stop-color="#0b2440" stop-opacity=".45"/></linearGradient><clipPath id="logoclip"><path d="' + FISH["body"] + '"/><path d="' + FISH["tail"] + '"/></clipPath></defs>' + "".join(f'<path d="{FISH[k]}" fill="{GOLD}"/>' for k in ("tail", "dorsal", "anal", "body")) + '<g clip-path="url(#logoclip)"><path d="M200,190 C500,184 760,194 960,190 M200,262 C500,256 760,266 960,262 M200,334 C500,328 760,338 960,334" stroke="#3f82bf" stroke-width="30" fill="none"/><rect x="30" y="60" width="920" height="370" fill="url(#g-logo)"/></g><circle cx="94" cy="246" r="22" fill="#0b2440"/></svg>')
 
 NAV = [("index.html", "Home"), ("research.html", "Research"), ("team.html", "Team"), ("publications.html", "Publications"), ("gallery.html", "Gallery"), ("join.html", "Join us")]
 
@@ -108,7 +117,7 @@ def page(fname, title, desc, body, page_id, scripts=("app.js",)):
         f'<li><a href="{h}"{" class=\"nav-join\"" if h == "join.html" else ""}{" aria-current=\"page\"" if h == fname else ""}>{t}</a></li>'
         for h, t in NAV)
     full_title = "Kaslin Lab · University of Turku" if fname == "index.html" else f"{title} · Kaslin Lab"
-    js = "".join(f'<script src="assets/js/{s}?v=202612101800" defer></script>' for s in ("config.js", "i18n.js") + tuple(scripts))
+    js = "".join(f'<script src="assets/js/{s}?v=202612101805" defer></script>' for s in ("config.js", "i18n.js") + tuple(scripts))
     url = SITE if fname == "index.html" else SITE + fname
     ld = JSONLD if fname == "index.html" else ""
     return f'''<!DOCTYPE html>
@@ -133,12 +142,13 @@ def page(fname, title, desc, body, page_id, scripts=("app.js",)):
 <meta name="theme-color" content="#0f2e4d">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/familjengrotesk-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/site.css?v=202612101800">
+<link rel="stylesheet" href="assets/css/site.css?v=202612101805">
 <script>(function(d){{d.classList.add("js");try{{var l=new URLSearchParams(location.search).get("lang")||localStorage.getItem("kaslinlab-lang");if(l==="fi"||l==="sv"){{d.classList.add("i18n-wait");setTimeout(function(){{d.classList.remove("i18n-wait")}},1500)}}}}catch(e){{}}}})(document.documentElement)</script>
 {js}
 {ld}
 </head>
 <body data-page="{page_id}">
+{SPRITE}
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap">

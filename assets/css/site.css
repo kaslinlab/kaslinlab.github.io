@@ -516,3 +516,4 @@ p { margin: 0 0 1em; text-wrap: pretty; }
 .masthead:hover .cut { transform: translateX(-14px) rotate(-2deg); }
 @media (hover: hover) { .theme-block .shape { cursor: default; } }
 @media (prefers-reduced-motion: reduce) { .theme .dot, .theme-block .shape, .masthead .cut { transition: none; transform: none !important; } }
+.brand svg { filter: drop-shadow(0 2px 2px rgba(0, 0, 0, .35)); }

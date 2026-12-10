@@ -244,7 +244,8 @@
   };
   const regionShape = (r, fill, cls) => {
     const s = SHAPES[r] || SHAPES.fish;
-    return `<svg class="${cls}" viewBox="${s[0]}" aria-hidden="true"><path d="${s[1]}" fill="${fill}"/></svg>`;
+    const grad = r === "shark" || r === "spinalcord" || !SHAPES[r] ? "g-shade" : "g-blob";
+    return `<svg class="${cls}" viewBox="${s[0]}" aria-hidden="true"><path d="${s[1]}" fill="${fill}"/><path d="${s[1]}" fill="url(#${grad})"/></svg>`;
   };
 
   /* ---------- research ---------- */
