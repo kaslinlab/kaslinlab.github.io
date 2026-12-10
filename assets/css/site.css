@@ -517,3 +517,24 @@ p { margin: 0 0 1em; text-wrap: pretty; }
 @media (hover: hover) { .theme-block .shape { cursor: default; } }
 @media (prefers-reduced-motion: reduce) { .theme .dot, .theme-block .shape, .masthead .cut { transition: none; transform: none !important; } }
 .brand svg { filter: drop-shadow(0 2px 2px rgba(0, 0, 0, .35)); }
+/* ---------- mobile fixes: footer, page-header cut-outs, research shapes ---------- */
+@media (max-width: 760px) {
+  .site-footer { padding-block: 2.5rem 1.5rem; }
+  .footer-grid { grid-template-columns: 1fr 1fr; gap: 1.6rem 1.2rem; }
+  .footer-grid > div:first-child { grid-column: 1 / -1; }
+  .footer-grid address { line-height: 1.45; font-size: .9rem; }
+  .footer-grid h2 { margin-bottom: .5rem; }
+  .footer-grid ul { gap: .3rem; }
+  .footer-links { flex-direction: row; flex-wrap: wrap; gap: .4rem 1.2rem; margin-top: .8rem; }
+  .footer-bottom { margin-top: 1.6rem; flex-direction: column; gap: .3rem; }
+
+  .masthead .wrap { padding-bottom: 0; }
+  .masthead .cut { position: relative; display: block; right: auto; top: auto; bottom: auto; translate: none; z-index: 2;
+    width: min(64vw, 18rem); margin: .5rem var(--gutter) 3.2rem auto; opacity: 1; }
+  .masthead svg.cut[viewBox^="86"], .masthead svg.cut[viewBox^="212"] { width: min(40vw, 11rem); }
+
+  .theme-block { padding-block: 2.5rem; gap: 1.2rem; }
+  .theme-block .shape { width: min(56vw, 15rem); aspect-ratio: auto; height: auto; }
+  .theme-block .shape[data-shape="shark"], .theme-block .shape[data-shape="spinalcord"], .theme-block .shape[data-shape="fish"] { width: 100%; max-width: 26rem; }
+  .theme-block h2 { margin-top: .8rem; }
+}
