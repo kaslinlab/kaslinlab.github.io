@@ -321,7 +321,8 @@ window.I18N_DICT = {
   "Follow our news": "Seuraa uutisiamme",
   "Get new posts automatically in a news reader app such as Feedly, Inoreader or NetNewsWire. Copy the address below and add it in the app as a new feed.": "Saat uudet julkaisut automaattisesti uutistenlukusovellukseen, kuten Feedlyyn, Inoreaderiin tai NetNewsWireen. Kopioi alla oleva osoite ja lisää se sovellukseen uutena syötteenä.",
   "Copy feed address": "Kopioi syötteen osoite",
-  "Copied. Paste it into your news reader.": "Kopioitu. Liitä se uutistenlukijaasi."
+  "Copied. Paste it into your news reader.": "Kopioitu. Liitä se uutistenlukijaasi.",
+  "Bioinformatics across the lab: transcriptomics and single-cell analysis with Christel, Ehsan and Ajai on regeneration, RNA signalling and shark evolution.": "Bioinformatiikkaa koko laboratoriolle: transkriptomiikkaa ja yksisoluanalyysiä Christelin, Ehsanin ja Ajain kanssa uudistumisen, RNA-signaloinnin ja haiden evoluution hankkeissa."
  },
  "sv": {
   "Skip to content": "Hoppa till innehållet",
@@ -641,6 +642,7 @@ window.I18N_DICT = {
   "Follow our news": "Följ våra nyheter",
   "Get new posts automatically in a news reader app such as Feedly, Inoreader or NetNewsWire. Copy the address below and add it in the app as a new feed.": "Få nya inlägg automatiskt i en nyhetsläsare som Feedly, Inoreader eller NetNewsWire. Kopiera adressen nedan och lägg till den i appen som ett nytt flöde.",
   "Copy feed address": "Kopiera flödesadressen",
-  "Copied. Paste it into your news reader.": "Kopierat. Klistra in den i din nyhetsläsare."
+  "Copied. Paste it into your news reader.": "Kopierat. Klistra in den i din nyhetsläsare.",
+  "Bioinformatics across the lab: transcriptomics and single-cell analysis with Christel, Ehsan and Ajai on regeneration, RNA signalling and shark evolution.": "Bioinformatik i hela labbet: transkriptomik och encellsanalys tillsammans med Christel, Ehsan och Ajai inom regeneration, RNA-signalering och hajarnas evolution."
  }
 };

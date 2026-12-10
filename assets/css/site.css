@@ -509,3 +509,10 @@ p { margin: 0 0 1em; text-wrap: pretty; }
 /* paper depth for the smaller cut-outs, matching the hero fish */
 .theme .dot, .theme-block svg { filter: drop-shadow(0 4px 4px rgba(15, 46, 77, .28)); }
 .masthead .cut { filter: drop-shadow(0 12px 14px rgba(3, 11, 22, .45)); }
+/* cut-outs lift and tilt a little under the mouse */
+.theme .dot, .theme-block .shape, .masthead .cut { transition: transform .6s var(--ease), filter .6s var(--ease); transform-origin: 50% 60%; }
+.theme:hover .dot, .theme:focus-visible .dot { transform: translateY(-5px) rotate(-6deg) scale(1.06); filter: drop-shadow(0 10px 8px rgba(15, 46, 77, .3)); }
+.theme-block .shape:hover { transform: translateY(-10px) rotate(-5deg) scale(1.04); filter: drop-shadow(0 18px 16px rgba(15, 46, 77, .3)); }
+.masthead:hover .cut { transform: translateX(-14px) rotate(-2deg); }
+@media (hover: hover) { .theme-block .shape { cursor: default; } }
+@media (prefers-reduced-motion: reduce) { .theme .dot, .theme-block .shape, .masthead .cut { transition: none; transform: none !important; } }
