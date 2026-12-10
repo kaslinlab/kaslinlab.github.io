@@ -468,8 +468,9 @@
         ["University of Turku Graduate School (UTUGS)", "https://www.utu.fi/en", "Funded doctoral researcher positions through the university's doctoral programmes."],
         ["Advertised positions", "https://euraxess.ec.europa.eu/jobs", "We post funded PhD positions on this page and on EURAXESS."],
         ["Finnish foundations", "https://skr.fi/en", "Several foundations fund doctoral researchers, for example the Finnish Cultural Foundation."],
+        ["Erasmus+ for doctoral candidates", "https://erasmus-plus.ec.europa.eu/opportunities/opportunities-for-individuals/students/studying-abroad", "Short research stays or traineeships for PhD students at European universities, funded through your home university."],
       ],
-      fundingOptions: ["I have a scholarship or funding", "I want to apply to a doctoral programme", "I am applying for an advertised position", "Not sure yet"],
+      fundingOptions: ["I have a scholarship or funding", "I want to apply to a doctoral programme", "I am applying for an advertised position", "Erasmus+ research stay or traineeship", "Not sure yet"],
     },
     masters: {
       tab: "Master's & interns", label: "Master's student or intern", subject: "Master's / internship inquiry",
@@ -489,6 +490,7 @@
       include: ["Who you are and your lab or company", "The question or gene you want to test", "What you bring (data, patients, reagents, expertise) and what you need from us", "Timeline and any grant call you are aiming for"],
       funding: [
         ["Joint grant applications", "https://www.aka.fi/en/", "Research Council of Finland and EU calls often reward collaborative projects."],
+        ["Erasmus+ staff mobility", "https://erasmus-plus.ec.europa.eu/opportunities/opportunities-for-individuals/staff-teaching", "Short teaching or training visits between European universities, a simple way to start working together."],
         ["Our methods papers", "publications.html?topic=tools", "See which of our tools and models may help."],
       ],
       fundingOptions: ["Joint project or grant", "Using one of your zebrafish models or tools", "Methods or data exchange", "Something else"],

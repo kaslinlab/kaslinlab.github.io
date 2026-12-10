@@ -322,7 +322,12 @@ window.I18N_DICT = {
   "Bioinformatics across the lab: transcriptomics and single-cell analysis with Christel, Ehsan and Ajai on regeneration, RNA signalling and shark evolution.": "Bioinformatiikkaa koko laboratoriolle: transkriptomiikkaa ja yksisoluanalyysiä Christelin, Ehsanin ja Ajain kanssa uudistumisen, RNA-signaloinnin ja haiden evoluution hankkeissa.",
   "Neuroregeneration": "Hermoston uudistuminen",
   "Zebrafish rebuild their brain and spinal cord after injury, and keep making new neurons all their lives. We find the cells and signals behind this repair, compare it with sharks to learn how it evolved, and study why it fails in childhood brain disease. The aim is ideas that could one day help the human nervous system heal.": "Seeprakalat rakentavat aivonsa ja selkäytimensä uudelleen vaurion jälkeen ja tuottavat uusia hermosoluja koko elämänsä ajan. Etsimme solut ja signaalit tämän korjauksen takana, vertaamme sitä haihin ymmärtääksemme, miten kyky on kehittynyt, ja tutkimme, miksi se pettää lapsuusiän aivosairauksissa. Tavoitteena ovat ideat, jotka voisivat joskus auttaa ihmisen hermostoa paranemaan.",
-  "The Kaslin Lab at the University of Turku studies neuroregeneration: how zebrafish rebuild their brain and spinal cord, how this ability evolved, and why it fails in childhood brain disease.": "Turun yliopiston Kaslin Lab tutkii hermoston uudistumista: miten seeprakalat rakentavat aivonsa ja selkäytimensä uudelleen, miten tämä kyky on kehittynyt ja miksi se pettää lapsuusiän aivosairauksissa."
+  "The Kaslin Lab at the University of Turku studies neuroregeneration: how zebrafish rebuild their brain and spinal cord, how this ability evolved, and why it fails in childhood brain disease.": "Turun yliopiston Kaslin Lab tutkii hermoston uudistumista: miten seeprakalat rakentavat aivonsa ja selkäytimensä uudelleen, miten tämä kyky on kehittynyt ja miksi se pettää lapsuusiän aivosairauksissa.",
+  "Erasmus+ for doctoral candidates": "Erasmus+ väitöskirjatutkijoille",
+  "Short research stays or traineeships for PhD students at European universities, funded through your home university.": "Lyhyitä tutkimusjaksoja tai harjoitteluja eurooppalaisten yliopistojen väitöskirjatutkijoille, rahoitus kotiyliopistosi kautta.",
+  "Erasmus+ research stay or traineeship": "Erasmus+-tutkimusjakso tai -harjoittelu",
+  "Erasmus+ staff mobility": "Erasmus+-henkilöstöliikkuvuus",
+  "Short teaching or training visits between European universities, a simple way to start working together.": "Lyhyitä opetus- tai koulutusvierailuja eurooppalaisten yliopistojen välillä, helppo tapa aloittaa yhteistyö."
  },
  "sv": {
   "Skip to content": "Hoppa till innehållet",
@@ -643,6 +648,11 @@ window.I18N_DICT = {
   "Bioinformatics across the lab: transcriptomics and single-cell analysis with Christel, Ehsan and Ajai on regeneration, RNA signalling and shark evolution.": "Bioinformatik i hela labbet: transkriptomik och encellsanalys tillsammans med Christel, Ehsan och Ajai inom regeneration, RNA-signalering och hajarnas evolution.",
   "Neuroregeneration": "Neuroregeneration",
   "Zebrafish rebuild their brain and spinal cord after injury, and keep making new neurons all their lives. We find the cells and signals behind this repair, compare it with sharks to learn how it evolved, and study why it fails in childhood brain disease. The aim is ideas that could one day help the human nervous system heal.": "Zebrafiskar bygger upp hjärnan och ryggmärgen på nytt efter en skada och bildar nya nervceller hela livet. Vi letar efter de celler och signaler som ligger bakom reparationen, jämför med hajar för att förstå hur förmågan har utvecklats och undersöker varför den sviktar vid hjärnsjukdomar hos barn. Målet är idéer som en dag kan hjälpa människans nervsystem att läka.",
-  "The Kaslin Lab at the University of Turku studies neuroregeneration: how zebrafish rebuild their brain and spinal cord, how this ability evolved, and why it fails in childhood brain disease.": "Kaslin Lab vid Åbo universitet forskar i neuroregeneration: hur zebrafiskar bygger upp hjärnan och ryggmärgen, hur förmågan har utvecklats och varför den sviktar vid hjärnsjukdomar hos barn."
+  "The Kaslin Lab at the University of Turku studies neuroregeneration: how zebrafish rebuild their brain and spinal cord, how this ability evolved, and why it fails in childhood brain disease.": "Kaslin Lab vid Åbo universitet forskar i neuroregeneration: hur zebrafiskar bygger upp hjärnan och ryggmärgen, hur förmågan har utvecklats och varför den sviktar vid hjärnsjukdomar hos barn.",
+  "Erasmus+ for doctoral candidates": "Erasmus+ för doktorander",
+  "Short research stays or traineeships for PhD students at European universities, funded through your home university.": "Korta forskningsvistelser eller praktik för doktorander vid europeiska universitet, finansierade via ditt hemuniversitet.",
+  "Erasmus+ research stay or traineeship": "Erasmus+-forskningsvistelse eller praktik",
+  "Erasmus+ staff mobility": "Erasmus+ personalrörlighet",
+  "Short teaching or training visits between European universities, a simple way to start working together.": "Korta undervisnings- eller utbildningsbesök mellan europeiska universitet, ett enkelt sätt att börja samarbeta."
  }
 };
