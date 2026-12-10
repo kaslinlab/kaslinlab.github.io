@@ -1,0 +1,2837 @@
+{
+ "source": "PubMed (NCBI E-utilities)",
+ "query": "Kaslin J[Author], plus lab members' papers with a Turku Institute of Biomedicine affiliation",
+ "updated": "2026-12-10",
+ "count": 91,
+ "publications": [
+  {
+   "pmid": "42976986",
+   "doi": "10.1016/j.jmb.2026.170087",
+   "pmcid": null,
+   "title": "Post-transcriptional Regulation of FGF Signaling: Insights From Musculoskeletal System",
+   "journal": "J Mol Biol",
+   "year": 2027,
+   "month": 1,
+   "volume": "439",
+   "issue": "1",
+   "pages": "170087",
+   "authors": [
+    "Lecaudey LA",
+    "Ghasemishahrestani Z",
+    "Saqagandomabadi V",
+    "Wesche J",
+    "Ahi EP"
+   ],
+   "types": [
+    "Journal Article",
+    "Review"
+   ],
+   "keywords": [],
+   "abstract": ""
+  },
+  {
+   "pmid": "42800623",
+   "doi": "10.1016/j.cellsig.2026.112914",
+   "pmcid": null,
+   "title": "Epitranscriptomic regulation of Notch signaling",
+   "journal": "Cell Signal",
+   "year": 2027,
+   "month": 1,
+   "volume": "149",
+   "issue": null,
+   "pages": "112914",
+   "authors": [
+    "Saqagandomabadi V",
+    "Zargar SS",
+    "Pooladi M",
+    "Ahi EP"
+   ],
+   "types": [
+    "Journal Article",
+    "Review"
+   ],
+   "keywords": [],
+   "abstract": ""
+  },
+  {
+   "pmid": "43002577",
+   "doi": "10.1111/ede.70067",
+   "pmcid": "PMC13747243",
+   "title": "AHR2 as a Potential Integrator of Eco-Evo-Devo in Non-Mammalian Vertebrates: A Focus on Fishes",
+   "journal": "Evol Dev",
+   "year": 2026,
+   "month": 12,
+   "volume": "28",
+   "issue": "4",
+   "pages": null,
+   "authors": [
+    "Lofeu L",
+    "Sturmbauer C",
+    "Ahi EP"
+   ],
+   "types": [
+    "Journal Article",
+    "Review"
+   ],
+   "keywords": [],
+   "abstract": ""
+  },
+  {
+   "pmid": "42885473",
+   "doi": "10.1111/mec.70593",
+   "pmcid": null,
+   "title": "Building Field-Ready Environmental RNA Panels",
+   "journal": "Mol Ecol",
+   "year": 2026,
+   "month": 10,
+   "volume": "35",
+   "issue": "20",
+   "pages": "e70593",
+   "authors": [
+    "Khorshid M",
+    "Khatibani ZA",
+    "Ahi EP"
+   ],
+   "types": [
+    "Journal Article"
+   ],
+   "keywords": [],
+   "abstract": ""
+  },
+  {
+   "pmid": "42808524",
+   "doi": "10.1111/mec.70553",
+   "pmcid": "PMC13621574",
+   "title": "Polyphenism Through RNA Chemical Modifications",
+   "journal": "Mol Ecol",
+   "year": 2026,
+   "month": 10,
+   "volume": "35",
+   "issue": "19",
+   "pages": "e70553",
+   "authors": [
+    "Schneider R",
+    "Ahi EP"
+   ],
+   "types": [
+    "Journal Article",
+    "Review"
+   ],
+   "keywords": [],
+   "abstract": ""
+  },
+  {
+   "pmid": "42430751",
+   "doi": "10.1097/FBP.0000000000000892",
+   "pmcid": null,
+   "title": "Behavioural phenotyping with small aquatic model organisms: why digital video resolution and bitrate matter",
+   "journal": "Behav Pharmacol",
+   "year": 2026,
+   "month": 10,
+   "volume": "37",
+   "issue": "5",
+   "pages": "198-209",
+   "authors": [
+    "Do H",
+    "Kreuder F",
+    "Han X",
+    "Didham M",
+    "Kumari S",
+    "Wasielewski O",
+    "Kaslin J",
+    "Ramsland PA",
+    "Dujon AM",
+    "Wlodkowic D"
+   ],
+   "types": [
+    "Journal Article"
+   ],
+   "keywords": [
+    "animal",
+    "aquatic",
+    "behaviour",
+    "computer",
+    "tracking",
+    "video"
+   ],
+   "abstract": "Behavioural analysis with small aquatic model organisms is increasingly applied across diverse areas of biosciences and biomedicine, including ecology, pharmacology, and experimental neurobiology. High-throughput behavioural phenotyping workflows frequently employ organisms such as larval zebrafish ( Danio rerio ) in multiwell laboratory plates, yet the considerable cost of commercial imaging platforms often limits access for smaller laboratories, early career investigators and researchers in low- and middle-income countries. Here, we describe a rapid and practical approach for constructing an inexpensive, flexible and fully customisable behavioural data acquisition system suitable for use with a broad range of aquatic model species. We also examine an important but frequently overlooked methodological issue in quantitative behavioural research: how video acquisition parameters, particularly resolution and bitrate, influence the reliability of automated animal tracking. Using Artemia franciscana nauplii, adult Daphnia carinata , and 7 days postfertilisation larval Danio rerio , we show that video resolution is a major determinant of detection reliability, particularly for very small test organisms. Artemia franciscana could not be reliably tracked in multiarena configurations at resolutions below full high definition, whereas ultra high definition (3840 × 2160 pixels) provided robust detection across all tested species. We also show that concerns regarding ultra high definition file size can be mitigated by optimising bitrate settings. Moderate compression produced major reductions in file size while preserving detection reliability at practical compression levels. Together, these findings provide a practical framework for designing affordable and custom animal tracking systems and selecting video acquisition settings that support reliable high-throughput behavioural phenotyping across diverse aquatic species."
+  },
+  {
+   "pmid": "42707061",
+   "doi": "10.1002/ece3.74311",
+   "pmcid": "PMC13546864",
+   "title": "Biomonitoring 3.0: Beyond Taxa Lists to Evidence-Tiered Monitoring of Ecosystem Dynamics and Interactions",
+   "journal": "Ecol Evol",
+   "year": 2026,
+   "month": 9,
+   "volume": "16",
+   "issue": "9",
+   "pages": "e74311",
+   "authors": [
+    "Lofeu L",
+    "Ahi EP"
+   ],
+   "types": [
+    "Journal Article",
+    "Review"
+   ],
+   "keywords": [],
+   "abstract": ""
+  },
+  {
+   "pmid": "42393928",
+   "doi": "10.1002/jez.b.70032",
+   "pmcid": "PMC13486257",
+   "title": "Beyond the Classics: The Synergy of AI and Genomics Reveals an Expanded Repertoire of Pigmentation Genes",
+   "journal": "J Exp Zool B Mol Dev Evol",
+   "year": 2026,
+   "month": 9,
+   "volume": "346",
+   "issue": "6",
+   "pages": "475-486",
+   "authors": [
+    "Ahi EP",
+    "Karagic N"
+   ],
+   "types": [
+    "Journal Article",
+    "Review"
+   ],
+   "keywords": [],
+   "abstract": ""
+  },
+  {
+   "pmid": "42429084",
+   "doi": "10.1177/15458547261468987",
+   "pmcid": null,
+   "title": "Rapid Fabrication of Highly Customizable Test Chambers for Behavioral Experiments with Small Aquatic Model Organisms",
+   "journal": "Zebrafish",
+   "year": 2026,
+   "month": 8,
+   "volume": "23",
+   "issue": "4-5",
+   "pages": "127-131",
+   "authors": [
+    "Do H",
+    "Kreuder F",
+    "Han X",
+    "Didham M",
+    "Kumari S",
+    "Wasielewski O",
+    "Kaslin J",
+    "Ramsland PA",
+    "Mawdsley D",
+    "Wlodkowic D"
+   ],
+   "types": [
+    "Journal Article"
+   ],
+   "keywords": [
+    "DIY",
+    "PMMA",
+    "behavior",
+    "fabrication",
+    "test chamber",
+    "zebrafish"
+   ],
+   "abstract": "Behavioral biotests with larval zebrafish and small aquatic invertebrates are predominantly conducted using digital video recording combined with specialized animal tracking software to extract quantitative locomotor and behavioral endpoints. Such assays commonly rely on commercially available polystyrene multi-well test plates, which, despite their convenience, present several limitations: fixed well geometry, meniscus-induced shadow artifacts at well edges, absence of customization options, and suboptimal optical transmittance for orthogonal sidelight illumination with infrared light. Here, we describe a rapid and low-cost technique for fabricating highly customizable test chambers for behavioral experiments with small aquatic model organisms. The method employs infrared laser cutting of biocompatible poly(methyl methacrylate) thermoplastic followed by thermal bonding under controlled compression in a standard laboratory oven. The speed and low cost of fabrication enable the production of large numbers of test plates with considerable flexibility in chamber geometry, including complex miniaturized maze configurations. As a proof of concept, we demonstrate how test chamber geometry influences both baseline locomotor activity and stimulated sensory-motor responses in larval zebrafish. Relatively little is currently understood about how larval zebrafish-with their tractable and well-characterized nervous systems-perceive and respond to spatial environmental features or how chamber geometry modulates common behavioral responses. The fabrication technique described here provides researchers with a flexible and accessible tool for developing novel behavioral biotests with broad applications across ecology, ecotoxicology, and experimental neurobiology."
+  },
+  {
+   "pmid": "42054856",
+   "doi": "10.1016/j.gde.2026.102478",
+   "pmcid": null,
+   "title": "RNA signaling in cellular plasticity during homeostasis and regeneration",
+   "journal": "Curr Opin Genet Dev",
+   "year": 2026,
+   "month": 8,
+   "volume": "99",
+   "issue": null,
+   "pages": "102478",
+   "authors": [
+    "Nagaraj AC",
+    "Ahi EP",
+    "Änkö ML",
+    "Kaslin J"
+   ],
+   "types": [
+    "Journal Article",
+    "Review"
+   ],
+   "keywords": [],
+   "abstract": "Cells and tissues constantly read and broadcast information through RNA. This mini-review explores how endogenous and damage-released RNAs act as instructive signals that rewire cell identity during steady-state homeostasis and injury repair. We will cover how repetitive-element-derived RNAs and regulatory long-noncoding RNAs (lncRNAs) tune stem and progenitor plasticity in hematopoietic, pluripotent, and muscle systems by coupling stress sensing to cell-fate decisions. We will also outline extracellular dsRNA/TLR3 signaling and injury-induced lncRNAs in epithelial, neural, cardiac, and vascular regeneration, and show how extracellular RNA shapes inflammatory and stromal responses. Together, these concepts present RNA as an active rheostat of cellular plasticity across development, tissue maintenance, and regeneration."
+  },
+  {
+   "pmid": "42291207",
+   "doi": "10.1016/j.isci.2026.116303",
+   "pmcid": "PMC13264208",
+   "title": "ExIR enables prioritizing driver and biomarker genes from omics data in a reference free manner",
+   "journal": "iScience",
+   "year": 2026,
+   "month": 6,
+   "volume": "29",
+   "issue": "6",
+   "pages": "116303",
+   "authors": [
+    "Salavaty A",
+    "Douek AM",
+    "Kaslin J",
+    "Ramialison M",
+    "Currie PD"
+   ],
+   "types": [
+    "Journal Article"
+   ],
+   "keywords": [
+    "bioinformatics",
+    "health sciences",
+    "medicine"
+   ],
+   "abstract": "High-throughput sequencing enables genome-wide interrogation of biological systems, yet prioritizing functionally relevant genes and proteins from these data remains a key challenge. Here, we present ExIR (experimental data-based integrative ranking), a data-driven framework that classifies and ranks features as drivers, biomarkers, or mediators based on their behavior within inferred association networks. ExIR operates directly on experimental data without relying on external annotations. Across 14 transcriptomic and proteomic datasets, ExIR showed consistently strong performance in feature prioritization relative to commonly used methods. Application to RNA-seq data from a zebrafish model of mucopolysaccharidosis IIIA identified candidate regulators associated with disease progression. These results indicate that ExIR provides a generalizable approach for extracting biologically meaningful features from high-dimensional datasets, supporting more efficient downstream experimental investigation and interpretation."
+  },
+  {
+   "pmid": "41565812",
+   "doi": "10.1038/s41586-025-10003-3",
+   "pmcid": "PMC12999481",
+   "title": "Convergent evolution of scavenger cell development at brain borders",
+   "journal": "Nature",
+   "year": 2026,
+   "month": 3,
+   "volume": "651",
+   "issue": "8106",
+   "pages": "743-751",
+   "authors": [
+    "Gaudi AU",
+    "Meier M",
+    "Baltaci OF",
+    "Chowdhary S",
+    "Tulenko FJ",
+    "Dudczig S",
+    "Stamatis SA",
+    "Paterson S",
+    "Yu H",
+    "Galeano MCR",
+    "Mason E",
+    "Miles LB",
+    "Bryson-Richardson RJ",
+    "Pask AJ",
+    "Vukovic J",
+    "Lagendijk AK",
+    "Smith KA",
+    "Kaslin J",
+    "Harrison MR",
+    "Currie PD",
+    "Bower NI",
+    "Hogan BM"
+   ],
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "keywords": [],
+   "abstract": "The vertebrate central nervous system is protected by the blood-brain barrier and meningeal membranes, which ensure immune privilege^1^. In the mammalian brain, microglia and barrier-associated or border-associated macrophages (BAMs) provide immune surveillance and scavenge wastes^2^, yet how evolution shaped immune-cell diversity and function is not understood. In zebrafish, a vascular-derived mural lymphatic endothelial cell (muLEC) lineage fulfils scavenger cell functions at central nervous system borders^3-5^. Here we identify the transcription factor odd-skipped related 2 (osr2) as a specific marker and regulator of muLEC differentiation and maintenance. osr2 controls the transition of muLECs from interconnected endothelial cells to individual scavenger cells in part by means of control of cadherin-6. muLECs are more transcriptionally similar to BAMs than to other mammalian meningeal cells and share several functions in tissue homeostasis. However, BAMs are absent from zebrafish and muLECs from mice and humans. Analysis of osr2, lymphatic endothelial cell (LEC) and BAM markers in diverse vertebrate species reveals muLECs as an ancient lineage and BAMs a recent mammalian specialization. muLECs and BAMs share functional analogies but are not homologous, providing an example of convergent evolution. This highlights the physiological importance of meningeal scavenger cells and the developmental plasticity of LECs in generating specialized cell types throughout evolution."
+  },
+  {
+   "pmid": "40578532",
+   "doi": "10.1016/j.jneumeth.2025.110520",
+   "pmcid": null,
+   "title": "Comparative analysis of tissue-clearing methods for whole brain imaging of adult zebrafish using BABB, iDISCO, and ECi",
+   "journal": "J Neurosci Methods",
+   "year": 2025,
+   "month": 10,
+   "volume": "422",
+   "issue": null,
+   "pages": "110520",
+   "authors": [
+    "Hamzah NM",
+    "Lim SM",
+    "Lim FT",
+    "Khabooshan MA",
+    "Kaslin J",
+    "Majeed ABA",
+    "Ramasamy K"
+   ],
+   "types": [
+    "Journal Article",
+    "Comparative Study"
+   ],
+   "keywords": [
+    "3D macro-imaging",
+    "Benzyl alcohol and benzyl benzoate",
+    "Dopaminergic neurons",
+    "Ethyl cinnamate",
+    "Tissue-clearing",
+    "Zebrafish",
+    "iDISCO"
+   ],
+   "abstract": "BACKGROUND: Recent advancement in macro-imaging that enables 3D visualisation of intact brain tissues overcomes the limitations of conventional 2D visualisation. To this end, various tissue-clearing techniques have been developed to make tissues transparent for 3D imaging. Although the established benzyl alcohol and benzyl benzoate (BABB) method reduces opacity and preserves fluorescence of biomarkers, its carcinogenicity and incompatibility with sensitive microscopes limit its applicability.\n\nNEW METHODS: This study developed an alternative tissue-clearing technique suited for the adult zebrafish brains by adopting the iDISCO protocol plus the use of ethanol with ethyl cinnamate (ECi) for evaluation of fluorescence preservation following whole brain staining of the mature dopaminergic neuron (DpN) marker [i.e., tyrosine hydroxylase (TH)], for downstream imaging.\n\nRESULTS: The ethanol with ECi method showed enhanced signal stability and excellent fluorescence retention over time. This tissue-clearing method resulted in high-resolution and consistent clarity of the complex adult zebrafish brains, hence suitable for future 3D imaging with minimal photodamage and enhanced long-term fluorescence preservation.\n\nCOMPARISON WITH EXISTING METHODS: When compared to the BABB tissue-clearing method, ECi demonstrated more superior tissue clearing for whole-brain imaging, preserving fluorescence signals, neuronal projections and structural integrity while minimising tissue shrinkage. Unlike BABB which quenched fluorescence and caused significant sample shrinkage, ECi maintained TH-immunoreactive cell counts and fluorescence stability up to 30 days. Its compatibility with the UltraMicroscope II allows advanced neuroimaging applications.\n\nCONCLUSION: This ethanol with ECi method offers a safe, fast and simple alternative tissue-clearing techniques suited for high-resolution and long-term imaging of the adult zebrafish brains."
+  },
+  {
+   "pmid": "39747457",
+   "doi": "10.1038/s44161-024-00588-9",
+   "pmcid": "PMC11738996",
+   "title": "Cross-species comparison reveals that Hmga1 reduces H3K27me3 levels to promote cardiomyocyte proliferation and cardiac regeneration",
+   "journal": "Nat Cardiovasc Res",
+   "year": 2025,
+   "month": 1,
+   "volume": "4",
+   "issue": "1",
+   "pages": "64-82",
+   "authors": [
+    "Bouwman M",
+    "de Bakker DEM",
+    "Honkoop H",
+    "Giovou AE",
+    "Versteeg D",
+    "Boender AR",
+    "Nguyen PD",
+    "Slotboom M",
+    "Colquhoun D",
+    "Vigil-Garcia M",
+    "Kooijman L",
+    "Janssen R",
+    "Hooijkaas IB",
+    "Günthel M",
+    "Visser KJ",
+    "Klerk M",
+    "Zentilin L",
+    "Giacca M",
+    "Kaslin J",
+    "Boink GJJ",
+    "van Rooij E",
+    "Christoffels VM",
+    "Bakkers J"
+   ],
+   "types": [
+    "Journal Article",
+    "Comparative Study"
+   ],
+   "keywords": [],
+   "abstract": "In contrast to adult mammalian hearts, the adult zebrafish heart efficiently replaces cardiomyocytes lost after injury. Here we reveal shared and species-specific injury response pathways and a correlation between Hmga1, an architectural non-histone protein, and regenerative capacity, as Hmga1 is required and sufficient to induce cardiomyocyte proliferation and required for heart regeneration. In addition, Hmga1 was shown to reactivate developmentally silenced genes, likely through modulation of H3K27me3 levels, poising them for a pro-regenerative gene program. Furthermore, AAV-mediated Hmga1 expression in injured adult mouse hearts led to controlled cardiomyocyte proliferation in the border zone and enhanced heart function, without cardiomegaly and adverse remodeling. Histone modification mapping in mouse border zone cardiomyocytes revealed a similar modulation of H3K27me3 marks, consistent with findings in zebrafish. Our study demonstrates that Hmga1 mediates chromatin remodeling and drives a regenerative program, positioning it as a promising therapeutic target to enhance cardiac regeneration after injury."
+  },
+  {
+   "pmid": "38218564",
+   "doi": "10.1016/j.cbpc.2024.109833",
+   "pmcid": null,
+   "title": "Methods: A bioinformatic protocol for rapid analysis of zebrafish embryo photo-motory responses (PMR) in neurotoxicity testing",
+   "journal": "Comp Biochem Physiol C Toxicol Pharmacol",
+   "year": 2024,
+   "month": 3,
+   "volume": "277",
+   "issue": null,
+   "pages": "109833",
+   "authors": [
+    "Henry J",
+    "Bai Y",
+    "Kreuder F",
+    "Mawdsley D",
+    "Kaslin J",
+    "Wlodkowic D"
+   ],
+   "types": [
+    "Journal Article"
+   ],
+   "keywords": [
+    "Behaviour",
+    "Embryo",
+    "Neurotoxicity",
+    "Photomotor response",
+    "Zebrafish"
+   ],
+   "abstract": "Chemobehavioural phenotyping presents unique opportunities for analyzing neurotoxicants and discovering behavior-modifying neuroceuticals in small aquatic model organisms such as zebrafish (Danio rerio). A recently popularized approach in this field involves the utilization of zebrafish embryos for a photo-motor response (PMR) bioassay. The PMR bioassay entails stimulating zebrafish embryos between 24 and 36 h post fertilization (hpf) with a high-intensity light stimulus, inducing a transient increase in the frequency of photo-induced embryo body flexions. These flexions can be computationally analyzed to derive behavioral signatures, enabling the categorization of neuromodulating chemicals. Despite the significant advantages of the PMR bioassay, its widespread implementation is hindered by lack of well described and straightforward high-throughput bioinformatic analysis of behavioral data. In this methods article, we present an easily implementable bioinformatics protocol specifically designed for rapid behavioral analysis of large cohorts of zebrafish specimens in PMR bioassays. We also address common pitfalls encountered during PMR analysis, discuss its limitations, and propose future directions for developing next-generation biometric analysis techniques in chemobehavioural assays utilizing zebrafish embryos."
+  },
+  {
+   "pmid": "38193768",
+   "doi": "10.1089/zeb.2023.0067",
+   "pmcid": null,
+   "title": "An Open-Source Programmable Interface for Sensory-Motor Biotests with Zebrafish (Danio rerio)",
+   "journal": "Zebrafish",
+   "year": 2024,
+   "month": 2,
+   "volume": "21",
+   "issue": "1",
+   "pages": "48-52",
+   "authors": [
+    "Bai Y",
+    "Henry J",
+    "Kreuder F",
+    "Mawdsley D",
+    "Kaslin J",
+    "Wlodkowic D"
+   ],
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "keywords": [
+    "DIY",
+    "automation",
+    "behavior",
+    "biotest",
+    "sensory–motor",
+    "startle response",
+    "zebrafish"
+   ],
+   "abstract": "Assessment of animals' sensory-motor functions requires precise and electronically controlled stimuli to induce and quantify specific behavioral phenotypes. However, accessible and inexpensive tools for conducting diverse sensory-motor biotests with fish are lacking. In this work, we present an open-source software and hardware interface that enables automated delivery of three independent and fully programmable stimuli for behavioral bioassays. We demonstrate the proof-of-concept application of this low-cost technology in establishing reproducible fear responses using a mechanical tap-startle stimulus in larval zebrafish. This response is characterized by a sudden burst of motion in response to a nondirectional mechanical stimulus delivered to the fish chamber. We propose that the simplicity and flexibility of this interface offer innovative opportunities for studying sensory-motor functions in various fields, including neurobiology, neuropharmacology, neurotoxicology, and aquatic ecotoxicology."
+  },
+  {
+   "pmid": "38070078",
+   "doi": "10.1007/978-1-0716-3585-8_3",
+   "pmcid": null,
+   "title": "Mechanical Ablation of Larval Zebrafish Spinal Cord",
+   "journal": "Methods Mol Biol",
+   "year": 2024,
+   "month": 1,
+   "volume": "2746",
+   "issue": null,
+   "pages": "47-56",
+   "authors": [
+    "Crossman SH",
+    "Khabooshan MA",
+    "Stamatis SA",
+    "Vandestadt C",
+    "Kaslin J"
+   ],
+   "types": [
+    "Journal Article"
+   ],
+   "keywords": [
+    "Regeneration",
+    "Spinal cord injury",
+    "Tungsten needle fabrication",
+    "Zebrafish"
+   ],
+   "abstract": "Unlike mammals, adult and larval zebrafish exhibit robust regeneration following traumatic spinal cord injury. This remarkable regenerative capacity, combined with exquisite imaging capabilities and an abundance of powerful genetic techniques, has established the zebrafish as an important vertebrate model for the study of neural regeneration. Here, we describe a protocol for the complete mechanical ablation of the larval zebrafish spinal cord. With practice, this protocol can be used to reproducibly injure upward of 100 samples per hour, facilitating the high-throughput screening of factors involved in spinal cord regeneration and repair."
+  },
+  {
+   "pmid": "37956114",
+   "doi": "10.1021/acs.est.3c07013",
+   "pmcid": null,
+   "title": "Toward Real-Time Animal Tracking with Integrated Stimulus Control for Automated Conditioning in Aquatic Eco-Neurotoxicology",
+   "journal": "Environ Sci Technol",
+   "year": 2023,
+   "month": 12,
+   "volume": "57",
+   "issue": "48",
+   "pages": "19453-19462",
+   "authors": [
+    "Bai Y",
+    "Henry J",
+    "Cheng E",
+    "Perry S",
+    "Mawdsley D",
+    "Wong BBM",
+    "Kaslin J",
+    "Wlodkowic D"
+   ],
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "keywords": [
+    "animal tracking",
+    "behavior",
+    "conditioning",
+    "ecotoxicology",
+    "real time"
+   ],
+   "abstract": "Aquatic eco-neurotoxicology is an emerging field that requires new analytical systems to study the effects of pollutants on animal behaviors. This is especially true if we are to gain insights into one of the least studied aspects: the potential perturbations that neurotoxicants can have on cognitive behaviors. The paucity of experimental data is partly caused by a lack of low-cost technologies for the analysis of higher-level neurological functions (e.g., associative learning) in small aquatic organisms. Here, we present a proof-of-concept prototype that utilizes a new real-time animal tracking software for on-the-fly video analysis and closed-loop, external hardware communications to deliver stimuli based on specific behaviors in aquatic organisms, spanning three animal phyla: chordates (fish, frog), platyhelminthes (flatworm), and arthropods (crustacean). The system's open-source software features an intuitive graphical user interface and advanced adaptive threshold-based image segmentation for precise animal detection. We demonstrate the precision of animal tracking across multiple aquatic species with varying modes of locomotion. The presented technology interfaces easily with low-cost and open-source hardware such as the Arduino microcontroller family for closed-loop stimuli control. The new system has potential future applications in eco-neurotoxicology, where it could enable new opportunities for cognitive research in diverse small aquatic model organisms."
+  },
+  {
+   "pmid": "36169081",
+   "doi": "10.1016/j.envpol.2022.120202",
+   "pmcid": null,
+   "title": "A miniaturized electrothermal array for rapid analysis of temperature preference behaviors in ecology and ecotoxicology",
+   "journal": "Environ Pollut",
+   "year": 2022,
+   "month": 12,
+   "volume": "314",
+   "issue": null,
+   "pages": "120202",
+   "authors": [
+    "Henry J",
+    "Bai Y",
+    "Kreuder F",
+    "Saaristo M",
+    "Kaslin J",
+    "Wlodkowic D"
+   ],
+   "types": [
+    "Journal Article"
+   ],
+   "keywords": [
+    "Animal",
+    "Aquatic",
+    "Behavior",
+    "Daphnia",
+    "Ecology",
+    "Ecotoxicology",
+    "Planaria",
+    "Snail"
+   ],
+   "abstract": "Due to technical limitations, there have been minimal studies performed on thermal preferences and thermotactic behaviors of aquatic ectotherm species commonly used in ecotoxicity testing. In this work, we demonstrate an innovative, purpose-built and miniaturized electrothermal array for rapid thermal preference behavioral tests. We applied the novel platform to define thermal preferences in multiple invertebrate and vertebrate species. Specifically, Dugesia notogaea (freshwater planarians), Chironomus tepperi (nonbiting midge larvae), Ostracoda (seed shrimp), Artemia franciscana (brine shrimp), Daphnia carinata (water flea), Austrochiltonia subtenuis (freshwater amphipod), Physa acuta (freshwater snail), Potamopyrgus antipodarum (New Zealand mud snail) and larval stage of Danio rerio (zebrafish) were tested. The Australian freshwater water fleas, amphipods, snail Physa acuta as well as zebrafish exhibited the most consistent preference to cool zones and clear avoidance of zones >27 °C out of nine species tested. Our results indicate the larval stage of zebrafish as the most responsive species highly suitable for prospective development of multidimensional behavioral test batteries. We also showcase preliminary data that environmentally relevant concentrations of pharmaceutical pollutants such as non-steroidal anti-inflammatory drug (NSAID) ibuprofen (9800 ng/L) and insecticide imidacloprid (4600 ng/L) but not anti-depressant venlafaxine (2200 ng/L) and (iv) anticonvulsant medications gabapentin (400 ng/L) can perturb thermal preference behavior of larval zebrafish. Collectively our results demonstrate the utility of simple and inexpensive thermoelectric technology in rapid exploration of thermal preference in diverse species of aquatic animals. We postulate that more broadly such technologies can also have added value in ecotoxicity testing of emerging contaminants."
+  },
+  {
+   "pmid": "36135743",
+   "doi": "10.3390/md20090554",
+   "pmcid": "PMC9503778",
+   "title": "Targeted Isolation of Antibiotic Brominated Alkaloids from the Marine Sponge Pseudoceratina durissima Using Virtual Screening and Molecular Networking",
+   "journal": "Mar Drugs",
+   "year": 2022,
+   "month": 8,
+   "volume": "20",
+   "issue": "9",
+   "pages": null,
+   "authors": [
+    "Lever J",
+    "Kreuder F",
+    "Henry J",
+    "Hung A",
+    "Allard PM",
+    "Brkljača R",
+    "Rix C",
+    "Taki AC",
+    "Gasser RB",
+    "Kaslin J",
+    "Wlodkowic D",
+    "Wolfender JL",
+    "Urban S"
+   ],
+   "types": [
+    "Journal Article"
+   ],
+   "keywords": [
+    "MRSA pathogen",
+    "chemical space topology",
+    "cheminformatic analysis",
+    "in silico molecular docking",
+    "molecular networking",
+    "sponge metabolites",
+    "targeted anti-biotic isolation",
+    "virtual screening"
+   ],
+   "abstract": "Many targeted natural product isolation approaches rely on the use of pre-existing bioactivity information to inform the strategy used for the isolation of new bioactive compounds. Bioactivity information can be available either in the form of prior assay data or via Structure Activity Relationship (SAR) information which can indicate a potential chemotype that exhibits a desired bioactivity. The work described herein utilizes a unique method of targeted isolation using structure-based virtual screening to identify potential antibacterial compounds active against MRSA within the marine sponge order Verongiida. This is coupled with molecular networking-guided, targeted isolation to provide a novel drug discovery procedure. A total of 12 previously reported bromotyrosine-derived alkaloids were isolated from the marine sponge species Pseudoceratina durissima, and the compound, (+)-aeroplysinin-1 (1) displayed activity against the MRSA pathogen (MIC: <32 µg/mL). The compounds (1−3, 6 and 9) were assessed for their central nervous system (CNS) interaction and behavioral toxicity to zebrafish (Danio rerio) larvae, whereby several of the compounds were shown to induce significant hyperactivity. Anthelmintic activity against the parasitic nematode Haemonchus contorutus was also evaluated (2−4, 6−8)."
+  },
+  {
+   "pmid": "36012255",
+   "doi": "10.3390/ijms23168990",
+   "pmcid": "PMC9409309",
+   "title": "Sensory-Motor Perturbations in Larval Zebrafish (Danio rerio) Induced by Exposure to Low Levels of Neuroactive Micropollutants during Development",
+   "journal": "Int J Mol Sci",
+   "year": 2022,
+   "month": 8,
+   "volume": "23",
+   "issue": "16",
+   "pages": null,
+   "authors": [
+    "Henry J",
+    "Bai Y",
+    "Kreuder F",
+    "Saaristo M",
+    "Kaslin J",
+    "Wlodkowic D"
+   ],
+   "types": [
+    "Journal Article"
+   ],
+   "keywords": [
+    "aquatic",
+    "behavior",
+    "micropollutant",
+    "pharmaceutical",
+    "thermotaxis"
+   ],
+   "abstract": "Due to increasing numbers of anthropogenic chemicals with unknown neurotoxic properties, there is an increasing need for a paradigm shift toward rapid and higher throughput behavioral bioassays. In this work, we demonstrate application of a purpose-built high throughput multidimensional behavioral test battery on larval stages of Danio rerio (zebrafish) at 5 days post fertilization (dpf). The automated battery comprised of the established spontaneous swimming (SS), simulated predator response (SPR), larval photomotor response (LPR) assays as well as a new thermotaxis (TX) assay. We applied the novel system to characterize environmentally relevant concentrations of emerging pharmaceutical micropollutants including anticonvulsants (gabapentin: 400 ng/L; carbamazepine: 3000 ng/L), inflammatory drugs (ibuprofen: 9800 ng/L), and antidepressants (fluoxetine: 300 ng/L; venlafaxine: 2200 ng/L). The successful integration of the thermal preference assay into a multidimensional behavioral test battery provided means to reveal ibuprofen-induced perturbations of thermal preference behaviors upon exposure during embryogenesis. Moreover, we discovered that photomotor responses in larval stages of fish are also altered by the as yet understudied anticonvulsant gabapentin. Collectively our results demonstrate the utility of high-throughput multidimensional behavioral ecotoxicity test batteries in prioritizing emerging risks associated with neuroactive drugs that can perturb neurodevelopment. Moreover, we showcase the added value of thermotaxis bioassays for preliminary screening of emerging contaminants."
+  },
+  {
+   "pmid": "35108495",
+   "doi": "10.1016/j.ajhg.2022.01.004",
+   "pmcid": "PMC8948158",
+   "title": "Bi-allelic variants in neuronal cell adhesion molecule cause a neurodevelopmental disorder characterized by developmental delay, hypotonia, neuropathy/spasticity",
+   "journal": "Am J Hum Genet",
+   "year": 2022,
+   "month": 3,
+   "volume": "109",
+   "issue": "3",
+   "pages": "518-532",
+   "authors": [
+    "Kurolap A",
+    "Kreuder F",
+    "Gonzaga-Jauregui C",
+    "Duvdevani MP",
+    "Harel T",
+    "Tammer L",
+    "Xin B",
+    "Bakhtiari S",
+    "Rice J",
+    "van Eyk CL",
+    "Gecz J",
+    "Mah JK",
+    "Atkinson D",
+    "Cope H",
+    "Sullivan JA",
+    "Douek AM",
+    "Colquhoun D",
+    "Henry J",
+    "Wlodkowic D",
+    "Parman Y",
+    "Candayan A",
+    "Kocasoy-Orhan E",
+    "Ilivitzki A",
+    "Soudry S",
+    "Leibu R",
+    "Glaser F",
+    "Sency V",
+    "Undiagnosed Diseases Network",
+    "Ast G",
+    "Shashi V",
+    "Fahey MC",
+    "Battaloğlu E",
+    "Jordanova A",
+    "Meiner V",
+    "Innes AM",
+    "Wang H",
+    "Elpeleg O",
+    "Kruer MC",
+    "Kaslin J",
+    "Baris Feldman H"
+   ],
+   "types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "keywords": [
+    "NRCAM",
+    "hypotonia",
+    "neurodevelopmental disease",
+    "neuronal cell adhesion molecule",
+    "peripheral neuropathy",
+    "spasticity"
+   ],
+   "abstract": "Cell adhesion molecules are membrane-bound proteins predominantly expressed in the central nervous system along principal axonal pathways with key roles in nervous system development, neural cell differentiation and migration, axonal growth and guidance, myelination, and synapse formation. Here, we describe ten affected individuals with bi-allelic variants in the neuronal cell adhesion molecule NRCAM that lead to a neurodevelopmental syndrome of varying severity; the individuals are from eight families. This syndrome is characterized by developmental delay/intellectual disability, hypotonia, peripheral neuropathy, and/or spasticity. Computational analyses of NRCAM variants, many of which cluster in the third fibronectin type III (Fn-III) domain, strongly suggest a deleterious effect on NRCAM structure and function, including possible disruption of its interactions with other proteins. These findings are corroborated by previous in vitro studies of murine Nrcam-deficient cells, revealing abnormal neurite outgrowth, synaptogenesis, and formation of nodes of Ranvier on myelinated axons. Our studies on zebrafish nrcama^Δ^ mutants lacking the third Fn-III domain revealed that mutant larvae displayed significantly altered swimming behavior compared to wild-type larvae (p < 0.03). Moreover, nrcama^Δ^ mutants displayed a trend toward increased amounts of α-tubulin fibers in the dorsal telencephalon, demonstrating an alteration in white matter tracts and projections. Taken together, our study provides evidence that NRCAM disruption causes a variable form of a neurodevelopmental disorder and broadens the knowledge on the growing role of the cell adhesion molecule family in the nervous system."
+  },
+  {
+   "pmid": "34913468",
+   "doi": "10.1242/dmm.049094",
+   "pmcid": "PMC8922025",
+   "title": "Novel preclinical model for CDKL5 deficiency disorder",
+   "journal": "Dis Model Mech",
+   "year": 2022,
+   "month": 3,
+   "volume": "15",
+   "issue": "3",
+   "pages": null,
+   "authors": [
+    "Serrano RJ",
+    "Lee C",
+    "Douek AM",
+    "Kaslin J",
+    "Bryson-Richardson RJ",
+    "Sztal TE"
+   ],
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "keywords": [
+    "CDKL5 deficiency disorder",
+    "Locomotion",
+    "Microcephaly",
+    "Motor neurons",
+    "Seizure",
+    "Zebrafish"
+   ],
+   "abstract": "Cyclin-dependent kinase-like-5 (CDKL5) deficiency disorder (CDD) is a severe X-linked neurodegenerative disease characterised by early-onset epileptic seizures, low muscle tone, progressive intellectual disability and severe motor function. CDD affects ∼1 in 60,000 live births, with many patients experiencing a reduced quality of life due to the severity of their neurological symptoms and functional impairment. There are no effective therapies for CDD, with current treatments focusing on improving symptoms rather than addressing the underlying causes of the disorder. Zebrafish offer many unique advantages for high-throughput preclinical evaluation of potential therapies for neurological diseases, including CDD. In particular, the large number of offspring produced, together with the possibilities for in vivo imaging and genetic manipulation, allows for the detailed assessment of disease pathogenesis and therapeutic discovery. We have characterised a loss-of-function zebrafish model for CDD, containing a nonsense mutation in cdkl5. cdkl5 mutant zebrafish display defects in neuronal patterning, seizures, microcephaly, and reduced muscle function caused by impaired muscle innervation. This study provides a powerful vertebrate model for investigating CDD disease pathophysiology and allowing high-throughput screening for effective therapies. This article has an associated First Person interview with the first author of the paper."
+  },
+  {
+   "pmid": "35100037",
+   "doi": "10.1089/zeb.2021.0072",
+   "pmcid": null,
+   "title": "Accelerating Chemobehavioral Phenotypic Screening in Neurotoxicology Using a Living Embryo Array System",
+   "journal": "Zebrafish",
+   "year": 2022,
+   "month": 2,
+   "volume": "19",
+   "issue": "1",
+   "pages": "32-35",
+   "authors": [
+    "Henry J",
+    "Bai Y",
+    "Kreuder F",
+    "Mawdsley D",
+    "Kaslin J",
+    "Wlodkowic D"
+   ],
+   "types": [
+    "Journal Article"
+   ],
+   "keywords": [
+    "array",
+    "automated",
+    "behavior",
+    "ecotoxicology",
+    "embryo",
+    "neurotoxicity",
+    "screening",
+    "zebrafish"
+   ],
+   "abstract": "Large-scale chemobehavioral phenotyping with zebrafish embryos is a promising avenue for accelerated neurotoxicity testing and discovery of behavior-modifying neuroceuticals. These strategies are hampered by lack of effective embryo in-test positioning, wide-field imaging, and high-throughput bioinformatic analytics. In this study, we demonstrate advantages of using custom large-density embryo arrays in conjunction with an open-source ultra-high-definition video imaging system. Moreover, we present a high-throughput bioinformatics workflow for rapid behavioral analysis of large cohorts of specimens in photomotor response bioassays. The system validation was showcased in a proof-of-concept neurotoxicity analysis."
+  },
+  {
+   "pmid": "34626583",
+   "doi": "10.1016/j.ajhg.2021.08.003",
+   "pmcid": "PMC8546233",
+   "title": "Bi-allelic variants in SPATA5L1 lead to intellectual disability, spastic-dystonic cerebral palsy, epilepsy, and hearing loss",
+   "journal": "Am J Hum Genet",
+   "year": 2021,
+   "month": 10,
+   "volume": "108",
+   "issue": "10",
+   "pages": "2006-2016",
+   "authors": [
+    "Richard EM",
+    "Bakhtiari S",
+    "Marsh APL",
+    "Kaiyrzhanov R",
+    "Wagner M",
+    "Shetty S",
+    "Pagnozzi A",
+    "Nordlie SM",
+    "Guida BS",
+    "Cornejo P",
+    "Magee H",
+    "Liu J",
+    "Norton BY",
+    "Webster RI",
+    "Worgan L",
+    "Hakonarson H",
+    "Li J",
+    "Guo Y",
+    "Jain M",
+    "Blesson A",
+    "Rodan LH",
+    "Abbott MA",
+    "Comi A",
+    "Cohen JS",
+    "Alhaddad B",
+    "Meitinger T",
+    "Lenz D",
+    "Ziegler A",
+    "Kotzaeridou U",
+    "Brunet T",
+    "Chassevent A",
+    "Smith-Hicks C",
+    "Ekstein J",
+    "Weiden T",
+    "Hahn A",
+    "Zharkinbekova N",
+    "Turnpenny P",
+    "Tucci A",
+    "Yelton M",
+    "Horvath R",
+    "Gungor S",
+    "Hiz S",
+    "Oktay Y",
+    "Lochmuller H",
+    "Zollino M",
+    "Morleo M",
+    "Marangi G",
+    "Nigro V",
+    "Torella A",
+    "Pinelli M",
+    "Amenta S",
+    "Husain RA",
+    "Grossmann B",
+    "Rapp M",
+    "Steen C",
+    "Marquardt I",
+    "Grimmel M",
+    "Grasshoff U",
+    "Korenke GC",
+    "Owczarek-Lipska M",
+    "Neidhardt J",
+    "Radio FC",
+    "Mancini C",
+    "Claps Sepulveda DJ",
+    "McWalter K",
+    "Begtrup A",
+    "Crunk A",
+    "Guillen Sacoto MJ",
+    "Person R",
+    "Schnur RE",
+    "Mancardi MM",
+    "Kreuder F",
+    "Striano P",
+    "Zara F",
+    "Chung WK",
+    "Marks WA",
+    "van Eyk CL",
+    "Webber DL",
+    "Corbett MA",
+    "Harper K",
+    "Berry JG",
+    "MacLennan AH",
+    "Gecz J",
+    "Tartaglia M",
+    "Salpietro V",
+    "Christodoulou J",
+    "Kaslin J",
+    "Padilla-Lopez S",
+    "Bilguvar K",
+    "Munchau A",
+    "Ahmed ZM",
+    "Hufnagel RB",
+    "Fahey MC",
+    "Maroofian R",
+    "Houlden H",
+    "Sticht H",
+    "Mane SM",
+    "Rad A",
+    "Vona B",
+    "Jin SC",
+    "Haack TB",
+    "Makowski C",
+    "Hirsch Y",
+    "Riazuddin S",
+    "Kruer MC"
+   ],
+   "types": [
+    "Case Reports",
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, N.I.H., Intramural",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "keywords": [
+    "AAA+ superfamily",
+    "ATPase",
+    "SPATA5L1",
+    "cerebral palsy",
+    "epilepsy",
+    "intellectual disability",
+    "movement disorder",
+    "neurodevelopmental disorder"
+   ],
+   "abstract": "Spermatogenesis-associated 5 like 1 (SPATA5L1) represents an orphan gene encoding a protein of unknown function. We report 28 bi-allelic variants in SPATA5L1 associated with sensorineural hearing loss in 47 individuals from 28 (26 unrelated) families. In addition, 25/47 affected individuals (53%) presented with microcephaly, developmental delay/intellectual disability, cerebral palsy, and/or epilepsy. Modeling indicated damaging effect of variants on the protein, largely via destabilizing effects on protein domains. Brain imaging revealed diminished cerebral volume, thin corpus callosum, and periventricular leukomalacia, and quantitative volumetry demonstrated significantly diminished white matter volumes in several individuals. Immunofluorescent imaging in rat hippocampal neurons revealed localization of Spata5l1 in neuronal and glial cell nuclei and more prominent expression in neurons. In the rodent inner ear, Spata5l1 is expressed in the neurosensory hair cells and inner ear supporting cells. Transcriptomic analysis performed with fibroblasts from affected individuals was able to distinguish affected from controls by principal components. Analysis of differentially expressed genes and networks suggested a role for SPATA5L1 in cell surface adhesion receptor function, intracellular focal adhesions, and DNA replication and mitosis. Collectively, our results indicate that bi-allelic SPATA5L1 variants lead to a human disease characterized by sensorineural hearing loss (SNHL) with or without a nonprogressive mixed neurodevelopmental phenotype."
+  },
+  {
+   "pmid": "34516550",
+   "doi": "10.1371/journal.pgen.1009794",
+   "pmcid": "PMC8459977",
+   "title": "Deletion of lrrk2 causes early developmental abnormalities and age-dependent increase of monoamine catabolism in the zebrafish brain",
+   "journal": "PLoS Genet",
+   "year": 2021,
+   "month": 9,
+   "volume": "17",
+   "issue": "9",
+   "pages": "e1009794",
+   "authors": [
+    "Suzzi S",
+    "Ahrendt R",
+    "Hans S",
+    "Semenova SA",
+    "Chekuru A",
+    "Wirsching P",
+    "Kroehne V",
+    "Bilican S",
+    "Sayed S",
+    "Winkler S",
+    "Spieß S",
+    "Machate A",
+    "Kaslin J",
+    "Panula P",
+    "Brand M"
+   ],
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "keywords": [],
+   "abstract": "LRRK2 gain-of-function is considered a major cause of Parkinson's disease (PD) in humans. However, pathogenicity of LRRK2 loss-of-function in animal models is controversial. Here we show that deletion of the entire zebrafish lrrk2 locus elicits a pleomorphic transient brain phenotype in maternal-zygotic mutant embryos (mzLrrk2). In contrast to lrrk2, the paralog gene lrrk1 is virtually not expressed in the brain of both wild-type and mzLrrk2 fish at different developmental stages. Notably, we found reduced catecholaminergic neurons, the main target of PD, in specific cell populations in the brains of mzLrrk2 larvae, but not adult fish. Strikingly, age-dependent accumulation of monoamine oxidase (MAO)-dependent catabolic signatures within mzLrrk2 brains revealed a previously undescribed interaction between LRRK2 and MAO biological activities. Our results highlight mzLrrk2 zebrafish as a tractable tool to study LRRK2 loss-of-function in vivo, and suggest a link between LRRK2 and MAO, potentially of relevance in the prodromic stages of PD."
+  },
+  {
+   "pmid": "34887621",
+   "doi": "10.1021/acs.chemmater.1c01947",
+   "pmcid": "PMC8651233",
+   "title": "Inhibition of Amyloid Aggregation and Toxicity with Janus Iron Oxide Nanoparticles",
+   "journal": "Chem Mater",
+   "year": 2021,
+   "month": 8,
+   "volume": "33",
+   "issue": "16",
+   "pages": "6484-6500",
+   "authors": [
+    "Andrikopoulos N",
+    "Song Z",
+    "Wan X",
+    "Douek AM",
+    "Javed I",
+    "Fu C",
+    "Xing Y",
+    "Xin F",
+    "Li Y",
+    "Kakinen A",
+    "Koppel K",
+    "Qiao R",
+    "Whittaker AK",
+    "Kaslin J",
+    "Davis TP",
+    "Song Y",
+    "Ding F",
+    "Ke PC"
+   ],
+   "types": [
+    "Journal Article"
+   ],
+   "keywords": [
+    "Amyloid beta",
+    "IAPP",
+    "Janus nanoparticle",
+    "alpha synuclein",
+    "iron oxide nanoparticle"
+   ],
+   "abstract": "Amyloid aggregation is a ubiquitous form of protein misfolding underlying the pathologies of Alzheimer's disease (AD), Parkinson's disease (PD) and type 2 diabetes (T2D), three primary forms of human amyloid diseases. While much has been learned about the origin, diagnosis and management of these neurological and metabolic disorders, no cure is currently available due in part to the dynamic and heterogeneous nature of the toxic oligomers induced by amyloid aggregation. Here we synthesized beta casein-coated iron oxide nanoparticles (βCas IONPs) via a BPA-P(OEGA-b-DBM) block copolymer linker. Using a thioflavin T kinetic assay, transmission electron microscopy, Fourier transform infrared spectroscopy, discrete molecular dynamics simulations and cell viability assays, we examined the Janus characteristics and the inhibition potential of βCas IONPs against the aggregation of amyloid beta (Aβ), alpha synuclein (αS) and human islet amyloid polypeptide (IAPP) which are implicated in the pathologies of AD, PD and T2D. Incubation of zebrafish embryos with the amyloid proteins largely inhibited hatching and elicited reactive oxygen species, which were effectively rescued by the inhibitor. Furthermore, Aβ-induced damage to mouse brain was mitigated in vivo with the inhibitor. This study revealed the potential of Janus nanoparticles as a new nanomedicine against a diverse range of amyloid diseases."
+  },
+  {
+   "pmid": "34428400",
+   "doi": "10.1016/j.devcel.2021.07.021",
+   "pmcid": null,
+   "title": "RNA-induced inflammation and migration of precursor neurons initiates neuronal circuit regeneration in zebrafish",
+   "journal": "Dev Cell",
+   "year": 2021,
+   "month": 8,
+   "volume": "56",
+   "issue": "16",
+   "pages": "2364-2380.e8",
+   "authors": [
+    "Vandestadt C",
+    "Vanwalleghem GC",
+    "Khabooshan MA",
+    "Douek AM",
+    "Castillo HA",
+    "Li M",
+    "Schulze K",
+    "Don E",
+    "Stamatis SA",
+    "Ratnadiwakara M",
+    "Änkö ML",
+    "Scott EK",
+    "Kaslin J"
+   ],
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "keywords": [
+    "SRC",
+    "TLR3",
+    "adult neurogenesis",
+    "dsRNA",
+    "epimorphic",
+    "innate immunity",
+    "morphallactic",
+    "neural stem cell"
+   ],
+   "abstract": "Tissue regeneration and functional restoration after injury are considered as stem- and progenitor-cell-driven processes. In the central nervous system, stem cell-driven repair is slow and problematic because function needs to be restored rapidly for vital tasks. In highly regenerative vertebrates, such as zebrafish, functional recovery is rapid, suggesting a capability for fast cell production and functional integration. Surprisingly, we found that migration of dormant \"precursor neurons\" to the injury site pioneers functional circuit regeneration after spinal cord injury and controls the subsequent stem-cell-driven repair response. Thus, the precursor neurons make do before the stem cells make new. Furthermore, RNA released from the dying or damaged cells at the site of injury acts as a signal to attract precursor neurons for repair. Taken together, our data demonstrate an unanticipated role of neuronal migration and RNA as drivers of neural repair."
+  },
+  {
+   "pmid": "34073041",
+   "doi": "10.3390/ijms22115948",
+   "pmcid": "PMC8197930",
+   "title": "An Engineered sgsh Mutant Zebrafish Recapitulates Molecular and Behavioural Pathobiology of Sanfilippo Syndrome A/MPS IIIA",
+   "journal": "Int J Mol Sci",
+   "year": 2021,
+   "month": 5,
+   "volume": "22",
+   "issue": "11",
+   "pages": null,
+   "authors": [
+    "Douek AM",
+    "Amiri Khabooshan M",
+    "Henry J",
+    "Stamatis SA",
+    "Kreuder F",
+    "Ramm G",
+    "Änkö ML",
+    "Wlodkowic D",
+    "Kaslin J"
+   ],
+   "types": [
+    "Journal Article"
+   ],
+   "keywords": [
+    "CRISPR/Cas9",
+    "Sanfilippo syndrome",
+    "animal disease model",
+    "childhood dementia",
+    "heparan sulfate",
+    "lysosomal storage disorder",
+    "mucopolysaccharidosis",
+    "neuroinflammation"
+   ],
+   "abstract": "Mucopolysaccharidosis IIIA (MPS IIIA, Sanfilippo syndrome type A), a paediatric neurological lysosomal storage disease, is caused by impaired function of the enzyme N-sulfoglucosamine sulfohydrolase (SGSH) resulting in impaired catabolism of heparan sulfate glycosaminoglycan (HS GAG) and its accumulation in tissues. MPS IIIA represents a significant proportion of childhood dementias. This condition generally leads to patient death in the teenage years, yet no effective therapy exists for MPS IIIA and a complete understanding of the mechanisms of MPS IIIA pathogenesis is lacking. Here, we employ targeted CRISPR/Cas9 mutagenesis to generate a model of MPS IIIA in the zebrafish, a model organism with strong genetic tractability and amenity for high-throughput screening. The sgsh^Δex5-6^ zebrafish mutant exhibits a complete absence of Sgsh enzymatic activity, leading to progressive accumulation of HS degradation products with age. sgsh^Δex5-6^ zebrafish faithfully recapitulate diverse CNS-specific features of MPS IIIA, including neuronal lysosomal overabundance, complex behavioural phenotypes, and profound, lifelong neuroinflammation. We further demonstrate that neuroinflammation in sgsh^Δex5-6^ zebrafish is largely dependent on interleukin-1β and can be attenuated via the pharmacological inhibition of Caspase-1, which partially rescues behavioural abnormalities in sgsh^Δex5-6^ mutant larvae in a context-dependent manner. We expect the sgsh^Δex5-6^ zebrafish mutant to be a valuable resource in gaining a better understanding of MPS IIIA pathobiology towards the development of timely and effective therapeutic interventions."
+  },
+  {
+   "pmid": "33481695",
+   "doi": "10.1089/zeb.2020.1958",
+   "pmcid": null,
+   "title": "Cellular and Molecular Characterization of the Effects of the Zebrafish Embryo Genotyper Protocol",
+   "journal": "Zebrafish",
+   "year": 2021,
+   "month": 2,
+   "volume": "18",
+   "issue": "1",
+   "pages": "92-95",
+   "authors": [
+    "Douek AM",
+    "Klein EI",
+    "Kaslin J",
+    "Currie PD",
+    "Ruparelia AA"
+   ],
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "keywords": [
+    "ZEG",
+    "zebrafish embryo genotyper",
+    "zebrafish genotyping"
+   ],
+   "abstract": "The Zebrafish Embryo Genotyper (ZEG) device provides a promising tool for genotyping live embryos. Although the gross morphology and survival of embryos after the use of ZEG are unaffected, the cellular and molecular effects of the ZEG protocol remain unknown. To address this, we have examined the integrity of specific tissues, and evaluated the expression of stress-responsive genes to determine the impact of the ZEG protocol. Our analyses reveal that although ZEG results in a low-level acute stress response, no long-lasting effects are evident, supporting its utilization for a variety of downstream assays."
+  },
+  {
+   "pmid": "33441723",
+   "doi": "10.1038/s41598-020-79637-9",
+   "pmcid": "PMC7806999",
+   "title": "TEM, SEM, and STEM-based immuno-CLEM workflows offer complementary advantages",
+   "journal": "Sci Rep",
+   "year": 2021,
+   "month": 1,
+   "volume": "11",
+   "issue": "1",
+   "pages": "899",
+   "authors": [
+    "Oorschot V",
+    "Lindsey BW",
+    "Kaslin J",
+    "Ramm G"
+   ],
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "keywords": [],
+   "abstract": "Identifying endogenous tissue stem cells remains a key challenge in developmental and regenerative biology. To distinguish and molecularly characterise stem cell populations in large heterogeneous tissues, the combination of cytochemical cell markers with ultrastructural morphology is highly beneficial. Here, we realise this through workflows of multi-resolution immuno-correlative light and electron microscopy (iCLEM) methodologies. Taking advantage of the antigenicity preservation of the Tokuyasu technique, we have established robust protocols and workflows and provide a side-by-side comparison of iCLEM used in combination with scanning EM (SEM), scanning TEM (STEM), or transmission EM (TEM). Evaluation of the applications and advantages of each method highlights their practicality for the identification, quantification, and characterization of heterogeneous cell populations in small organisms, organs, or tissues in healthy and diseased states. The iCLEM techniques are broadly applicable and can use either genetically encoded or cytochemical markers on plant, animal and human tissues. We demonstrate how these protocols are particularly suited for investigating neural stem and progenitor cell populations of the vertebrate nervous system."
+  },
+  {
+   "pmid": "32165493",
+   "doi": "10.1242/dev.176750",
+   "pmcid": null,
+   "title": "Neurogenesis in the inner ear: the zebrafish statoacoustic ganglion provides new neurons from a Neurod/Nestin-positive progenitor pool well into adulthood",
+   "journal": "Development",
+   "year": 2020,
+   "month": 4,
+   "volume": "147",
+   "issue": "7",
+   "pages": null,
+   "authors": [
+    "Schwarzer S",
+    "Asokan N",
+    "Bludau O",
+    "Chae J",
+    "Kuscha V",
+    "Kaslin J",
+    "Hans S"
+   ],
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "keywords": [
+    "Inner ear",
+    "Neuronal stem cells",
+    "PNS",
+    "Zebrafish"
+   ],
+   "abstract": "The vertebrate inner ear employs sensory hair cells and neurons to mediate hearing and balance. In mammals, damaged hair cells and neurons are not regenerated. In contrast, hair cells in the inner ear of zebrafish are produced throughout life and regenerate after trauma. However, it is unknown whether new sensory neurons are also formed in the adult zebrafish statoacoustic ganglion (SAG), the sensory ganglion connecting the inner ear to the brain. Using transgenic lines and marker analysis, we identify distinct cell populations and anatomical landmarks in the juvenile and adult SAG. In particular, we analyze a Neurod/Nestin-positive progenitor pool that produces large amounts of new neurons at juvenile stages, which transitions to a quiescent state in the adult SAG. Moreover, BrdU pulse chase experiments reveal the existence of a proliferative but otherwise marker-negative cell population that replenishes the Neurod/Nestin-positive progenitor pool at adult stages. Taken together, our study represents the first comprehensive characterization of the adult zebrafish SAG showing that zebrafish, in sharp contrast to mammals, display continued neurogenesis in the SAG well beyond embryonic and larval stages."
+  },
+  {
+   "pmid": "31922181",
+   "doi": "10.1039/c9tb02375e",
+   "pmcid": null,
+   "title": "Bioinspired polynorepinephrine nanoparticles as an efficient vehicle for enhanced drug delivery",
+   "journal": "J Mater Chem B",
+   "year": 2020,
+   "month": 2,
+   "volume": "8",
+   "issue": "5",
+   "pages": "961-968",
+   "authors": [
+    "Lu Z",
+    "Douek AM",
+    "Rozario AM",
+    "Tabor RF",
+    "Kaslin J",
+    "Follink B",
+    "Teo BM"
+   ],
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "keywords": [],
+   "abstract": "An innovative drug delivery vehicle based on polynorepinephrine (PNE) with controllable size modification, high delivery efficacy and low cytotoxicity is presented. Highly monodisperse PNE nanoparticles are fabricated by the autoxidation of norepinephrine monomers in an alkaline water/ethanol mixture via stirring at room temperature. We demonstrated the facile optimization of particle size to enhance particle stability and biocompatibility by varying solvent and monomer dosage. To demonstrate the suitability and potential application of PNE particles in cancer therapy, we show that these particles are biocompatible in vitro with HeLa cells and in vivo in zebrafish embryos. After loading the anti-cancer chemotherapy drug doxorubicin (DOX) into the PNE nanoparticles, a consistent and pH responsive drug release profile of DOX was achieved in different environmental conditions. It was found that DOX loaded PNE nanoparticles (PNE/DOX) exhibit much higher pharmaceutical cytotoxicity than free DOX on HeLa cells. Furthermore, the amount of drug released was significantly enhanced in acidic environments that mimic the pH of extracellular tumour microenvironments. Taken together, the PNE nanoparticles represent a new class of melanin particles with promising potential in drug delivery and as a therapeutic platform for cancer treatment."
+  },
+  {
+   "pmid": "31978074",
+   "doi": "10.1371/journal.pone.0227258",
+   "pmcid": "PMC6980398",
+   "title": "Accelerated brain aging towards transcriptional inversion in a zebrafish model of the K115fs mutation of human PSEN2",
+   "journal": "PLoS One",
+   "year": 2020,
+   "month": 1,
+   "volume": "15",
+   "issue": "1",
+   "pages": "e0227258",
+   "authors": [
+    "Hin N",
+    "Newman M",
+    "Kaslin J",
+    "Douek AM",
+    "Lumsden A",
+    "Nik SHM",
+    "Dong Y",
+    "Zhou XF",
+    "Mañucat-Tan NB",
+    "Ludington A",
+    "Adelson DL",
+    "Pederson S",
+    "Lardelli M"
+   ],
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "keywords": [],
+   "abstract": "BACKGROUND: The molecular changes involved in Alzheimer's disease (AD) progression remain unclear since we cannot easily access antemortem human brains. Some non-mammalian vertebrates such as the zebrafish preserve AD-relevant transcript isoforms of the PRESENILIN genes lost from mice and rats. One example is PS2V, the alternative transcript isoform of the PSEN2 gene. PS2V is induced by hypoxia/oxidative stress and shows increased expression in late onset, sporadic AD brains. A unique, early onset familial AD mutation of PSEN2, K115fs, mimics the PS2V coding sequence suggesting that forced, early expression of PS2V-like isoforms may contribute to AD pathogenesis. Here we use zebrafish to model the K115fs mutation to investigate the effects of forced PS2V-like expression on the transcriptomes of young adult and aged adult brains.\n\nMETHODS: We edited the zebrafish genome to model the K115fs mutation. To explore its effects at the molecular level, we analysed the brain transcriptome and proteome of young (6-month-old) and aged (24-month-old) wild type and heterozygous mutant female sibling zebrafish. Finally, we used gene co-expression network analysis (WGCNA) to compare molecular changes in the brains of these fish to human AD.\n\nRESULTS: Young heterozygous mutant fish show transcriptional changes suggesting accelerated brain aging and increased glucocorticoid signalling. These early changes precede a transcriptional 'inversion' that leads to glucocorticoid resistance and other likely pathological changes in aged heterozygous mutant fish. Notably, microglia-associated immune responses regulated by the ETS transcription factor family are altered in both our zebrafish mutant model and in human AD. The molecular changes we observe in aged heterozygous mutant fish occur without obvious histopathology and possibly in the absence of Aβ.\n\nCONCLUSIONS: Our results suggest that forced expression of a PS2V-like isoform contributes to immune and stress responses favouring AD pathogenesis. This highlights the value of our zebrafish genetic model for exploring molecular mechanisms involved in AD pathogenesis."
+  },
+  {
+   "pmid": "31455083",
+   "doi": "10.1021/acs.nanolett.9b02771",
+   "pmcid": "PMC6742555",
+   "title": "Single-Molecular Heteroamyloidosis of Human Islet Amyloid Polypeptide",
+   "journal": "Nano Lett",
+   "year": 2019,
+   "month": 9,
+   "volume": "19",
+   "issue": "9",
+   "pages": "6535-6546",
+   "authors": [
+    "Kakinen A",
+    "Xing Y",
+    "Hegoda Arachchi N",
+    "Javed I",
+    "Feng L",
+    "Faridi A",
+    "Douek AM",
+    "Sun Y",
+    "Kaslin J",
+    "Davis TP",
+    "Higgins MJ",
+    "Ding F",
+    "Ke PC"
+   ],
+   "types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't",
+    "Research Support, U.S. Gov't, Non-P.H.S."
+   ],
+   "keywords": [
+    "IAPP",
+    "fibrillization dynamics",
+    "fragment",
+    "heteroaggregation",
+    "high-speed atomic force microscopy"
+   ],
+   "abstract": "Human amyloids and plaques uncovered post mortem are highly heterogeneous in structure and composition, yet literature concerning the heteroaggregation of amyloid proteins is extremely scarce. This knowledge deficiency is further exacerbated by the fact that peptide delivery is a major therapeutic strategy for targeting their full-length counterparts associated with the pathologies of a range of human diseases, including dementia and type 2 diabetes (T2D). Accordingly, here we examined the coaggregation of full-length human islet amyloid polypeptide (IAPP), a peptide associated with type 2 diabetes, with its primary and secondary amyloidogenic fragments 19-29 S20G and 8-20. Single-molecular aggregation dynamics was obtained by high-speed atomic force microscopy, augmented by transmission electron microscopy, X-ray diffraction, and super-resolution stimulated emission depletion microscopy. The coaggregation significantly prolonged the pause phase of fibril elongation, increasing its dwell time by 3-fold. Surprisingly, unidirectional elongation of mature fibrils, instead of protofilaments, was observed for the coaggregation, indicating a new form of tertiary protein aggregation unknown to existing theoretical models. Further in vivo zebrafish embryonic assay indicated improved survival and hatching, as well as decreased frequency and severity of developmental abnormalities for embryos treated with the heteroaggregates of IAPP with 19-29 S20G, but not with 8-20, compared to the control, indicating the therapeutic potential of 19-29 S20G against T2D."
+  },
+  {
+   "pmid": "31226596",
+   "doi": "10.1016/j.aquatox.2019.105227",
+   "pmcid": null,
+   "title": "Additives migrating from 3D-printed plastic induce developmental toxicity and neuro-behavioural alterations in early life zebrafish (Danio rerio)",
+   "journal": "Aquat Toxicol",
+   "year": 2019,
+   "month": 8,
+   "volume": "213",
+   "issue": null,
+   "pages": "105227",
+   "authors": [
+    "Walpitagama M",
+    "Carve M",
+    "Douek AM",
+    "Trestrail C",
+    "Bai Y",
+    "Kaslin J",
+    "Wlodkowic D"
+   ],
+   "types": [
+    "Journal Article"
+   ],
+   "keywords": [
+    "3D printing",
+    "Apoptosis",
+    "Behaviour",
+    "Development",
+    "Plastic",
+    "Toxicity",
+    "Zebrafish"
+   ],
+   "abstract": "The environmental impact of exposure to 3D-printed plastics as well as potential migration of toxic chemicals from 3D-printed plastics remains largely unexplored. In this work we applied leachates from plastics fabricated using a stereolithography (SLA) process to early developmental stages of zebrafish (Danio rerio) to investigate developmental toxicity and neurotoxicity. Migration of unpolymerized photoinitiator, 1-hydroxycyclohexyl phenyl ketone (1-HCHPK) from a plastic solid phase to aqueous media at up to 200 mg/L in the first 24 h was detected using gas chromatography-mass spectrometry. Both plastic extracts (LC_50_ 22.25% v/v) and 1-HCHPK (LC_50_ 60 mg/L) induced mortality and teratogenicity within 48 h of exposure. Developmental toxicity correlated with in situ generation of reactive oxygen species (ROS), an increase in lipid peroxidation and protein carbonylation markers and enhanced activity of superoxide dismutase (SOD) and glutathione-S-transferase (GST) in embryos exposed to concentrations as low as 20% v/v for plastic extracts and 16 mg/L for 1-HCHPK. ROS-induced cellular damage led to induction of caspase-dependent apoptosis which could be pharmacologically inhibited with both antioxidant ascorbic acid and a pan-caspase inhibitor. Neuro-behavioral analysis showed that exposure to plastic leachates reduced spontaneous embryonic movement in 24-36 hpf embryos. Plastic extracts in concentrations above 20% v/v induced rapid retardation of locomotion, changes in photomotor response and habituation to photic stimuli with progressive paralysis in 120 hpf larvae. Significantly decreased acetylcholinesterase (AChE) activity with lack of any CNS-specific apoptotic phenotypes as well as lack of changes in motor neuron density, axonal growth, muscle segment integrity or presence of myoseptal defects were detected upon exposure to plastic extracts during embryogenesis. Considering implications of the results for environmental risk assessment and the growing usage of 3D-printing technologies, we speculate that some 3D-printed plastic waste may represent a significant and yet very poorly uncharacterized environmental hazard that merits further investigation on a range of aquatic and terrestrial species."
+  },
+  {
+   "pmid": "30872640",
+   "doi": "10.1038/s41598-019-40734-z",
+   "pmcid": "PMC6418144",
+   "title": "Midbrain tectal stem cells display diverse regenerative capacities in zebrafish",
+   "journal": "Sci Rep",
+   "year": 2019,
+   "month": 3,
+   "volume": "9",
+   "issue": "1",
+   "pages": "4420",
+   "authors": [
+    "Lindsey BW",
+    "Aitken GE",
+    "Tang JK",
+    "Khabooshan M",
+    "Douek AM",
+    "Vandestadt C",
+    "Kaslin J"
+   ],
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "keywords": [],
+   "abstract": "How diverse adult stem and progenitor populations regenerate tissue following damage to the brain is poorly understood. In highly regenerative vertebrates, such as zebrafish, radial-glia (RG) and neuro-epithelial-like (NE) stem/progenitor cells contribute to neuronal repair after injury. However, not all RG act as neural stem/progenitor cells during homeostasis in the zebrafish brain, questioning the role of quiescent RG (qRG) post-injury. To understand the function of qRG during regeneration, we performed a stab lesion in the adult midbrain tectum to target a population of homeostatic qRG, and investigated their proliferative behaviour, differentiation potential, and Wnt/β-catenin signalling. EdU-labelling showed a small number of proliferating qRG after injury (pRG) but that progeny are restricted to RG. However, injury promoted proliferation of NE progenitors in the internal tectal marginal zone (TMZi) resulting in amplified regenerative neurogenesis. Increased Wnt/β-catenin signalling was detected in TMZi after injury whereas homeostatic levels of Wnt/β-catenin signalling persisted in qRG/pRG. Attenuation of Wnt signalling suggested that the proliferative response post-injury was Wnt/β-catenin-independent. Our results demonstrate that qRG in the tectum have restricted capability in neuronal repair, highlighting that RG have diverse functions in the zebrafish brain. Furthermore, these findings suggest that endogenous stem cell compartments compensate lost tissue by amplifying homeostatic growth."
+  },
+  {
+   "pmid": "30858575",
+   "doi": "10.1038/s41598-019-41009-3",
+   "pmcid": "PMC6411978",
+   "title": "High glucose levels affect retinal patterning during zebrafish embryogenesis",
+   "journal": "Sci Rep",
+   "year": 2019,
+   "month": 3,
+   "volume": "9",
+   "issue": "1",
+   "pages": "4121",
+   "authors": [
+    "Singh A",
+    "Castillo HA",
+    "Brown J",
+    "Kaslin J",
+    "Dwyer KM",
+    "Gibert Y"
+   ],
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "keywords": [],
+   "abstract": "Maternal hyperglycaemia has a profound impact on the developing foetus and increases the risk of developing abnormalities like obesity, impaired glucose tolerance and insulin secretory defects in the post-natal life. Increased levels of glucose in the blood stream due to diabetes causes visual disorders like retinopathy. However, the impact of maternal hyperglycaemia due to pre-existing or gestational diabetes on the developing foetal retina is unknown. The aim of this work was to study the effect of hyperglycaemia on the developing retina using zebrafish as a vertebrate model. Wild-type and transgenic zebrafish embryos were exposed to 0, 4 and 5% D-Glucose in a pulsatile manner to mimic the fluctuations in glycaemia experienced by the developing foetus in pregnant women with diabetes. The zebrafish embryos displayed numerous ocular defects associated with altered retinal cell layer thickness, increased presence of macrophages, and decreased number of Müeller glial and retinal ganglion cells following high-glucose exposure. We have developed a model of gestational hyperglycaemia using the zebrafish embryo to study the effect of hyperglycaemia on the developing embryonic retina. The data suggests that glucose exposure is detrimental to the development of embryonic retina and the legacy of this exposure may extend into adulthood. These data suggest merit in retinal assessment in infants born to mothers with pre-existing and gestational diabetes both in early and adult life."
+  },
+  {
+   "pmid": "30585775",
+   "doi": "10.1089/zeb.2018.1669",
+   "pmcid": null,
+   "title": "Fluorescently Labeled TracrRNA Improves Work Flow and Facilitates Successful Genome Editing in Zebrafish",
+   "journal": "Zebrafish",
+   "year": 2019,
+   "month": 2,
+   "volume": "16",
+   "issue": "1",
+   "pages": "135-137",
+   "authors": [
+    "Hamimi M",
+    "Khabooshan M",
+    "Castillo HA",
+    "Kaslin J"
+   ],
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "keywords": [
+    "CRISPR",
+    "knockin",
+    "knockout",
+    "loss-of-function",
+    "mutant",
+    "teleost"
+   ],
+   "abstract": "Gene editing using clustered regularly interspaced short palindromic repeats (CRISPR) is widely used throughout the zebrafish community for the generation of knockouts and knockins. One of the bottlenecks that exists during the process is the laborious screening of injected embryos for F0 founder fish or CRISPants, weeks after the injection date. In this study we show that the use of fluorescently tagged tracrRNA and sorting for fluorescent embryos as early as the 512-cell stage using stereomicroscope significantly improve yield of fish with successfully CRISPR/Cas9-edited genomes. This is a cost-effective strategy that significantly improves workflow and efficacy in genome editing in particular for less experienced researchers."
+  },
+  {
+   "pmid": "30422102",
+   "doi": "10.1089/zeb.2018.1684",
+   "pmcid": null,
+   "title": "A Modular Millifluidic Homeostatic Imaging Plate for Imaging of Larval Zebrafish",
+   "journal": "Zebrafish",
+   "year": 2019,
+   "month": 2,
+   "volume": "16",
+   "issue": "1",
+   "pages": "37-46",
+   "authors": [
+    "Friedrich T",
+    "Douek AM",
+    "Vandestadt C",
+    "Wlodkowic D",
+    "Kaslin J"
+   ],
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "keywords": [
+    "3D printing",
+    "bioassay",
+    "imaging",
+    "millifluidics",
+    "regeneration",
+    "zebrafish"
+   ],
+   "abstract": "Zebrafish larvae are suitable in vivo models for toxicological and pharmacological screens due to their transparency, small size, ex utero development, and genetic and physiological similarity to humans. Using modern imaging techniques, cells and tissues can be dynamically visualized over several days in multiple zebrafish larvae. However, precise specimen immobilization and maintenance of homeostatic conditions remain a challenge for longitudinal studies. A highly customizable mounting configuration with inbuilt means of controlling temperature and media flow would therefore be a valuable tool to facilitate long-term imaging of a large number of specimens. Using three-dimensional printing, we have developed a millifluidic, modular homeostatic imaging plate (HIP), which consists of a customizable sample insert and a temperature-controlled incubation chamber that is continuously perfused, providing an ideal environment for long-term experiments where homeostatic conditions are desired. The HIP is cheap to produce, has a standard microtiter well plate format, and can be fitted to most microscopes. We used the device to image dynamic regeneration of spinal cord neurons. The flexibility and adaptability of the HIP facilitate long-term in vivo imaging of many samples, and can be easily adapted to suit a broad range of specimens."
+  },
+  {
+   "pmid": "30447699",
+   "doi": "10.1186/s13064-018-0122-9",
+   "pmcid": "PMC6240426",
+   "title": "Different Fgfs have distinct roles in regulating neurogenesis after spinal cord injury in zebrafish",
+   "journal": "Neural Dev",
+   "year": 2018,
+   "month": 11,
+   "volume": "13",
+   "issue": "1",
+   "pages": "24",
+   "authors": [
+    "Goldshmit Y",
+    "Tang JKKY",
+    "Siegel AL",
+    "Nguyen PD",
+    "Kaslin J",
+    "Currie PD",
+    "Jusuf PR"
+   ],
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "keywords": [
+    "C-met",
+    "Fgf2",
+    "Fgf3",
+    "Fgf8",
+    "Islet 1",
+    "Motor neuron",
+    "Neural regeneration"
+   ],
+   "abstract": "BACKGROUND: Despite conserved developmental processes and organization of the vertebrate central nervous system, only some vertebrates including zebrafish can efficiently regenerate neural damage including after spinal cord injury. The mammalian spinal cord shows very limited regeneration and neurogenesis, resulting in permanent life-long functional impairment. Therefore, there is an urgent need to identify the cellular and molecular mechanisms that can drive efficient vertebrate neurogenesis following injury. A key pathway implicated in zebrafish neurogenesis is fibroblast growth factor signaling.\n\nMETHODS: In the present study we investigated the roles of distinct fibroblast growth factor members and their receptors in facilitating different aspects of neural development and regeneration at different timepoints following spinal cord injury. After spinal cord injury in adults and during larval development, loss and/or gain of Fgf signaling was combined with immunohistochemistry, in situ hybridization and transgenes marking motor neuron populations in in vivo zebrafish and in vitro mammalian PC12 cell culture models.\n\nRESULTS: Fgf3 drives neurogenesis of Islet1 expressing motor neuron subtypes and mediate axonogenesis in cMet expressing motor neuron subtypes. We also demonstrate that the role of Fgf members are not necessarily simple recapitulating development. During development Fgf2, Fgf3 and Fgf8 mediate neurogenesis of Islet1 expressing neurons and neuronal sprouting of both, Islet1 and cMet expressing motor neurons. Strikingly in mammalian PC12 cells, all three Fgfs increased cell proliferation, however, only Fgf2 and to some extent Fgf8, but not Fgf3 facilitated neurite outgrowth.\n\nCONCLUSIONS: This study demonstrates differential Fgf member roles during neural development and adult regeneration, including in driving neural proliferation and neurite outgrowth of distinct spinal cord neuron populations, suggesting that factors including Fgf type, age of the organism, timing of expression, requirements for different neuronal populations could be tailored to best drive all of the required regenerative processes."
+  },
+  {
+   "pmid": "29902500",
+   "doi": "10.1016/j.pneurobio.2018.06.004",
+   "pmcid": null,
+   "title": "The role of neuro-epithelial-like and radial-glial stem and progenitor cells in development, plasticity, and repair",
+   "journal": "Prog Neurobiol",
+   "year": 2018,
+   "month": 11,
+   "volume": "170",
+   "issue": null,
+   "pages": "99-114",
+   "authors": [
+    "Lindsey BW",
+    "Hall ZJ",
+    "Heuzé A",
+    "Joly JS",
+    "Tropepe V",
+    "Kaslin J"
+   ],
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Review"
+   ],
+   "keywords": [],
+   "abstract": "Neural stem and progenitor cells (NSPCs) are the primary source of new neurons in the brain and serve critical roles in tissue homeostasis and plasticity throughout life. Within the vertebrate brain, NSPCs are located within distinct neurogenic niches differing in their location, cellular composition, and proliferative behaviour. Heterogeneity in the NSPC population is hypothesized to reflect varying capacities for neurogenesis, plasticity and repair between different neurogenic zones. Since the discovery of adult neurogenesis, studies have predominantly focused on the behaviour and biological significance of adult NSPCs (aNSPCs) in rodents. However, compared to rodents, who show lifelong neurogenesis in only two restricted neurogenic niches, zebrafish exhibit constitutive neurogenesis across multiple stem cell niches that provide new neurons to every major brain division. Accordingly, zebrafish are a powerful model to probe the unique cellular and molecular profiles of NSPCs and investigate how these profiles govern tissue homeostasis and regenerative plasticity within distinct stem cell populations over time. Amongst the NSPC populations residing in the zebrafish central nervous system (CNS), proliferating radial-glia, quiescent radial-glia and neuro-epithelial-like cells comprise the majority. Here, we provide insight into the extent to which these distinct NSPC populations function and mature during development, respond to experience, and contribute to successful CNS regeneration in teleost fish. Together, our review brings to light the dynamic biological roles of these individual NSPC populations and showcases their diverse regenerative modes to achieve vertebrate brain repair later in life."
+  },
+  {
+   "pmid": "30424050",
+   "doi": "10.3390/mi9030116",
+   "pmcid": "PMC6187831",
+   "title": "Characterization of 3D-Printed Moulds for Soft Lithography of Millifluidic Devices",
+   "journal": "Micromachines (Basel)",
+   "year": 2018,
+   "month": 3,
+   "volume": "9",
+   "issue": "3",
+   "pages": null,
+   "authors": [
+    "Mohd Fuad N",
+    "Carve M",
+    "Kaslin J",
+    "Wlodkowic D"
+   ],
+   "types": [
+    "Journal Article"
+   ],
+   "keywords": [
+    "Lab-on-a-Chip",
+    "biodevices",
+    "biotests",
+    "material jetting",
+    "millifluidic",
+    "polydimethylsiloxane",
+    "soft lithography",
+    "stereolithography"
+   ],
+   "abstract": "Increased demand for inexpensive and rapid prototyping methods for micro- and millifluidic lab-on-a-chip (LOC) devices has stimulated considerable interest in alternative cost-effective fabrication techniques. Additive manufacturing (AM)-also called three-dimensional (3D) printing-provides an attractive alternative to conventional fabrication techniques. AM has been used to produce LOC master moulds from which positive replicas are made using soft-lithography and a biocompatible elastomer, poly(dimethylsiloxane) (PDMS). Here we characterize moulds made using two AM methods-stereolithography (SLA) and material-jetting (MJ)-and the positive replicas produced by soft lithography and PDMS moulding. The results showed that SLA, more than MJ, produced finer part resolution and finer tuning of feature geometry. Furthermore, as assessed by zebrafish (Danio rerio) biotoxicity tests, there was no toxicity observed in SLA and MJ moulded PDMS replicas. We conclude that SLA, utilizing commercially available printers and resins, combined with PDMS soft-lithography, is a simple and easily accessible technique that lends its self particularly well to the fabrication of biocompatible millifluidic devices, highly suited to the in-situ analysis of small model organisms."
+  },
+  {
+   "pmid": "28963892",
+   "doi": "10.1016/j.scitotenv.2017.09.260",
+   "pmcid": null,
+   "title": "Unsuitable use of DMSO for assessing behavioral endpoints in aquatic model species",
+   "journal": "Sci Total Environ",
+   "year": 2018,
+   "month": 2,
+   "volume": "615",
+   "issue": null,
+   "pages": "107-114",
+   "authors": [
+    "Huang Y",
+    "Cartlidge R",
+    "Walpitagama M",
+    "Kaslin J",
+    "Campana O",
+    "Wlodkowic D"
+   ],
+   "types": [
+    "Journal Article"
+   ],
+   "keywords": [
+    "Aquatic",
+    "Behavior",
+    "DMSO",
+    "Solvent",
+    "Sub-lethal",
+    "Toxicity"
+   ],
+   "abstract": "Dimethyl sulfoxide (DMSO) is a universally used aprotic solvent with the ability to permeate biological membranes and thus is commonly used to achieve appropriate biological availability of hydrophobic toxicants. While DMSO as a carrier medium has a reportedly low toxicity and is routinely employed in ecotoxicology, very little is known about its effect on dynamic behavioral parameters. This study presents a comparative analysis of the lethal and behavioral effects of exposures to DMSO concentrations of 0.1-10% on several test species such as: neonates of the freshwater crustacean Daphnia magna, nauplii of the marine crustacean Artemia franciscana, the marine crustacean Allorchestes compressa, embryos and larvae of the freshwater fish Danio rerio. The results demonstrated that DMSO did not cause statistically significant mortality even at concentrations close to 1% but induced clear and significant behavioral abnormalities in response to sublethal concentrations on all test species. These included hypoactivity syndrome in A. franciscana, A. compressa, D. magna and zebrafish larvae while a slight time-dependent hyperactivity response was observed in zebrafish embryos. For the majority of test species, behavioral changes such as moving distance, acceleration and burst movement were often observed during the first hours of exposure. These results indicate that caution should be exercised when using DMSO as a carrier solvent in experiments assessing behavioral endpoints."
+  },
+  {
+   "pmid": "29242584",
+   "doi": "10.1038/s41598-017-17898-7",
+   "pmcid": "PMC5730563",
+   "title": "Mis-expression of grainyhead-like transcription factors in zebrafish leads to defects in enveloping layer (EVL) integrity, cellular morphogenesis and axial extension",
+   "journal": "Sci Rep",
+   "year": 2017,
+   "month": 12,
+   "volume": "7",
+   "issue": "1",
+   "pages": "17607",
+   "authors": [
+    "Miles LB",
+    "Darido C",
+    "Kaslin J",
+    "Heath JK",
+    "Jane SM",
+    "Dworkin S"
+   ],
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "keywords": [],
+   "abstract": "The grainyhead-like (grhl) transcription factors play crucial roles in craniofacial development, epithelial morphogenesis, neural tube closure, and dorso-ventral patterning. By utilising the zebrafish to differentially regulate expression of family members grhl2b and grhl3, we show that both genes regulate epithelial migration, particularly convergence-extension (CE) type movements, during embryogenesis. Genetic deletion of grhl3 via CRISPR/Cas9 results in failure to complete epiboly and pre-gastrulation embryonic rupture, whereas morpholino (MO)-mediated knockdown of grhl3 signalling leads to aberrant neural tube morphogenesis at the midbrain-hindbrain boundary (MHB), a phenotype likely due to a compromised overlying enveloping layer (EVL). Further disruptions of grhl3-dependent pathways (through co-knockdown of grhl3 with target genes spec1 and arhgef19) confirm significant MHB morphogenesis and neural tube closure defects. Concomitant MO-mediated disruption of both grhl2b and grhl3 results in further extensive CE-like defects in body patterning, notochord and somite morphogenesis. Interestingly, over-expression of either grhl2b or grhl3 also leads to numerous phenotypes consistent with disrupted cellular migration during gastrulation, including embryo dorsalisation, axial duplication and impaired neural tube migration leading to cyclopia. Taken together, our study ascribes novel roles to the Grhl family in the context of embryonic development and morphogenesis."
+  },
+  {
+   "pmid": "28296621",
+   "doi": "10.1089/zeb.2017.1418",
+   "pmcid": null,
+   "title": "Optical Projection Tomography as a Novel Method to Visualize and Quantitate Whole-Brain Patterns of Cell Proliferation in the Adult Zebrafish Brain",
+   "journal": "Zebrafish",
+   "year": 2017,
+   "month": 12,
+   "volume": "14",
+   "issue": "6",
+   "pages": "574-577",
+   "authors": [
+    "Lindsey BW",
+    "Kaslin J"
+   ],
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "keywords": [
+    "brain development",
+    "clearing",
+    "neurogenesis",
+    "regeneration",
+    "stem cell proliferation",
+    "three-dimensional imaging"
+   ],
+   "abstract": "How distinct cell populations are distributed in three-dimensional space under homeostasis or following injury, neurodegeneration, or with senescence can teach us much about brain-wide patterns and signaling along the neuroaxis. Visualizing individual cell populations in the mature vertebrate central nervous system (CNS) has remained a challenge as a result of difficulty clearing adult brain tissue or limitations in imaging depth or resolution. We have developed a simple clearing and imaging pipeline optimally suited for the adult zebrafish brain to investigate changes in patterns of cell proliferation in wild-type and transgenic backgrounds that can easily be quantified and represented using FIJI and IMARIS software."
+  },
+  {
+   "pmid": "28459441",
+   "doi": "10.1038/nn.4558",
+   "pmcid": null,
+   "title": "Mural lymphatic endothelial cells regulate meningeal angiogenesis in the zebrafish",
+   "journal": "Nat Neurosci",
+   "year": 2017,
+   "month": 6,
+   "volume": "20",
+   "issue": "6",
+   "pages": "774-783",
+   "authors": [
+    "Bower NI",
+    "Koltowska K",
+    "Pichol-Thievend C",
+    "Virshup I",
+    "Paterson S",
+    "Lagendijk AK",
+    "Wang W",
+    "Lindsey BW",
+    "Bent SJ",
+    "Baek S",
+    "Rondon-Galeano M",
+    "Hurley DG",
+    "Mochizuki N",
+    "Simons C",
+    "Francois M",
+    "Wells CA",
+    "Kaslin J",
+    "Hogan BM"
+   ],
+   "types": [
+    "Journal Article"
+   ],
+   "keywords": [],
+   "abstract": "Mural cells of the vertebrate brain maintain vascular integrity and function, play roles in stroke and are involved in maintenance of neural stem cells. However, the origins, diversity and roles of mural cells remain to be fully understood. Using transgenic zebrafish, we identified a population of isolated mural lymphatic endothelial cells surrounding meningeal blood vessels. These meningeal mural lymphatic endothelial cells (muLECs) express lymphatic endothelial cell markers and form by sprouting from blood vessels. In larvae, muLECs develop from a lymphatic endothelial loop in the midbrain into a dispersed, nonlumenized mural lineage. muLEC development requires normal signaling through the Vegfc-Vegfd-Ccbe1-Vegfr3 pathway. Mature muLECs produce vascular growth factors and accumulate low-density lipoproteins from the bloodstream. We find that muLECs are essential for normal meningeal vascularization. Together, these data identify an unexpected lymphatic lineage and developmental mechanism necessary for establishing normal meningeal blood vasculature."
+  },
+  {
+   "pmid": "28289134",
+   "doi": "10.1242/dev.144907",
+   "pmcid": null,
+   "title": "Distinct roles of neuroepithelial-like and radial glia-like progenitor cells in cerebellar regeneration",
+   "journal": "Development",
+   "year": 2017,
+   "month": 4,
+   "volume": "144",
+   "issue": "8",
+   "pages": "1462-1471",
+   "authors": [
+    "Kaslin J",
+    "Kroehne V",
+    "Ganz J",
+    "Hans S",
+    "Brand M"
+   ],
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "keywords": [
+    "Cerebellum",
+    "Neural stem cell",
+    "Neurogenesis",
+    "Radial glia",
+    "Regeneration",
+    "Zebrafish"
+   ],
+   "abstract": "Zebrafish can regenerate after brain injury, and the regenerative process is driven by resident stem cells. Stem cells are heterogeneous in the vertebrate brain, but the significance of having heterogeneous stem cells in regeneration is not understood. Limited availability of specific stem cells might impair the regeneration of particular cell lineages. We studied regeneration of the adult zebrafish cerebellum, which contains two major stem and progenitor cell types: ventricular zone and neuroepithelial cells. Using conditional lineage tracing we demonstrate that cerebellar regeneration depends on the availability of specific stem cells. Radial glia-like cells are thought to be the predominant stem cell type in homeostasis and after injury. However, we find that radial glia-like cells play a minor role in adult cerebellar neurogenesis and in recovery after injury. Instead, we find that neuroepithelial cells are the predominant stem cell type supporting cerebellar regeneration after injury. Zebrafish are able to regenerate many, but not all, cell types in the cerebellum, which emphasizes the need to understand the contribution of different adult neural stem and progenitor cell subtypes in the vertebrate central nervous system."
+  },
+  {
+   "pmid": "29386991",
+   "doi": "10.3389/fnins.2017.00750",
+   "pmcid": "PMC5776138",
+   "title": "A Whole Brain Staining, Embedding, and Clearing Pipeline for Adult Zebrafish to Visualize Cell Proliferation and Morphology in 3-Dimensions",
+   "journal": "Front Neurosci",
+   "year": 2017,
+   "month": 1,
+   "volume": "11",
+   "issue": null,
+   "pages": "750",
+   "authors": [
+    "Lindsey BW",
+    "Douek AM",
+    "Loosli F",
+    "Kaslin J"
+   ],
+   "types": [
+    "Journal Article"
+   ],
+   "keywords": [
+    "development",
+    "macro-imaging",
+    "medaka",
+    "neurogenesis",
+    "optical projection tomography",
+    "regeneration",
+    "stem cell senescence",
+    "tissue clearing"
+   ],
+   "abstract": "The field of macro-imaging has grown considerably with the appearance of innovative clearing methods and confocal microscopes with lasers capable of penetrating increasing tissue depths. The ability to visualize and model the growth of whole organs as they develop from birth, or with manipulation, disease or injury, provides new ways of thinking about development, tissue-wide signaling, and cell-to-cell interactions. The zebrafish (Danio rerio) has ascended from a predominantly developmental model to a leading adult model of tissue regeneration. The unmatched neurogenic and regenerative capacity of the mature central nervous system, in particular, has received much attention, however tools to interrogate the adult brain are sparse. At present there exists no straightforward methods of visualizing changes in the whole adult brain in 3-dimensions (3-D) to examine systemic patterns of cell proliferation or cell populations of interest under physiological, injury, or diseased conditions. The method presented here is the first of its kind to offer an efficient step-by-step pipeline from intraperitoneal injections of the proliferative marker, 5-ethynyl-2'-deoxyuridine (EdU), to whole brain labeling, to a final embedded and cleared brain sample suitable for 3-D imaging using optical projection tomography (OPT). Moreover, this method allows potential for imaging GFP-reporter lines and cell-specific antibodies in the presence or absence of EdU. The small size of the adult zebrafish brain, the highly consistent degree of EdU labeling, and the use of basic clearing agents, benzyl benzoate, and benzyl alcohol, makes this method highly tractable for most laboratories interested in understanding the vertebrate central nervous system in health and disease. Post-processing of OPT-imaged adult zebrafish brains injected with EdU illustrate that proliferative patterns in EdU can readily be observed and analyzed using IMARIS and/or FIJI/IMAGEJ software. This protocol will be a valuable tool to unlock new ways of understanding systemic patterns in cell proliferation in the healthy and injured brain, brain-wide cellular interactions, stem cell niche development, and changes in brain morphology."
+  },
+  {
+   "pmid": "27883058",
+   "doi": "10.1038/srep37678",
+   "pmcid": "PMC5121889",
+   "title": "Role of ectonucleotide pyrophosphatase/phosphodiesterase 2 in the midline axis formation of zebrafish",
+   "journal": "Sci Rep",
+   "year": 2016,
+   "month": 11,
+   "volume": "6",
+   "issue": null,
+   "pages": "37678",
+   "authors": [
+    "Frisca F",
+    "Colquhoun D",
+    "Goldshmit Y",
+    "Änkö ML",
+    "Pébay A",
+    "Kaslin J"
+   ],
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "keywords": [],
+   "abstract": "Lysophosphatidic acid (LPA) is a unique bioactive lysophospholipid that induces pleiotropic effects in various cell types and organisms by acting on its specific receptors. LPA is mainly synthetised extracellularly by the ectonucleotide pyrophosphatase/phosphodiesterase 2/autotaxin (enpp2). Altered LPA signalling is associated with embryonic abnormalities, suggesting critical roles for LPA during development. However, the role of LPA signalling during early embryogenesis is not well established. We demonstrate that enpp2/LPA signalling in the early zebrafish embryo results in altered axis and midline formation, defects in left right (L-R) patterning, ciliogenesis of the Kupffer's vesicle (KV), through the modulation of cell migration during gastrulation in a lpar_1-3_ Rho/ROCK-dependant manner. Overall, this study demonstrates an essential role of enpp2/LPA signalling during early embryogenesis."
+  },
+  {
+   "pmid": "26506399",
+   "doi": "10.1021/acs.est.5b03838",
+   "pmcid": null,
+   "title": "Automated Lab-on-a-Chip Technology for Fish Embryo Toxicity Tests Performed under Continuous Microperfusion (μFET)",
+   "journal": "Environ Sci Technol",
+   "year": 2015,
+   "month": 12,
+   "volume": "49",
+   "issue": "24",
+   "pages": "14570-8",
+   "authors": [
+    "Zhu F",
+    "Wigh A",
+    "Friedrich T",
+    "Devaux A",
+    "Bony S",
+    "Nugegoda D",
+    "Kaslin J",
+    "Wlodkowic D"
+   ],
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "keywords": [],
+   "abstract": "The fish embryo toxicity (FET) biotest has gained popularity as one of the alternative approaches to acute fish toxicity tests in chemical hazard and risk assessment. Despite the importance and common acceptance of FET, it is still performed in multiwell plates and requires laborious and time-consuming manual manipulation of specimens and solutions. This work describes the design and validation of a microfluidic Lab-on-a-Chip technology for automation of the zebrafish embryo toxicity test common in aquatic ecotoxicology. The innovative device supports rapid loading and immobilization of large numbers of zebrafish embryos suspended in a continuous microfluidic perfusion as a means of toxicant delivery. Furthermore, we also present development of a customized mechatronic automation interface that includes a high-resolution USB microscope, LED cold light illumination, and miniaturized 3D printed pumping manifolds that were integrated to enable time-resolved in situ analysis of developing fish embryos. To investigate the applicability of the microfluidic FET (μFET) in toxicity testing, copper sulfate, phenol, ethanol, caffeine, nicotine, and dimethyl sulfoxide were tested as model chemical stressors. Results obtained on a chip-based system were compared with static protocols performed in microtiter plates. This work provides evidence that FET analysis performed under microperfusion opens a brand new alternative for inexpensive automation in aquatic ecotoxicology."
+  },
+  {
+   "pmid": "26734114",
+   "doi": "10.1063/1.4939031",
+   "pmcid": "PMC4691254",
+   "title": "Assessment of the biocompatibility of three-dimensional-printed polymers using multispecies toxicity tests",
+   "journal": "Biomicrofluidics",
+   "year": 2015,
+   "month": 11,
+   "volume": "9",
+   "issue": "6",
+   "pages": "061103",
+   "authors": [
+    "Zhu F",
+    "Friedrich T",
+    "Nugegoda D",
+    "Kaslin J",
+    "Wlodkowic D"
+   ],
+   "types": [
+    "Journal Article"
+   ],
+   "keywords": [],
+   "abstract": "Additive manufacturing was adopted in multiple fields of life sciences. It is also becoming a popular tool for rapid prototyping of microfluidic and biomedical devices. Limited studies have been performed to investigate the biological implications of using 3D printed polymers. Here we assessed the biocompatibility of seven commercially available polymers, using a battery of standardized bioassays for chemical risk assessment. Our data show that leachates from photopolymers substrata appear to be very toxic to vertebrates and several invertebrate indicator organisms. These results demonstrate significant consequences for the use of selected photopolymers in the fabrication of bio-devices."
+  },
+  {
+   "pmid": "26339325",
+   "doi": "10.1063/1.4927379",
+   "pmcid": "PMC4514717",
+   "title": "Three-dimensional printed millifluidic devices for zebrafish embryo tests",
+   "journal": "Biomicrofluidics",
+   "year": 2015,
+   "month": 7,
+   "volume": "9",
+   "issue": "4",
+   "pages": "046502",
+   "authors": [
+    "Zhu F",
+    "Skommer J",
+    "Macdonald NP",
+    "Friedrich T",
+    "Kaslin J",
+    "Wlodkowic D"
+   ],
+   "types": [
+    "Journal Article"
+   ],
+   "keywords": [],
+   "abstract": "Implementations of Lab-on-a-Chip technologies for in-situ analysis of small model organisms and embryos (both invertebrate and vertebrate) are attracting an increasing interest. A significant hurdle to widespread applications of microfluidic and millifluidic devices for in-situ analysis of small model organisms is the access to expensive clean room facilities and complex microfabrication technologies. Furthermore, these resources require significant investments and engineering know-how. For example, poly(dimethylsiloxane) soft lithography is still largely unattainable to the gross majority of biomedical laboratories willing to pursue development of chip-based platforms. They often turn instead to readily available but inferior classical solutions. We refer to this phenomenon as workshop-to-bench gap of bioengineering science. To tackle the above issues, we examined the capabilities of commercially available Multi-Jet Modelling (MJM) and Stereolithography (SLA) systems for low volume fabrication of optical-grade millifluidic devices designed for culture and biotests performed on millimetre-sized specimens such as zebrafish embryos. The selected 3D printing technologies spanned a range from affordable personal desktop systems to high-end professional printers. The main motivation of our work was to pave the way for off-the-shelf and user-friendly 3D printing methods in order to rapidly and inexpensively build optical-grade millifluidic devices for customized studies on small model organisms. Compared with other rapid prototyping technologies such as soft lithography and infrared laser micromachining in poly(methyl methacrylate), we demonstrate that selected SLA technologies can achieve user-friendly and rapid production of prototypes, superior feature reproduction quality, and comparable levels of optical transparency. A caution need to be, however, exercised as majority of tested SLA and MJM resins were found toxic and caused significant developmental abnormalities in zebrafish embryos. Taken together, our data demonstrate that SLA technologies can be used for rapid and accurate production of devices for biomedical research. However, polymer biotoxicity needs to be carefully evaluated."
+  },
+  {
+   "pmid": "25541251",
+   "doi": "10.1016/j.neuroscience.2014.12.020",
+   "pmcid": null,
+   "title": "Decreased anti-regenerative effects after spinal cord injury in spry4-/- mice",
+   "journal": "Neuroscience",
+   "year": 2015,
+   "month": 2,
+   "volume": "287",
+   "issue": null,
+   "pages": "104-12",
+   "authors": [
+    "Goldshmit Y",
+    "Frisca F",
+    "Kaslin J",
+    "Pinto AR",
+    "Tang JK",
+    "Pébay A",
+    "Pinkas-Kramarski R",
+    "Currie PD"
+   ],
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "keywords": [
+    "astrocytes",
+    "inflammation",
+    "spinal cord injury",
+    "spry4−/−"
+   ],
+   "abstract": "Previously, we have demonstrated a role for fibroblast growth factor (Fgf) in spinal cord regeneration in both zebrafish and mouse. We have shown that exogenous Fgf2 treatment attenuates astrocytic gliosis and induces glia cells to become progenitors that undergo neurogenesis as well as differentiating into bipolar astrocytes that support axonal regeneration (Goldshmit et al., 2012, 2014). One of the downstream signaling target genes of Fgf is spry4, which acts as a feedback inhibitor for Fgf signaling. In this study we examined the effects of increased endogenous Fgf signaling, in spry4-/- mice, on the early events that occur after spinal cord injury (SCI). We demonstrate that in spry4-/- mice inflammatory responses, such as tumor necrosis factor α (TNFα) secretion and macrophage/neutrophil invasion into the lesion site are reduced. In addition, astrocytic gliosis is attenuated and neuronal survival is increased. These results further support a pro-regenerative role of Fgf after SCI, and suggest that increased endogenous Fgf signaling after SCI may contribute to functional recovery and therefore presents this pathway as a target for new therapy development."
+  },
+  {
+   "pmid": "25231569",
+   "doi": "10.1111/ejn.12729",
+   "pmcid": null,
+   "title": "Sensory-specific modulation of adult neurogenesis in sensory structures is associated with the type of stem cell present in the neurogenic niche of the zebrafish brain",
+   "journal": "Eur J Neurosci",
+   "year": 2014,
+   "month": 12,
+   "volume": "40",
+   "issue": "11",
+   "pages": "3591-607",
+   "authors": [
+    "Lindsey BW",
+    "Di Donato S",
+    "Kaslin J",
+    "Tropepe V"
+   ],
+   "types": [
+    "Journal Article"
+   ],
+   "keywords": [
+    "Danio rerio",
+    "adult neural stem cells",
+    "adult neurogenesis",
+    "neurogenic plasticity",
+    "sensory enrichment/deprivation"
+   ],
+   "abstract": "Teleost fishes retain populations of adult stem/progenitor cells within multiple primary sensory processing structures of the mature brain. Though it has commonly been thought that their ability to give rise to adult-born neurons is mainly associated with continuous growth throughout life, whether a relationship exists between the processing function of these structures and the addition of new neurons remains unexplored. We investigated the ultrastructural organisation and modality-specific neurogenic plasticity of niches located in chemosensory (olfactory bulb, vagal lobe) and visual processing (periventricular grey zone, torus longitudinalis) structures of the adult zebrafish (Danio rerio) brain. Transmission electron microscopy showed that the cytoarchitecture of sensory niches includes many of the same cellular morphologies described in forebrain niches. We demonstrate that cells with a radial-glial phenotype are present in chemosensory niches, while the niche of the caudal tectum contains putative neuroepithelial-like cells instead. This was supported by immunohistochemical evidence showing an absence of glial markers, including glial fibrillary acidic protein, glutamine synthetase, and S100β in the tectum. By exposing animals to sensory assays we further illustrate that stem/progenitor cells and their neuronal progeny within sensory structures respond to modality-specific stimulation at distinct stages in the process of adult neurogenesis - chemosensory niches at the level of neuronal survival and visual niches in the size of the stem/progenitor population. Our data suggest that the adult brain has the capacity for sensory-specific modulation of adult neurogenesis and that this property may be associated with the type of stem cell present in the niche."
+  },
+  {
+   "pmid": "24683512",
+   "doi": "10.1002/brb3.172",
+   "pmcid": "PMC3967535",
+   "title": "Fgf2 improves functional recovery-decreasing gliosis and increasing radial glia and neural progenitor cells after spinal cord injury",
+   "journal": "Brain Behav",
+   "year": 2014,
+   "month": 3,
+   "volume": "4",
+   "issue": "2",
+   "pages": "187-200",
+   "authors": [
+    "Goldshmit Y",
+    "Frisca F",
+    "Pinto AR",
+    "Pébay A",
+    "Tang JK",
+    "Siegel AL",
+    "Kaslin J",
+    "Currie PD"
+   ],
+   "types": [
+    "Journal Article"
+   ],
+   "keywords": [
+    "Astroglia",
+    "GFAP",
+    "Pax6",
+    "Sox2",
+    "nestin",
+    "progenitors",
+    "regeneration",
+    "spinal cord injury"
+   ],
+   "abstract": "OBJECTIVES: A major impediment for recovery after mammalian spinal cord injury (SCI) is the glial scar formed by proliferating reactive astrocytes. Finding factors that may reduce glial scarring, increase neuronal survival, and promote neurite outgrowth are of major importance for improving the outcome after SCI. Exogenous fibroblast growth factor (Fgf) has been shown to decrease injury volume and improve functional outcome; however, the mechanisms by which this is mediated are still largely unknown.\n\nMETHODS: In this study, Fgf2 was administered for 2 weeks in mice subcutaneously, starting 30 min after spinal cord hemisection.\n\nRESULTS: Fgf2 treatment decreased the expression of TNF-a at the lesion site, decreased monocyte/macrophage infiltration, and decreased gliosis. Fgf2 induced astrocytes to adopt a polarized morphology and increased expression of radial markers such as Pax6 and nestin. In addition, the levels of chondroitin sulfate proteoglycans (CSPGs), expressed by glia, were markedly decreased. Furthermore, Fgf2 treatment promotes the formation of parallel glial processes, \"bridges,\" at the lesion site that enable regenerating axons through the injury site. Additionally, Fgf2 treatment increased Sox2-expressing cells in the gray matter and neurogenesis around and at the lesion site. Importantly, these effects were correlated with enhanced functional recovery of the left paretic hind limb.\n\nCONCLUSIONS: Thus, early pharmacological intervention with Fgf2 following SCI is neuroprotective and creates a proregenerative environment by the modulation of the glia response."
+  },
+  {
+   "pmid": "25713698",
+   "doi": "10.12688/f1000research.5595.2",
+   "pmcid": "PMC4335597",
+   "title": "Subdivisions of the adult zebrafish pallium based on molecular marker analysis",
+   "journal": "F1000Res",
+   "year": 2014,
+   "month": 1,
+   "volume": "3",
+   "issue": null,
+   "pages": "308",
+   "authors": [
+    "Ganz J",
+    "Kroehne V",
+    "Freudenreich D",
+    "Machate A",
+    "Geffarth M",
+    "Braasch I",
+    "Kaslin J",
+    "Brand M"
+   ],
+   "types": [
+    "Journal Article"
+   ],
+   "keywords": [
+    "Actinopterygii",
+    "amygdala",
+    "evolution",
+    "hippocampus",
+    "homology",
+    "neuroanatomy",
+    "neurogenesis",
+    "telencephalon"
+   ],
+   "abstract": "BACKGROUND: The telencephalon shows a remarkable structural diversity among vertebrates. In particular, the everted telencephalon of ray-finned fishes has a markedly different morphology compared to the evaginated telencephalon of all other vertebrates. This difference in development has hampered the comparison between different areas of the pallium of ray-finned fishes and the pallial nuclei of all other vertebrates. Various models of homology between pallial subdivisions in ray-finned fishes and the pallial nuclei in tetrapods have been proposed based on connectional, neurochemical, gene expression and functional data. However, no consensus has been reached so far. In recent years, the analysis of conserved developmental marker genes has assisted the identification of homologies for different parts of the telencephalon among several tetrapod species.\n\nRESULTS: We have investigated the gene expression pattern of conserved marker genes in the adult zebrafish ( Danio rerio) pallium to identify pallial subdivisions and their homology to pallial nuclei in tetrapods. Combinatorial expression analysis of ascl1a, eomesa, emx1, emx2, emx3, and Prox1 identifies four main divisions in the adult zebrafish pallium. Within these subdivisions, we propose that Dm is homologous to the pallial amygdala in tetrapods and that the dorsal subdivision of Dl is homologous to part of the hippocampal formation in mouse. We have complemented this analysis be examining the gene expression of emx1, emx2 and emx3 in the zebrafish larval brain.\n\nCONCLUSIONS: Based on our gene expression data, we propose a new model of subdivisions in the adult zebrafish pallium and their putative homologies to pallial nuclei in tetrapods. Pallial nuclei control sensory, motor, and cognitive functions, like memory, learning and emotion. The identification of pallial subdivisions in the adult zebrafish and their homologies to pallial nuclei in tetrapods will contribute to the use of the zebrafish system as a model for neurobiological research and human neurodegenerative diseases."
+  },
+  {
+   "pmid": "23728426",
+   "doi": "10.3791/50415",
+   "pmcid": "PMC3718288",
+   "title": "Micromanipulation of gene expression in the adult zebrafish brain using cerebroventricular microinjection of morpholino oligonucleotides",
+   "journal": "J Vis Exp",
+   "year": 2013,
+   "month": 5,
+   "volume": null,
+   "issue": "75",
+   "pages": "e50415",
+   "authors": [
+    "Kizil C",
+    "Iltzsche A",
+    "Kaslin J",
+    "Brand M"
+   ],
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Video-Audio Media"
+   ],
+   "keywords": [],
+   "abstract": "Manipulation of gene expression in tissues is required to perform functional studies. In this paper, we demonstrate the cerebroventricular microinjection (CVMI) technique as a means to modulate gene expression in the adult zebrafish brain. By using CVMI, substances can be administered into the cerebroventricular fluid and be thoroughly distributed along the rostrocaudal axis of the brain. We particularly focus on the use of antisense morpholino oligonucleotides, which are potent tools for knocking down gene expression in vivo. In our method, when applied, morpholino molecules are taken up by the cells lining the ventricular surface. These cells include the radial glial cells, which act as neurogenic progenitors. Therefore, knocking down gene expression in the radial glial cells is of utmost importance to analyze the widespread neurogenesis response in zebrafish, and also would provide insight into how vertebrates could sustain adult neurogenesis response. Such an understanding would also help the efforts for clinical applications in human neurodegenerative disorders and central nervous system regeneration. Thus, we present the cerebroventricular microinjection method as a quick and efficient way to alter gene expression and neurogenesis response in the adult zebrafish forebrain. We also provide troubleshooting tips and other useful information on how to carry out the CVMI procedure."
+  },
+  {
+   "pmid": "23641971",
+   "doi": "10.1186/1749-8104-8-9",
+   "pmcid": "PMC3685596",
+   "title": "Development and specification of cerebellar stem and progenitor cells in zebrafish: from embryo to adult",
+   "journal": "Neural Dev",
+   "year": 2013,
+   "month": 5,
+   "volume": "8",
+   "issue": null,
+   "pages": "9",
+   "authors": [
+    "Kaslin J",
+    "Kroehne V",
+    "Benato F",
+    "Argenton F",
+    "Brand M"
+   ],
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "keywords": [],
+   "abstract": "BACKGROUND: Teleost fish display widespread post-embryonic neurogenesis originating from many different proliferative niches that are distributed along the brain axis. During the development of the central nervous system (CNS) different cell types are produced in a strict temporal order from increasingly committed progenitors. However, it is not known whether diverse neural stem and progenitor cell types with restricted potential or stem cells with broad potential are maintained in the teleost fish brain.\n\nRESULTS: To study the diversity and output of neural stem and progenitor cell populations in the zebrafish brain the cerebellum was used as a model brain region, because of its well-known architecture and development. Transgenic zebrafish lines, in vivo imaging and molecular markers were used to follow and quantify how the proliferative activity and output of cerebellar progenitor populations progress. This analysis revealed that the proliferative activity and progenitor marker expression declines in juvenile zebrafish before they reach sexual maturity. Furthermore, this correlated with the diminished repertoire of cell types produced in the adult. The stem and progenitor cells derived from the upper rhombic lip were maintained into adulthood and they actively produced granule cells. Ventricular zone derived progenitor cells were largely quiescent in the adult cerebellum and produced a very limited number of glia and inhibitory inter-neurons. No Purkinje or Eurydendroid cells were produced in fish older than 3 months. This suggests that cerebellar cell types are produced in a strict temporal order from distinct pools of increasingly committed stem and progenitor cells.\n\nCONCLUSIONS: Our results in the zebrafish cerebellum show that neural stem and progenitor cell types are specified and they produce distinct cell lineages and sub-types of brain cells. We propose that only specific subtypes of brain cells are continuously produced throughout life in the teleost fish brain. This implies that the post-embryonic neurogenesis in fish is linked to the production of particular neurons involved in specific brain functions, rather than to general, indeterminate growth of the CNS and all of its cell types."
+  },
+  {
+   "pmid": "24303018",
+   "doi": "10.1371/journal.pone.0080483",
+   "pmcid": "PMC3841302",
+   "title": "Characterization of light lesion paradigms and optical coherence tomography as tools to study adult retina regeneration in zebrafish",
+   "journal": "PLoS One",
+   "year": 2013,
+   "month": 1,
+   "volume": "8",
+   "issue": "11",
+   "pages": "e80483",
+   "authors": [
+    "Weber A",
+    "Hochmann S",
+    "Cimalla P",
+    "Gärtner M",
+    "Kuscha V",
+    "Hans S",
+    "Geffarth M",
+    "Kaslin J",
+    "Koch E",
+    "Brand M"
+   ],
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "keywords": [],
+   "abstract": "Light-induced lesions are a powerful tool to study the amazing ability of photoreceptors to regenerate in the adult zebrafish retina. However, the specificity of the lesion towards photoreceptors or regional differences within the retina are still incompletely understood. We therefore characterized the process of degeneration and regeneration in an established paradigm, using intense white light from a fluorescence lamp on swimming fish (diffuse light lesion). We also designed a new light lesion paradigm where light is focused through a microscope onto the retina of an immobilized fish (focused light lesion). Focused light lesion has the advantage of creating a locally restricted area of damage, with the additional benefit of an untreated control eye in the same animal. In both paradigms, cell death is observed as an immediate early response, and proliferation is initiated around 2 days post lesion (dpl), peaking at 3 dpl. We furthermore find that two photoreceptor subtypes (UV and blue sensitive cones) are more susceptible towards intense white light than red/green double cones and rods. We also observed specific differences within light lesioned areas with respect to the process of photoreceptor degeneration: UV cone debris is removed later than any other type of photoreceptor in light lesions. Unspecific damage to retinal neurons occurs at the center of a focused light lesion territory, but not in the diffuse light lesion areas. We simulated the fish eye optical properties using software simulation, and show that the optical properties may explain the light lesion patterns that we observe. Furthermore, as a new tool to study retinal degeneration and regeneration in individual fish in vivo, we use spectral domain optical coherence tomography. Collectively, the light lesion and imaging assays described here represent powerful tools for studying degeneration and regeneration processes in the adult zebrafish retina."
+  },
+  {
+   "pmid": "24039926",
+   "doi": "10.1371/journal.pone.0073384",
+   "pmcid": "PMC3767821",
+   "title": "Notch receptor expression in neurogenic regions of the adult zebrafish brain",
+   "journal": "PLoS One",
+   "year": 2013,
+   "month": 1,
+   "volume": "8",
+   "issue": "9",
+   "pages": "e73384",
+   "authors": [
+    "de Oliveira-Carlos V",
+    "Ganz J",
+    "Hans S",
+    "Kaslin J",
+    "Brand M"
+   ],
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "keywords": [],
+   "abstract": "The adult zebrash brain has a remarkable constitutive neurogenic capacity. The regulation and maintenance of its adult neurogenic niches are poorly understood. In mammals, Notch signaling is involved in stem cell maintenance both in embryonic and adult CNS. To better understand how Notch signaling is involved in stem cell maintenance during adult neurogenesis in zebrafish we analysed Notch receptor expression in five neurogenic zones of the adult zebrafish brain. Combining proliferation and glial markers we identified several subsets of Notch receptor expressing cells. We found that 90 [Formula: see text] of proliferating radial glia express notch1a, notch1b and notch3. In contrast, the proliferating non-glial populations of the dorsal telencephalon and hypothalamus rarely express notch3 and about half express notch1a/1b. In the non-proliferating radial glia notch3 is the predominant receptor throughout the brain. In the ventral telencephalon and in the mitotic area of the optic tectum, where cells have neuroepithelial properties, notch1a/1b/3 are expressed in most proliferating cells. However, in the cerebellar niche, although progenitors also have neuroepithelial properties, only notch1a/1b are expressed in a high number of PCNA [Formula: see text] cells. In this region notch3 expression is mostly in Bergmann glia and at low levels in few PCNA [Formula: see text] cells. Additionally, we found that in the proliferation zone of the ventral telencephalon, Notch receptors display an apical high to basal low gradient of expression. Notch receptors are also expressed in subpopulations of oligodendrocytes, neurons and endothelial cells. We suggest that the partial regional heterogeneity observed for Notch expression in progenitor cells might be related to the cellular diversity present in each of these neurogenic niches."
+  },
+  {
+   "pmid": "23168169",
+   "doi": "10.1016/j.devcel.2012.10.014",
+   "pmcid": null,
+   "title": "Regenerative neurogenesis from neural progenitor cells requires injury-induced expression of Gata3",
+   "journal": "Dev Cell",
+   "year": 2012,
+   "month": 12,
+   "volume": "23",
+   "issue": "6",
+   "pages": "1230-7",
+   "authors": [
+    "Kizil C",
+    "Kyritsis N",
+    "Dudczig S",
+    "Kroehne V",
+    "Freudenreich D",
+    "Kaslin J",
+    "Brand M"
+   ],
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "keywords": [],
+   "abstract": "The adult zebrafish brain, unlike mammalian counterparts, can regenerate after injury owing to the neurogenic capacity of stem cells with radial glial character. We hypothesized that injury-induced regenerative programs might be turned on after injury in zebrafish brain and enable regenerative neurogenesis. Here we identify one such gene-the transcription factor gata3-which is expressed only after injury in different zebrafish organs. Gata3 is required for reactive proliferation of radial glia cells, subsequent regenerative neurogenesis, and migration of the newborn neurons. We found that these regeneration-specific roles of Gata3 are dependent on the injury because Gata3 overexpression in the unlesioned adult zebrafish brain is not sufficient to induce neurogenesis. Thus, gata3 acts as a specific injury-induced proregenerative factor that is essential for the regenerative capacity in vertebrates."
+  },
+  {
+   "pmid": "23138980",
+   "doi": "10.1126/science.1228773",
+   "pmcid": null,
+   "title": "Acute inflammation initiates the regenerative response in the adult zebrafish brain",
+   "journal": "Science",
+   "year": 2012,
+   "month": 12,
+   "volume": "338",
+   "issue": "6112",
+   "pages": "1353-6",
+   "authors": [
+    "Kyritsis N",
+    "Kizil C",
+    "Zocher S",
+    "Kroehne V",
+    "Kaslin J",
+    "Freudenreich D",
+    "Iltzsche A",
+    "Brand M"
+   ],
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "keywords": [],
+   "abstract": "The zebrafish regenerates its brain after injury and hence is a useful model organism to study the mechanisms enabling regenerative neurogenesis, which is poorly manifested in mammals. Yet the signaling mechanisms initiating such a regenerative response in fish are unknown. Using cerebroventricular microinjection of immunogenic particles and immunosuppression assays, we showed that inflammation is required and sufficient for enhancing the proliferation of neural progenitors and subsequent neurogenesis by activating injury-induced molecular programs that can be observed after traumatic brain injury. We also identified cysteinyl leukotriene signaling as an essential component of inflammation in the regenerative process of the adult zebrafish brain. Thus, our results demonstrate that in zebrafish, in contrast to mammals, inflammation is a positive regulator of neuronal regeneration in the central nervous system."
+  },
+  {
+   "pmid": "21595047",
+   "doi": "10.1002/dneu.20918",
+   "pmcid": null,
+   "title": "Adult neurogenesis and brain regeneration in zebrafish",
+   "journal": "Dev Neurobiol",
+   "year": 2012,
+   "month": 3,
+   "volume": "72",
+   "issue": "3",
+   "pages": "429-61",
+   "authors": [
+    "Kizil C",
+    "Kaslin J",
+    "Kroehne V",
+    "Brand M"
+   ],
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Review"
+   ],
+   "keywords": [],
+   "abstract": "Adult neurogenesis is a widespread trait of vertebrates; however, the degree of this ability and the underlying activity of the adult neural stem cells differ vastly among species. In contrast to mammals that have limited neurogenesis in their adult brains,zebrafish can constitutively produce new neurons along the whole rostrocaudal brain axis throughout its life.This feature of adult zebrafish brain relies on the presence of stem/progenitor cells that continuously proliferate,and the permissive environment of zebrafish brain for neurogenesis. Zebrafish has also an extensive regenerative capacity, which manifests itself in responding to central nervous system injuries by producing new neurons to replenish the lost ones. This ability makes zebrafish a useful model organism for understanding the stem cell activity in the brain, and the molecular programs required for central nervous system regeneration.In this review, we will discuss the current knowledge on the stem cell niches, the characteristics of the stem/progenitor cells, how they are regulated and their involvement in the regeneration response of the adult zebrafish brain. We will also emphasize the open questions that may help guide the future research."
+  },
+  {
+   "pmid": "21858823",
+   "doi": "10.1002/cne.22757",
+   "pmcid": null,
+   "title": "Subdivisions of the adult zebrafish subpallium by molecular marker analysis",
+   "journal": "J Comp Neurol",
+   "year": 2012,
+   "month": 2,
+   "volume": "520",
+   "issue": "3",
+   "pages": "633-55",
+   "authors": [
+    "Ganz J",
+    "Kaslin J",
+    "Freudenreich D",
+    "Machate A",
+    "Geffarth M",
+    "Brand M"
+   ],
+   "types": [
+    "Comparative Study",
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "keywords": [],
+   "abstract": "The morphology of the telencephalon displays great diversity among different vertebrate lineages. Particularly the everted telencephalon of ray-finned fishes shows a noticeably different morphology from the evaginated telencephalon of nonray-finned fishes and other vertebrates. This makes the comparison between the different parts of the telencephalon of ray-finned fishes and other vertebrates difficult. Based on neuroanatomical, neurochemical, and connectional data no consensus on the subdivisions of the adult telencephalon of ray-finned fishes and their relation to nuclei in the telencephalon of other vertebrates has been reached yet. For tetrapods, comparative expression pattern analysis of homologous developmental genes has been a successful approach to clarify homologies between different parts of the telencephalon. In the larval zebrafish, subdivisions of the subpallium have been proposed using conserved developmental gene expression. In this study, we investigate the subdivisions of the adult zebrafish telencephalon by analyzing the expression pattern of conserved molecular marker genes. We identify the boundary between the pallium and subpallium based on the complementary expression of dlx2a, dlx5a in the subpallium and tbr1, neurod in the pallium. Furthermore, combinatorial expression of Isl, nkx2.1b, lhx1b, tbr1, eomesa, emx1, emx2, and emx3 identifies striatal-like, pallidal-like, and septal-like subdivisions within the subpallium. In contrast to previous models, we propose that the striatum and pallidum are stretched along the rostrocaudal axis of the telencephalon. Further, the septal nuclei derive from both the pallium and subpallium. On this basis, we present a new model for the subdivisions of the subpallium in teleost fish."
+  },
+  {
+   "pmid": "22291943",
+   "doi": "10.1371/journal.pone.0030365",
+   "pmcid": "PMC3266925",
+   "title": "Fgf signaling is required for photoreceptor maintenance in the adult zebrafish retina",
+   "journal": "PLoS One",
+   "year": 2012,
+   "month": 1,
+   "volume": "7",
+   "issue": "1",
+   "pages": "e30365",
+   "authors": [
+    "Hochmann S",
+    "Kaslin J",
+    "Hans S",
+    "Weber A",
+    "Machate A",
+    "Geffarth M",
+    "Funk RH",
+    "Brand M"
+   ],
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "keywords": [],
+   "abstract": "Fibroblast growth factors (Fgf) are secreted signaling molecules that have mitogenic, patterning, neurotrophic and angiogenic properties. Their importance during embryonic development in patterning and morphogenesis of the vertebrate eye is well known, but less is known about the role of Fgfs in the adult vertebrate retina. To address Fgf function in adult retina, we determined the spatial distribution of components of the Fgf signaling pathway in the adult zebrafish retina. We detected differential expression of Fgf receptors, ligands and downstream Fgf targets within specific retinal layers. Furthermore, we blocked Fgf signaling in the retina, by expressing a dominant negative variant of Fgf receptor 1 conditionally in transgenic animals. After blocking Fgf signaling we observe a fast and progressive photoreceptor degeneration and disorganization of retinal tissue, coupled with cell death in the outer nuclear layer. Following the degeneration of photoreceptors, a profound regeneration response is triggered that starts with proliferation in the inner nuclear layer. Ultimately, rod and cone photoreceptors are regenerated completely. Our study reveals the requirement of Fgf signaling to maintain photoreceptors and for proliferation during regeneration in the adult zebrafish retina."
+  },
+  {
+   "pmid": "22007133",
+   "doi": "10.1242/dev.072587",
+   "pmcid": null,
+   "title": "Regeneration of the adult zebrafish brain from neurogenic radial glia-type progenitors",
+   "journal": "Development",
+   "year": 2011,
+   "month": 11,
+   "volume": "138",
+   "issue": "22",
+   "pages": "4831-41",
+   "authors": [
+    "Kroehne V",
+    "Freudenreich D",
+    "Hans S",
+    "Kaslin J",
+    "Brand M"
+   ],
+   "types": [
+    "Evaluation Study",
+    "Journal Article"
+   ],
+   "keywords": [],
+   "abstract": "Severe traumatic injury to the adult mammalian CNS leads to life-long loss of function. By contrast, several non-mammalian vertebrate species, including adult zebrafish, have a remarkable ability to regenerate injured organs, including the CNS. However, the cellular and molecular mechanisms that enable or prevent CNS regeneration are largely unknown. To study brain regeneration mechanisms in adult zebrafish, we developed a traumatic lesion assay, analyzed cellular reactions to injury and show that adult zebrafish can efficiently regenerate brain lesions and lack permanent glial scarring. Using Cre-loxP-based genetic lineage-tracing, we demonstrate that her4.1-positive ventricular radial glia progenitor cells react to injury, proliferate and generate neuroblasts that migrate to the lesion site. The newly generated neurons survive for more than 3 months, are decorated with synaptic contacts and express mature neuronal markers. Thus, regeneration after traumatic lesion of the adult zebrafish brain occurs efficiently from radial glia-type stem/progenitor cells."
+  },
+  {
+   "pmid": "22014522",
+   "doi": "10.1016/j.devcel.2011.09.004",
+   "pmcid": "PMC4387193",
+   "title": "The hypothalamic neuropeptide oxytocin is required for formation of the neurovascular interface of the pituitary",
+   "journal": "Dev Cell",
+   "year": 2011,
+   "month": 10,
+   "volume": "21",
+   "issue": "4",
+   "pages": "642-54",
+   "authors": [
+    "Gutnick A",
+    "Blechman J",
+    "Kaslin J",
+    "Herwig L",
+    "Belting HG",
+    "Affolter M",
+    "Bonkowsky JL",
+    "Levkowitz G"
+   ],
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "keywords": [],
+   "abstract": "The hypothalamo-neurohypophyseal system (HNS) is the neurovascular structure through which the hypothalamic neuropeptides oxytocin and arginine-vasopressin exit the brain into the bloodstream, where they go on to affect peripheral physiology. Here, we investigate the molecular cues that regulate the neurovascular contact between hypothalamic axons and neurohypophyseal capillaries of the zebrafish. We developed a transgenic system in which both hypothalamic axons and neurohypophyseal vasculature can be analyzed in vivo. We identified the cellular organization of the zebrafish HNS as well as the dynamic processes that contribute to formation of the HNS neurovascular interface. We show that formation of this interface is regulated during development by local release of oxytocin, which affects endothelial morphogenesis. This cell communication process is essential for the establishment of a tight axovasal interface between the neurons and blood vessels of the HNS. We present a unique example of axons affecting endothelial morphogenesis through secretion of a neuropeptide."
+  },
+  {
+   "pmid": "21117149",
+   "doi": "10.1002/dvdy.22497",
+   "pmcid": null,
+   "title": "Generation of a non-leaky heat shock-inducible Cre line for conditional Cre/lox strategies in zebrafish",
+   "journal": "Dev Dyn",
+   "year": 2011,
+   "month": 1,
+   "volume": "240",
+   "issue": "1",
+   "pages": "108-15",
+   "authors": [
+    "Hans S",
+    "Freudenreich D",
+    "Geffarth M",
+    "Kaslin J",
+    "Machate A",
+    "Brand M"
+   ],
+   "types": [
+    "Evaluation Study",
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "keywords": [],
+   "abstract": "Cre-mediated site-specific recombination has emerged as an indispensable tool for the precise manipulation of the mammalian genome. Recently, we showed that Cre is also highly efficient in zebrafish and temporal control of recombination can be achieved by using the ligand-inducible CreER(T2). Previous attempts have been made to control recombination by using the temperature inducible hsp70l promoter to conditionally drive the expression of Cre or EGFP-Cre, respectively. However, in this study we demonstrate that the hsp70l promoter possesses a basal leakiness resulting in Cre-mediated recombination even at permissive temperatures. In order to prevent non-conditional recombination, we combined the hsp70l promoter with a mCherry-tagged ligand-inducible CreER(T2). At permissive temperatures and in the absence of the ligand tamoxifen (TAM), no non-conditional recombination is observed indicating tight regulation of CreER(T2). Instead, comprehensive site-specific recombination is mediated following heat induction and administration of TAM."
+  },
+  {
+   "pmid": "20607866",
+   "doi": "10.1002/glia.21012",
+   "pmcid": null,
+   "title": "Heterogeneity and Fgf dependence of adult neural progenitors in the zebrafish telencephalon",
+   "journal": "Glia",
+   "year": 2010,
+   "month": 8,
+   "volume": "58",
+   "issue": "11",
+   "pages": "1345-63",
+   "authors": [
+    "Ganz J",
+    "Kaslin J",
+    "Hochmann S",
+    "Freudenreich D",
+    "Brand M"
+   ],
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "keywords": [],
+   "abstract": "Adult telencephalic neurogenesis is a conserved trait of all vertebrates studied. It has been investigated in detail in rodents, but very little is known about the composition of neurogenic niches and the cellular nature of progenitors in nonmammalian vertebrates. To understand the components of the progenitor zones in the adult zebrafish telencephalon and the link between glial characteristics and progenitor state, we examined whether canonical glial markers are colocalized with proliferation markers. In the adult zebrafish telencephalon, we identify heterogeneous progenitors that reside in two distinct glial domains. We find that the glial composition of the progenitor zone is linked to its proliferative behavior. Analyzing both fast-cycling proliferating cells as well as slowly cycling progenitors, we find four distinct progenitor types characterized by differential expression of glial markers. Importantly, a significant proportion of progenitors do not display typical radial glia characteristics. By blocking or activating Fgf signaling by misexpression of a dominant negative Fgf-receptor 1 or Fgf8a, respectively, we find that ventral and dorsal progenitors in the telencephalon also differ in their requirement for Fgf signaling. Together with data on the expression of Fgf signaling components in the ventricular zone of the telencephalon, this suggests that Fgf signaling directly regulates proliferation of specific subsets of adult telencephalic progenitors in vivo. Taken together our results show that adult neural progenitor cells are heterogeneous with their respect to distribution into two distinct glial domains and their dependence upon Fgf signaling as a proliferative cue in the zebrafish telencephalon."
+  },
+  {
+   "pmid": "19439592",
+   "doi": "10.1523/JNEUROSCI.0072-09.2009",
+   "pmcid": "PMC6665484",
+   "title": "Stem cells in the adult zebrafish cerebellum: initiation and maintenance of a novel stem cell niche",
+   "journal": "J Neurosci",
+   "year": 2009,
+   "month": 5,
+   "volume": "29",
+   "issue": "19",
+   "pages": "6142-53",
+   "authors": [
+    "Kaslin J",
+    "Ganz J",
+    "Geffarth M",
+    "Grandel H",
+    "Hans S",
+    "Brand M"
+   ],
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "keywords": [],
+   "abstract": "In the adult CNS, neurogenesis takes place in special niches. It is not understood how these niches are formed during development and how they are maintained. In contrast to mammals, stem cell niches are abundant in zebrafish and also found in other parts of the brain than telencephalon. To understand common characteristics of neural stem cell niches in vertebrates, we studied the origin and architecture of a previously unknown stem cell niche using transgenic lines, in vivo imaging, and marker analysis. We show that bipotent stem cells are maintained in a distinct niche in the adult zebrafish cerebellum. Remarkably, the stem cells are not typical glia but instead retain neuroepithelial characteristics. The cerebellar stem cell niche is generated by the coordinated displacement of ventricle and rhombic lip progenitors in a two-step process involving morphogenetic movements and tissue growth. Importantly, the niche and its stem cells still remain in ventricular contact through a previously unknown derivative of the ventricle. Factors propagated in the ventricle are thought to be important regulators of stem cell activity. To test the requirements of one family of important factors, Fibroblast growth factors, we used zebrafish with an inducible dominant-negative Fgf receptor. Inhibition of Fgf signaling leads to significant reduction of stem cell activity. In contrast to the predominant view, adult neural stem cells in nonmammalian vertebrates show more neuroepithelial than glial characteristics. Nevertheless, retained epithelial properties such as distinct polarization and ventricular contact are critical common determinants to maintain neural stem cell activity in vertebrates."
+  },
+  {
+   "pmid": "19222706",
+   "doi": "10.1111/j.1471-4159.2009.05986.x",
+   "pmcid": null,
+   "title": "Hyperserotonergic phenotype after monoamine oxidase inhibition in larval zebrafish",
+   "journal": "J Neurochem",
+   "year": 2009,
+   "month": 4,
+   "volume": "109",
+   "issue": "2",
+   "pages": "403-15",
+   "authors": [
+    "Sallinen V",
+    "Sundvik M",
+    "Reenilä I",
+    "Peitsaro N",
+    "Khrustalyov D",
+    "Anichtchik O",
+    "Toleikyte G",
+    "Kaslin J",
+    "Panula P"
+   ],
+   "types": [
+    "Comparative Study",
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "keywords": [],
+   "abstract": "Serotonin (or 5-hydroxytryptamine; 5-HT) and monoamine oxidase (MAO) are involved in several physiological functions and pathological conditions. We show that the serotonergic system and its development in zebrafish are similar to those of other vertebrates rendering zebrafish a good model to study them. Development of MAO expression followed a similar time course as the 5-HT system. MAO expression and activity were located in or adjacent to serotonergic nuclei and their targets, especially in the ventral hypothalamus. MAO mRNA was detected in the brain from 24 h post-fertilization and histochemical enzyme activity from 42 h post-fertilization. Deprenyl (100 microM) decreased MAO activity 34-74% depending on the age. Inhibition of MAO by deprenyl strongly increased 5-HT but not dopamine and noradrenaline levels. Deprenyl decreased 5-HT-immunoreactivity in serotonergic neurons and induced novel ectopic 5-HT-immunoreactivity neurons in the diencephalon in a manner dependent on 5-HT uptake. Deprenyl administration decreased locomotion, altered vertical positioning and increased heart rate. Treatment with p-chlorophenylalanine normalized 5-HT levels and rescued the behavioral alteration, indicating that the symptoms were 5-HT dependent. These findings suggest that zebrafish MAO resembles mammalian MAO A more than MAO B, metabolizing mainly 5-HT. Applications of this model of hyperserotonergism include pharmacological and genetic screenings."
+  },
+  {
+   "pmid": "19046410",
+   "doi": "10.1111/j.1471-4159.2008.05793.x",
+   "pmcid": null,
+   "title": "MPTP and MPP+ target specific aminergic cell populations in larval zebrafish",
+   "journal": "J Neurochem",
+   "year": 2009,
+   "month": 2,
+   "volume": "108",
+   "issue": "3",
+   "pages": "719-31",
+   "authors": [
+    "Sallinen V",
+    "Torkko V",
+    "Sundvik M",
+    "Reenilä I",
+    "Khrustalyov D",
+    "Kaslin J",
+    "Panula P"
+   ],
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "keywords": [],
+   "abstract": "Larval zebrafish offers a good model to approach brain disease mechanisms, as structural abnormalities of their small brains can be correlated to quantifiable behavior. In this study, the structural alterations in one diencephalic dopaminergic nucleus induced by 1-methyl-4-phenylpyridinium (MPP+), a toxin inducing Parkinson's disease in humans, and those found in several neuronal groups after 1-methyl-4-phenyl-1,2,3,6-tetrahydropyridine (MPTP), the pretoxin, were associated with decreased swimming speed. Detailed cell counts of dopaminergic groups indicated a transient decline of tyrosine hydroxylase expressing neurons up to about 50% after MPTP. The MPTP effect was partly sensitive to monoamine oxidase inhibitor deprenyl. Detailed analysis of the developing catecholaminergic cell groups suggests that the cell groups emerged at their final positions and no obvious significant migration from the original positions was seen. One 5-HT neuron group was also affected by MPTP treatment, whereas other groups remained intact, suggesting that the effect is selective. New nomenclature for developing catecholaminergic cell groups corresponding to adult groups is introduced. The diencephalic cell population consisting of groups 5,6 and 11 was sensitive to both MPTP and MPP+ and in this respect resembles mammalian substantia nigra. The results suggest that MPTP and MPP+ induce a transient functional deficit and motility disorder in larval zebrafish."
+  },
+  {
+   "pmid": "19247481",
+   "doi": "10.1371/journal.pone.0004640",
+   "pmcid": "PMC2645673",
+   "title": "Temporally-controlled site-specific recombination in zebrafish",
+   "journal": "PLoS One",
+   "year": 2009,
+   "month": 1,
+   "volume": "4",
+   "issue": "2",
+   "pages": "e4640",
+   "authors": [
+    "Hans S",
+    "Kaslin J",
+    "Freudenreich D",
+    "Brand M"
+   ],
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "keywords": [],
+   "abstract": "Conventional use of the site-specific recombinase Cre is a powerful technology in mouse, but almost absent in other vertebrate model organisms. In zebrafish, Cre-mediated recombination efficiency was previously very low. Here we show that using transposon-mediated transgenesis, Cre is in fact highly efficient in this organism. Furthermore, temporal control of recombination can be achieved by using the ligand-inducible CreER(T2). Site-specific recombination only occurs upon administration of the drug tamoxifen (TAM) or its active metabolite, 4-hydroxy-tamoxifen (4-OHT). Cre-mediated recombination is detectable already 4 or 2 hours after administration of TAM or 4-OHT, demonstrating fast recombination kinetics. In addition, low doses of TAM allow mosaic labeling of single cells. Combined, our results show that conditional Cre/lox will be a valuable tool for both, embryonic and adult zebrafish studies. Furthermore, single copy insertion transgenesis of Cre/lox constructs suggest a strategy suitable also for other organisms."
+  },
+  {
+   "pmid": "17282988",
+   "doi": "10.1098/rstb.2006.2015",
+   "pmcid": "PMC2605489",
+   "title": "Proliferation, neurogenesis and regeneration in the non-mammalian vertebrate brain",
+   "journal": "Philos Trans R Soc Lond B Biol Sci",
+   "year": 2008,
+   "month": 1,
+   "volume": "363",
+   "issue": "1489",
+   "pages": "101-22",
+   "authors": [
+    "Kaslin J",
+    "Ganz J",
+    "Brand M"
+   ],
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Review"
+   ],
+   "keywords": [],
+   "abstract": "Post-embryonic neurogenesis is a fundamental feature of the vertebrate brain. However, the level of adult neurogenesis decreases significantly with phylogeny. In the first part of this review, a comparative analysis of adult neurogenesis and its putative roles in vertebrates are discussed. Adult neurogenesis in mammals is restricted to two telencephalic constitutively active zones. On the contrary, non-mammalian vertebrates display a considerable amount of adult neurogenesis in many brain regions. The phylogenetic differences in adult neurogenesis are poorly understood. However, a common feature of vertebrates (fish, amphibians and reptiles) that display a widespread adult neurogenesis is the substantial post-embryonic brain growth in contrast to birds and mammals. It is probable that the adult neurogenesis in fish, frogs and reptiles is related to the coordinated growth of sensory systems and corresponding sensory brain regions. Likewise, neurons are substantially added to the olfactory bulb in smell-oriented mammals in contrast to more visually oriented primates and songbirds, where much fewer neurons are added to the olfactory bulb. The second part of this review focuses on the differences in brain plasticity and regeneration in vertebrates. Interestingly, several recent studies show that neurogenesis is suppressed in the adult mammalian brain. In mammals, neurogenesis can be induced in the constitutively neurogenic brain regions as well as ectopically in response to injury, disease or experimental manipulations. Furthermore, multipotent progenitor cells can be isolated and differentiated in vitro from several otherwise silent regions of the mammalian brain. This indicates that the potential to recruit or generate neurons in non-neurogenic brain areas is not completely lost in mammals. The level of adult neurogenesis in vertebrates correlates with the capacity to regenerate injury, for example fish and amphibians exhibit the most widespread adult neurogenesis and also the greatest capacity to regenerate central nervous system injuries. Studying these phenomena in non-mammalian vertebrates may greatly increase our understanding of the mechanisms underlying regeneration and adult neurogenesis. Understanding mechanisms that regulate endogenous proliferation and neurogenic permissiveness in the adult brain is of great significance in therapeutical approaches for brain injury and disease."
+  },
+  {
+   "pmid": "17266939",
+   "doi": "10.1016/j.bcp.2007.01.014",
+   "pmcid": null,
+   "title": "Identification of zebrafish histamine H1, H2 and H3 receptors and effects of histaminergic ligands on behavior",
+   "journal": "Biochem Pharmacol",
+   "year": 2007,
+   "month": 4,
+   "volume": "73",
+   "issue": "8",
+   "pages": "1205-14",
+   "authors": [
+    "Peitsaro N",
+    "Sundvik M",
+    "Anichtchik OV",
+    "Kaslin J",
+    "Panula P"
+   ],
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "keywords": [],
+   "abstract": "Neuronal histamine regulates several functions in the vertebrate brain. The zebrafish brain contains a widespread histaminergic system and H(3) receptor ligand binding has been reported. In this study we provide evidence for the existence of histamine H(1), H(2) and H(3) receptor genes in zebrafish. Single copies of putative histamine H(1), H(2) and H(3) receptors were identified and cloned from the zebrafish brain. Expression analysis suggested that they are expressed in the brain and a few other tissues. Widespread distribution of zebrafish H(2) receptor binding sites was detected with [(125)I]iodoaminopotentidine in brain sections. Zebrafish larvae were exposed to 1, 10 or 100 microM of the H(1) ligand pyrilamine, the H(2) ligand cimetidine and the H(3) ligands thioperamide and immepip for 5 days. Significant decreases in swimming distance were observed with the highest dose of all ligands, whereas cimetidine gave a significant decrease also with 1 and 10 microM doses. These results provide the first molecular biological evidence for the presence of histamine receptors in zebrafish. These histamine receptors resemble those of higher vertebrates and they provide a useful model for pharmacological and behavioral studies for characterizing the functions of histamine in more detail."
+  },
+  {
+   "pmid": "16682018",
+   "doi": "10.1016/j.ydbio.2006.03.040",
+   "pmcid": null,
+   "title": "Neural stem cells and neurogenesis in the adult zebrafish brain: origin, proliferation dynamics, migration and cell fate",
+   "journal": "Dev Biol",
+   "year": 2006,
+   "month": 7,
+   "volume": "295",
+   "issue": "1",
+   "pages": "263-77",
+   "authors": [
+    "Grandel H",
+    "Kaslin J",
+    "Ganz J",
+    "Wenzel I",
+    "Brand M"
+   ],
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "keywords": [],
+   "abstract": "Lifelong neurogenesis in vertebrates relies on stem cells producing proliferation zones that contain neuronal precursors with distinct fates. Proliferation zones in the adult zebrafish brain are located in distinct regions along its entire anterior-posterior axis. We show a previously unappreciated degree of conservation of brain proliferation patterns among teleosts, suggestive of a teleost ground plan. Pulse chase labeling of proliferating populations reveals a centrifugal movement of cells away from their places of birth into the surrounding mantle zone. We observe tangential migration of cells born in the ventral telencephalon, but only a minor rostral migratory stream to the olfactory bulb. In contrast, the lateral telencephalic area, a domain considered homologous to the mammalian dentate gyrus, shows production of interneurons and migration as in mammals. After a 46-day chase, newborn highly mobile cells have moved into nuclear areas surrounding the proliferation zones. They often show HuC/D immunoreactivity but importantly also more specific neuronal identities as indicated by immunoreactivity for tyrosine hydroxylase, serotonin and parvalbumin. Application of a second proliferation marker allows us to recognize label-retaining, actively cycling cells that remain in the proliferation zones. The latter population meets two key criteria of neural stem cells: label retention and self renewal."
+  },
+  {
+   "pmid": "16262638",
+   "doi": "10.1111/j.1460-9568.2005.04387.x",
+   "pmcid": null,
+   "title": "Histamine-immunoreactive neurons in the mouse and rat suprachiasmatic nucleus",
+   "journal": "Eur J Neurosci",
+   "year": 2005,
+   "month": 10,
+   "volume": "22",
+   "issue": "8",
+   "pages": "1997-2004",
+   "authors": [
+    "Michelsen KA",
+    "Lozada A",
+    "Kaslin J",
+    "Karlstedt K",
+    "Kukko-Lukjanov TK",
+    "Holopainen I",
+    "Ohtsu H",
+    "Panula P"
+   ],
+   "types": [
+    "Comparative Study",
+    "Journal Article"
+   ],
+   "keywords": [],
+   "abstract": "Among the well-established roles of the neurotransmitter histamine (HA) is that as a regulator of the sleep-wake cycle, which early gained HA a reputation as a 'waking substance'. The tuberomammillary nucleus (TMN) of the posterior hypothalamus, which contains the sole source of neuronal HA in the brain, is reciprocally connected to the suprachiasmatic nucleus (SCN) which, in turn, is best known as the pacemaker of circadian rhythms in mammals. We report HA-immunoreactive (-ir) neurons in the mouse and rat SCN that neither display immunoreactivity (-iry) for the HA-synthesizing enzyme histidine decarboxylase (HDC) nor contain HDC mRNA. Further, HA-iry was absent in the SCN of HDC knockout mice, but present in appropriate control animals, indicating that the observed HA-iry is HDC dependent. Experiments with hypothalamic slice cultures and i.c.v. injection of HA suggest that HA in the SCN neurons originates in the TMN and is transported from the TMN along histaminergic fibres known to innervate the SCN. These results could indicate the existence of a hitherto unknown uptake mechanism for HA into neurons. Through HA uptake and, putatively, re-release of the captured HA, these neurons could participate in the HA-mediated effects on the circadian system in concert with direct histaminergic inputs from the TMN to the SCN. The innervation of the SCN by several neurotransmitter systems could provide a way for other systems to affect the HA-containing neuronal cell bodies in the SCN."
+  },
+  {
+   "pmid": "16000146",
+   "doi": "10.1111/j.1471-4159.2005.03305.x",
+   "pmcid": null,
+   "title": "Expression and function of alpha-adrenoceptors in zebrafish: drug effects, mRNA and receptor distributions",
+   "journal": "J Neurochem",
+   "year": 2005,
+   "month": 9,
+   "volume": "94",
+   "issue": "6",
+   "pages": "1559-69",
+   "authors": [
+    "Ruuskanen JO",
+    "Peitsaro N",
+    "Kaslin JV",
+    "Panula P",
+    "Scheinin M"
+   ],
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "keywords": [],
+   "abstract": "The alpha2-adrenoceptors are G-protein-coupled receptors that mediate many of the physiological effects of norepinephrine and epinephrine. Mammals have three subtypes of alpha2-adrenoceptors, alpha2A, alpha2B and alpha2C. Zebrafish, a teleost fish used widely as a model organism, has five distinct alpha2-adrenoceptor genes. The zebrafish has emerged as a powerful tool to study development and genetics, with many mutations causing diseases reminiscent of human diseases. Three of the zebrafish adra2 genes code for orthologues of the mammalian alpha2-adrenoceptors, while two genes code for alpha2Da- and alpha2Db- adrenoceptors, representing a duplicated, fourth alpha2-adrenoceptor subtype. The three different mammalian alpha2-adrenoceptor subtypes have distinct expression patterns in different organs and tissues, and mediate different physiological functions. The zebrafish alpha2-adrenergic system, with five different alpha2-adrenoceptors, appears more complicated. In order to deduce the physiological functions of the zebrafish alpha2-adrenoceptors, we localized the expression of the five different alpha2-adrenoceptor subtypes using RT-PCR, mRNA in situ hybridization, and receptor autoradiography using the radiolabelled alpha2-adrenoceptor antagonist [ethyl-3H]RS-79948-197. Localization of the alpha2A-, alpha2B- and alpha2C-adrenoceptors in zebrafish shows marked conservation when compared with mammals. The zebrafish alpha2A, alpha2Da, and alpha2Db each partially follow the distribution pattern of the mammalian alpha2A: a possible indication of subfunction partitioning between these subtypes. The alpha2-adrenergic system is functional in zebrafish also in vivo, as demonstrated by marked locomotor inhibition, similarly to mammals, and lightening of skin colour induced by the specific alpha2-adrenoceptor agonist, dexmedetomidine. Both effects were antagonized by the specific alpha2-adrenoceptor antagonist atipamezole."
+  },
+  {
+   "pmid": "15995870",
+   "doi": "10.1007/s00441-005-1134-4",
+   "pmcid": null,
+   "title": "Neurochemical characterization of nervous elements innervating the body wall of earthworms (Lumbricus, Eisenia): immunohistochemical and pharmacological studies",
+   "journal": "Cell Tissue Res",
+   "year": 2005,
+   "month": 9,
+   "volume": "321",
+   "issue": "3",
+   "pages": "479-90",
+   "authors": [
+    "Csoknya M",
+    "Takács B",
+    "Koza A",
+    "Dénes V",
+    "Wilhelm M",
+    "Hiripi L",
+    "Kaslin J",
+    "Elekes K"
+   ],
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "keywords": [],
+   "abstract": "The distribution and chemical neuroanatomy of nervous elements and certain pharmacological-physiological characteristics of the innervation of the body wall in earthworms are described. Solitary sensory bipolar cells can be found among the epithelial cells. These bipolar cells contain serotonin, tyrosine hydroxylase, histamine, gamma-amino-butyric acid (GABA), Eisenia tetradecapeptide, proctolin or rhodopsin in various combinations. In the body wall, the plexus sub-muscularis is composed of nerve fibres only, whereas the plexus sub-epithelialis and muscularis also contain solitary nerve cells. These cells display histamine, GABA or neuropeptide Y immunoreactivity. The fibres of the three plexuses are reactive to serotonin, histamine, Eisenia tetradecapeptide, proctolin, GABA and neuropeptide Y antibodies. FMRFamide-immunoreactive fibres of the plexus muscularis originate from the central nervous system, whereas axons containing the other studied molecules are derived from both peripheral and central structures. High pressure liquid chromatography assays have revealed serotonin, dopamine and histamine in the body wall. Contractions of the body wall musculature can be elicited with serotonin and FMRFamide. Serotonin-evoked contractions are suppressed by the application of GABA. Serotonin acts both directly on the muscle cell receptors and indirectly through initiating transmitter release from the nervous elements, whereas the FMRFamide-induced contractions seem to be mediated through the muscle cell receptors only. The pharmacological profiles of the serotonin and GABA receptors resemble those of the vertebrate 5-HT(3) and GABA(B) receptor types. Our findings indicate that both the sensory and efferent system of the annelid body wall operate by means of a variety of neuroactive compounds, suggesting a complex role of signalling systems in the regulation of this organ."
+  },
+  {
+   "pmid": "15618354",
+   "doi": "10.1210/en.2004-1452",
+   "pmcid": null,
+   "title": "Photoperiodic regulation of histamine H3 receptor and VGF messenger ribonucleic acid in the arcuate nucleus of the Siberian hamster",
+   "journal": "Endocrinology",
+   "year": 2005,
+   "month": 4,
+   "volume": "146",
+   "issue": "4",
+   "pages": "1930-9",
+   "authors": [
+    "Barrett P",
+    "Ross AW",
+    "Balik A",
+    "Littlewood PA",
+    "Mercer JG",
+    "Moar KM",
+    "Sallmen T",
+    "Kaslin J",
+    "Panula P",
+    "Schuhler S",
+    "Ebling FJ",
+    "Ubeaud C",
+    "Morgan PJ"
+   ],
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "keywords": [],
+   "abstract": "To survive winter the Siberian hamster has evolved profound physiological and behavioral adaptations, including a moult to winter pelage, regression of the reproductive axis, onset of daily torpor and increased capacity for thermogenesis. However, one of the most striking adaptations is the catabolism of intraabdominal and sc fat reserves contributing to the loss of up to 40% of body weight. These physiological and behavioral adaptations are photoperiodically driven, yet neither the site(s) in the brain nor the molecular mechanism(s) involved in the regulation of these profound adaptations is known. Here we report a dynamic regulation of gene expression in a dorsal region of the medial posterior area of the arcuate nucleus (dmpARC) of the Siberian and Syrian hamster brain in response to altered photoperiod. We show mRNA for the histamine H3 receptor is down-regulated and VGF is up-regulated in the dmpARC in hamsters switched from long- to short-day photoperiod. These data provide further evidence to support the view that the dmpARC is a major site to relay photoperiodic changes and as a site for the long-term regulation of seasonal physiology and behavior."
+  },
+  {
+   "pmid": "15221953",
+   "doi": "10.1002/cne.20171",
+   "pmcid": null,
+   "title": "Histaminergic neurons in the central and peripheral nervous system of gastropods (Helix, Lymnaea): an immunocytochemical, biochemical, and electrophysiological approach",
+   "journal": "J Comp Neurol",
+   "year": 2004,
+   "month": 7,
+   "volume": "475",
+   "issue": "3",
+   "pages": "391-405",
+   "authors": [
+    "Hegedus E",
+    "Kaslin J",
+    "Hiripi L",
+    "Kiss T",
+    "Panula P",
+    "Elekes K"
+   ],
+   "types": [
+    "Comparative Study",
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "keywords": [],
+   "abstract": "Distribution, chemical-neuroanatomy, concentration, and uptake-release properties of histamine (HA)-containing neurons and the possible physiological effects of HA in the central and peripheral nervous system of the pulmonate snails, Helix pomatia and Lymnaea stagnalis, are described. In the CNS of both species, the distribution pattern of HA-immunoreactive (HA-IR) neurons was similar. In both species the majority were located in the buccal, cerebral, and pedal ganglia. In Helix, approximately 400 HA-IR neurons were seen, whereas in Lymnaea approximately 130 labeled cells were visualized. The neuropils, connectives, commissures, several peripheral nerves, and a part of the peripheral tissues (lip and foot of both species and the upper tentacles of Helix) were innervated by HA-IR elements. Numerous sensory cells were found in the tentacles, lip, and statocysts. The HA concentration values assayed by HPLC ranged from 4.8 to 47.4 pmol/mg in the different central ganglia of Helix, and from 4.3 to 18.6 pmol/mg in Lymnaea CNS, whereas the peripheral tissues contained 0.33-1 pmol/mg HA in Helix and 0.26-0.46 pmol/mg in Lymnaea. In the Lymnaea CNS, a high-affinity (37.6 microM), single component 3H-HA uptake system was demonstrated. 3H-HA release evoked by either electrical stimulation or 100 mM K+ could be prevented in Ca2+-free physiological solution. Voltage-clamp experiments indicated specific changes caused by HA in the membrane conductance of identified central neurons of Helix and Lymnaea. Exogenously applied 10(-5) M HA resulted in the acceleration of locomotion (gliding by foot cilia) of Lymnaea. The findings suggest an important signaling role of HA, described here for the first time, in the nervous system of higher-order, pulmonate, gastropods, involving efferent, integrative, and sensory functions. The data can also be applied as a background for further specification of HA in the regulation of different behaviors in these species."
+  },
+  {
+   "pmid": "15028760",
+   "doi": "10.1523/JNEUROSCI.4908-03.2004",
+   "pmcid": "PMC6729510",
+   "title": "The orexin/hypocretin system in zebrafish is connected to the aminergic and cholinergic systems",
+   "journal": "J Neurosci",
+   "year": 2004,
+   "month": 3,
+   "volume": "24",
+   "issue": "11",
+   "pages": "2678-89",
+   "authors": [
+    "Kaslin J",
+    "Nystedt JM",
+    "Ostergård M",
+    "Peitsaro N",
+    "Panula P"
+   ],
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "keywords": [],
+   "abstract": "The orexin/hypocretin (ORX) system is involved in physiological processes such as feeding, energy metabolism, and the control of sleep and wakefulness. The ORX system may drive the aminergic and cholinergic activities that control sleep and wakefulness states because of the ORX fiber projections to the aminergic and cholinergic cell clusters. The biological mechanisms and relevance of the interactions between these neurotransmitter systems are poorly understood. We studied these systems in zebrafish, a model organism in which it is possible to simultaneously study these systems and their interactions. We cloned a zebrafish prepro-ORX gene that encodes for the two functional neuropeptides orexin-A (ORX-A) and orexin-B (ORX-B). The prepro-ORX gene of the zebrafish consisted of one exon in contrast to mammals. The sequence of the ORX-A peptide of the zebrafish was less conserved than the ORX-B peptide compared with other vertebrates. By using in situ hybridization and immunohistochemistry, we found that the organization of the ORX system of zebrafish was similar to the ORX system in mammals, including a hypothalamic cell cluster and widespread fiber projections. The ORX system of the zebrafish showed a unique characteristic with an additional putatively ORX-containing cell group. The ORX system innervated several aminergic nuclei, raphe, locus ceruleus, the mesopontine-like area, dopaminergic clusters, and histaminergic neurons. A reciprocal relationship was found between the ORX system and several aminergic systems. Our results suggest that the architecture of these neurotransmitter systems is conserved in vertebrates and that these neurotransmitter systems in zebrafish may be involved in regulation of states of wakefulness and energy homeostasis by similar mechanisms as those in mammals."
+  },
+  {
+   "pmid": "15270247",
+   "doi": "10.1556/ABiol.55.2004.1-4.36",
+   "pmcid": null,
+   "title": "Embryogenesis of the histaminergic system in the pond snail, Lymnaea stagnalis L.: an immunocytochemical and biochemical study",
+   "journal": "Acta Biol Hung",
+   "year": 2004,
+   "month": 1,
+   "volume": "55",
+   "issue": "1-4",
+   "pages": "301-13",
+   "authors": [
+    "Hegedus E",
+    "Kaslin J",
+    "Elekes K"
+   ],
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "keywords": [],
+   "abstract": "Embryogenesis of the histaminergic system in the pond snail, Lymnaea stagnalis, was investigated by means of immunocytochemistry and HPLC assay. From the earliest onset of the of histamine-immunoreactive (HA-IR) elements, the labelled neurons were confined to the pedal, cerebral and buccal ganglia, whereas no IR cells within the pleural, parietal and visceral ganglia were detectable during the embryogenesis. Peripheral projections of the embryonic HA-IR neurons were missing. No transient HA-IR neurons could be found either inside or outside the CNS. The first HA-IR elements appeared at about E55% of embryonic development, at the beginning of metamorphosis, and were represented by three pairs of neurons located in the cerebral ganglia. Following metamorphosis, four pairs of HA-IR neurons were added; two of them occurred in the pedal (E65% stage of development) and two in the buccal (E90% stage of development) ganglia. During embryogenesis, HA-IR fibers were present in the cerebro-pedal connectives and in the cerebral, pedal and buccal commissures, whereas only little arborization could be observed in the neuropil of the ganglia. HPLC measurements revealed a gradual increase of HA content in the embryos during development, corresponding well to the course of the appearance of immunolabeled elements. It is suggested that the developing HAergic system plays a specific role in the process of gangliogenesis and CNS plasticity of embryonic Lymnaea."
+  },
+  {
+   "pmid": "14690532",
+   "doi": "10.1111/j.1471-4159.2004.02190.x",
+   "pmcid": null,
+   "title": "Neurochemical and behavioural changes in zebrafish Danio rerio after systemic administration of 6-hydroxydopamine and 1-methyl-4-phenyl-1,2,3,6-tetrahydropyridine",
+   "journal": "J Neurochem",
+   "year": 2004,
+   "month": 1,
+   "volume": "88",
+   "issue": "2",
+   "pages": "443-53",
+   "authors": [
+    "Anichtchik OV",
+    "Kaslin J",
+    "Peitsaro N",
+    "Scheinin M",
+    "Panula P"
+   ],
+   "types": [
+    "Comparative Study",
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "keywords": [],
+   "abstract": "Dopaminergic deficiency in the brain of zebrafish was produced by systemic administration of two catecholaminergic neurotoxins, 6-hydroxydopamine (6-OHDA) and 1-methyl-4-phenyl-1,2,3,6-tetrahydropyridine (MPTP), and the neurochemical and behavioural changes were characterized. The levels of dopamine and noradrenaline decreased significantly after the injection of MPTP and 6-OHDA. Corresponding to these changes, fish exhibited characteristic changes in locomotor behaviour, i.e. the total distance moved and velocity decreased after both neurotoxins. Tyrosine hydroxylase and caspase 3 protein levels were not altered after MPTP or 6-OHDA injections, as studied by immunohistochemistry and western blotting. The catecholaminergic cell clusters suggested to correspond to the mammalian nigrostriatal cell group displayed normal tyrosine hydroxylase immunoreactivity after the toxin treatment and did not show signs of DNA fragmentation that would indicate activation of cascades that lead to cell death. The results show that single systemic injections of MPTP and 6-OHDA induce both biochemical and behavioural changes in zebrafish, albeit failing to produce any significant morphological alteration in catecholaminergic cell clusters at the tested doses. This approach may be used for the screening of chemicals affecting the dopaminergic system. The model may be especially useful for evaluation of the role of novel genes in neurotoxicity, as a large number of zebrafish mutants are becoming available."
+  },
+  {
+   "pmid": "12871584",
+   "doi": "10.1046/j.1471-4159.2003.01850.x",
+   "pmcid": null,
+   "title": "Modulation of the histaminergic system and behaviour by alpha-fluoromethylhistidine in zebrafish",
+   "journal": "J Neurochem",
+   "year": 2003,
+   "month": 7,
+   "volume": "86",
+   "issue": "2",
+   "pages": "432-41",
+   "authors": [
+    "Peitsaro N",
+    "Kaslin J",
+    "Anichtchik OV",
+    "Panula P"
+   ],
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "keywords": [],
+   "abstract": "The functional role of histamine (HA) in zebrafish brains was studied. Zebrafish did not display a clear circadian variation in brain HA levels. Loading of zebrafish with l-histidine increased HA concentration in the brain. A single injection of the histidine decarboxylase (HDC) inhibitor, alpha-fluoromethylhistidine (alpha-FMH), gave rise to a rapid reduction in zebrafish brain HA. Low HDC activity in the brain after injections verified the effect of alpha-FMH. A reduction in the number of histaminergic fibres but not neurones and an increased expression of HDC mRNA was evident after alpha-FMH. Automated behavioural analysis after alpha-FMH injection showed no change in swimming activity, but abnormalities were detected in exploratory behaviour examined in a circular tank. No significant behavioural changes were detected after histidine loading. The time spent for performance in the T-maze was significantly increased in the first trial 4 days after alpha-FMH injections, suggesting that lack of HA may impair long-term memory. The rostrodorsal telencephalon, considered to correspond to the mammalian amygdala and hippocampus in zebrafish, is densely innervated by histaminergic fibres. These results suggest that low HA decreases anxiety and/or affects learning and memory in zebrafish, possibly through mechanisms that involve the dorsal forebrain."
+  },
+  {
+   "pmid": "12065607",
+   "doi": "10.1046/j.1471-4159.2002.00871.x",
+   "pmcid": null,
+   "title": "Increased brain histamine levels in Parkinson's disease but not in multiple system atrophy",
+   "journal": "J Neurochem",
+   "year": 2002,
+   "month": 6,
+   "volume": "81",
+   "issue": "5",
+   "pages": "954-60",
+   "authors": [
+    "Rinne JO",
+    "Anichtchik OV",
+    "Eriksson KS",
+    "Kaslin J",
+    "Tuomisto L",
+    "Kalimo H",
+    "Röyttä M",
+    "Panula P"
+   ],
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "keywords": [],
+   "abstract": "We investigated histamine concentration in post-mortem brain samples of patients with Parkinson's disease (PD, n = 24), multiple system atrophy (MSA, n = 8) and age-matched controls (n = 27). Histamine concentrations were significantly increased in the putamen (to 159% of the control mean), substantia nigra pars compacta (to 201%), internal globus pallidus (to 234%) and external globus pallidus (to 200%), i.e. in areas which play a crucial role in the motor behaviour and which show typical functional alterations in PD. In MSA no significant differences were seen. Tele-methylhistamine (histamine metabolite) concentrations were unchanged in PD. These results indicate that histamine concentration, but not its metabolism is increased in PD, but not in MSA. This finding may have implications in developing new drug therapies for PD and in differential diagnosis between PD and MSA."
+  },
+  {
+   "pmid": "11848689",
+   "doi": "10.1006/nbdi.2001.0453",
+   "pmcid": null,
+   "title": "Low brain histamine content affects ethanol-induced motor impairment",
+   "journal": "Neurobiol Dis",
+   "year": 2002,
+   "month": 2,
+   "volume": "9",
+   "issue": "1",
+   "pages": "94-105",
+   "authors": [
+    "Lintunen M",
+    "Raatesalmi K",
+    "Sallmen T",
+    "Anichtchik O",
+    "Karlstedt K",
+    "Kaslin J",
+    "Kiianmaa K",
+    "Korpi ER",
+    "Panula P"
+   ],
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "keywords": [],
+   "abstract": "The effect of ethanol on motor performance in humans is well established but how neural mechanisms are affected by ethanol action remains largely unknown. To investigate whether the brain histaminergic system is important in it, we used a genetic model consisting of rat lines selectively outbred for differential ethanol sensitivity. Ethanol-sensitive rats had lower levels of brain histamine and lower densities of histamine-immunoreactive fibers than ethanol-insensitive rats, although both rat lines showed no changes in histamine synthesizing neurons. Lowering the high brain histamine content of the ethanol-insensitive rats with alpha-fluoromethylhistidine before ethanol administration increased their ethanol sensitivity in a behavioral motor function test. Higher H3 receptor ligand binding and histamine-induced G-protein activation was detected in several brain regions of ethanol-naive ethanol-sensitive rats. Brain histamine levels and possibly signaling via H3 receptors may thus correlate with genetic differences in ethanol-induced motor impairment."
+  },
+  {
+   "pmid": "11745628",
+   "doi": "10.1002/cne.1390",
+   "pmcid": null,
+   "title": "Comparative anatomy of the histaminergic and other aminergic systems in zebrafish (Danio rerio)",
+   "journal": "J Comp Neurol",
+   "year": 2001,
+   "month": 11,
+   "volume": "440",
+   "issue": "4",
+   "pages": "342-77",
+   "authors": [
+    "Kaslin J",
+    "Panula P"
+   ],
+   "types": [
+    "Comparative Study",
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "keywords": [],
+   "abstract": "The histaminergic system and its relationships to the other aminergic transmitter systems in the brain of the zebrafish were studied by using confocal microscopy and immunohistochemistry on brain whole-mounts and sections. All monoaminergic systems displayed extensive, widespread fiber systems that innervated all major brain areas, often in a complementary manner. The ventrocaudal hypothalamus contained all monoamine neurons except noradrenaline cells. Histamine (HA), tyrosine hydroxylase (TH), and serotonin (5-HT) -containing neurons were all found around the posterior recess (PR) of the caudal hypothalamus. TH- and 5-HT-containing neurons were found in the periventricular cell layer of PR, whereas the HA-containing neurons were in the surrounding cell layer as a distinct boundary. Histaminergic neurons, which send widespread ascending and descending fibers, were all confined to the ventrocaudal hypothalamus. Histaminergic neurons were medium in size (approximately 12 microm) with varicose ascending and descending ipsilateral and contralateral fiber projections. Histamine was stored in vesicles in two types of neurons and fibers. A close relationship between HA fibers and serotonergic raphe neurons and noradrenergic locus coeruleus neurons was evident. Putative synaptic contacts were occasionally detected between HA and TH or 5-HT neurons. These results indicate that reciprocal contacts between monoaminergic systems are abundant and complex. The results also provide evidence of homologies to mammalian systems and allow identification of several previously uncharacterized systems in zebrafish mutants."
+  },
+  {
+   "pmid": "10708920",
+   "doi": "10.1016/s0891-0618(99)00052-6",
+   "pmcid": null,
+   "title": "The histaminergic system in the brain: structural characteristics and changes in hibernation",
+   "journal": "J Chem Neuroanat",
+   "year": 2000,
+   "month": 2,
+   "volume": "18",
+   "issue": "1-2",
+   "pages": "65-74",
+   "authors": [
+    "Panula P",
+    "Karlstedt K",
+    "Sallmen T",
+    "Peitsaro N",
+    "Kaslin J",
+    "Michelsen KA",
+    "Anichtchik O",
+    "Kukko-Lukjanov T",
+    "Lintunen M"
+   ],
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Review"
+   ],
+   "keywords": [],
+   "abstract": "Histaminergic neurons in adult vertebrate brain are confined to the posterior hypothalamic area, where they are comprised of scattered groups of neurons referred to as the tuberomammillary nucleus. Histamine regulates hormonal functions, sleep, food intake, thermoregulation and locomotor activity, for example. In the zebrafish, Danio rerio, histamine was detected only in the brain, where also the histamine synthesizing enzyme L-histidine decarboxylase (HDC) was expressed. It is possible that histamine has first evolved as a neurotransmitter in the central nervous system. We established sensitive quantitative in situ hybridization methods for histamine H(1) and H(2) receptors and HDC, to study the modulation of brain histaminergic system under pathophysiological conditions. A transient increase in H(1) receptor expression was seen in the dentate gyrus and striatum after a single injection of kainic acid, a glutamate analog. H(1) antagonists are known to increase duration of convulsions, and increased brain histamine is associated with reduced convulsions in animal models of epilepsy. No HDC mRNA was detected in brain vessels by in situ hybridization, which suggests lack of histamine synthesis by brain endothelial cells. This was verified by lack of HDC mRNA in a rat brain endothelial cell line, RBE4 cells. Both H(1) and H(2) receptor mRNA was found in this cell line, and the expression of both receptors was downregulated by dexamethasone. The findings are in agreement with the concept that histamine regulates blood-brain barrier permeability through H(1) and H(2) receptor mediated mechanisms. Hibernation is characterized by a drastic reduction of central functions. The activity of most transmitter systems is maintained at a very low level. Surprisingly, histamine levels and turnover were clearly elevated in hibernating ground squirrels, and the density of histamine-containing fibers was higher than in euthermic animals. It is possible that histamine actively maintains the low activity of other transmitters during the hibernation state."
+  },
+  {
+   "pmid": "9875358",
+   "doi": "10.1046/j.1460-9568.1998.00394.x",
+   "pmcid": null,
+   "title": "Development of the histaminergic neurons and expression of histidine decarboxylase mRNA in the zebrafish brain in the absence of all peripheral histaminergic systems",
+   "journal": "Eur J Neurosci",
+   "year": 1998,
+   "month": 12,
+   "volume": "10",
+   "issue": "12",
+   "pages": "3799-812",
+   "authors": [
+    "Eriksson KS",
+    "Peitsaro N",
+    "Karlstedt K",
+    "Kaslin J",
+    "Panula P"
+   ],
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "keywords": [],
+   "abstract": "The histamine-storing neural system in adult and developing zebrafish (Danio rerio) was studied with immunocytochemical and chromatographical methods. Furthermore, the gene for histidine decarboxylase was partially cloned and its expression mapped with in situ hybridization. The histamine-storing neurons were only seen in the caudal hypothalamus, around the posterior recess of the diencephalic ventricle. Almost all parts of the brain, except the cerebellum, contained at least some histamine-immunoreactive fibres. The ascending projections had the rostral part of the dorsal telencephalon as a major target. Descending projections terminated in the torus semicircularis, central grey and inferior olive. A prominent innervation of the optic tectum, which has not been reported in other fish, was seen. The in situ hybridization gave a strong signal in cells with the same anatomical position as the histamine-immunoreactive neurons. The first histamine-immunoreactive neurons appeared in the ventral hypothalamus at about 85 h post-fertilization, and at 90 h, immunoreactive fibres terminated in the dorsal telencephalon. The embryonic histamine production described in mammals was lacking in this species. Both immunocytochemical and chromatographical studies indicated that histamine is absent in all other parts of the zebrafish body, and no specific hybridization was seen in any other part of the fish than the hypothalamus. The zebrafish could therefore be a very useful model for pharmacological in vivo studies of the histaminergic system of the brain, since the powerful peripheral actions of histamine should be lacking in this species."
+  }
+ ],
+ "labAuthors": [
+  "Kaslin J",
+  "Sourander C",
+  "Ahi EP",
+  "Pashay Ahi E",
+  "Nagaraj AC"
+ ]
+}

@@ -1,0 +1,9 @@
+{
+  "_help": "Newest first. 'date' as YYYY-MM-DD or YYYY-MM. 'link' is optional.",
+  "news": [
+    { "date": "2026-10", "title": "Two new papers on behaviour tracking", "text": "Practical guides to affordable video tracking and custom test chambers for small aquatic organisms, out in Behavioural Pharmacology and Zebrafish.", "link": "publications.html?q=behaviour" },
+    { "date": "2026-04", "title": "RNA as a signal for repair", "text": "Our review in Current Opinion in Genetics & Development looks at how RNA released by cells steers plasticity in homeostasis and regeneration.", "link": "https://doi.org/10.1016/j.gde.2026.102478" },
+    { "date": "2026-01", "title": "Scavenger cells at brain borders, in Nature", "text": "With the Hogan lab and colleagues we show that fish and mammals evolved different cell types to clean up at the brain's borders.", "link": "https://doi.org/10.1038/s41586-025-10003-3" },
+    { "date": "2026", "title": "The lab is now in Turku", "text": "The Kaslin Lab has moved from ARMI, Monash University in Melbourne to the Institute of Biomedicine at the University of Turku.", "link": "" }
+  ]
+}

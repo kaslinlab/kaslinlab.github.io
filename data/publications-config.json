@@ -1,0 +1,13 @@
+{
+  "_help": "Rules for the weekly PubMed update (scripts/update_publications.py). (1) Every paper matching 'piQuery' (Prof. Kaslin) is collected; these form the main publication list and the home page. (2) Papers by each lab member in data/team.json (their 'pubmed' name) that also match 'memberFilter' (Turku Institute of Biomedicine affiliation) are collected too, but shown only under the 'Lab members' other papers' filter on the Publications page. Alumni are included only for their years in the lab ('since'/'until'). Add PMIDs to 'exclude' to hide papers, or to 'include' to force papers in.",
+  "piQuery": "Kaslin J[Author]",
+  "memberFilter": "Turku[Affiliation] AND \"Institute of Biomedicine\"[Affiliation]",
+  "exclude": [
+    "23869001"
+  ],
+  "include": [],
+  "excludeTypes": [
+    "Published Erratum",
+    "Retraction of Publication"
+  ]
+}

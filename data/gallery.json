@@ -1,0 +1,11 @@
+{
+  "_help": "Images for the Gallery page. Put files in assets/img/gallery/. Width/height help the page lay out before images load.",
+  "images": [
+    { "src": "assets/img/placeholder-1.svg", "w": 1200, "h": 900, "caption": "Placeholder: confocal image of the adult zebrafish brain", "credit": "", "placeholder": true },
+    { "src": "assets/img/placeholder-2.svg", "w": 1200, "h": 1500, "caption": "Placeholder: neural stem cells in the tectum", "credit": "", "placeholder": true },
+    { "src": "assets/img/placeholder-3.svg", "w": 1200, "h": 900, "caption": "Placeholder: the lab at work", "credit": "", "placeholder": true },
+    { "src": "assets/img/placeholder-4.svg", "w": 1200, "h": 1200, "caption": "Placeholder: larval zebrafish behaviour rig", "credit": "", "placeholder": true },
+    { "src": "assets/img/placeholder-5.svg", "w": 1200, "h": 800, "caption": "Placeholder: whole cleared brain, light-sheet", "credit": "", "placeholder": true },
+    { "src": "assets/img/placeholder-6.svg", "w": 1200, "h": 1400, "caption": "Placeholder: lab retreat", "credit": "", "placeholder": true }
+  ]
+}

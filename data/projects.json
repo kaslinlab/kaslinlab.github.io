@@ -1,0 +1,9 @@
+{
+  "_help": "Current projects shown on the Research page. Put images in assets/img/projects/ and set 'image'.",
+  "projects": [
+    { "title": "Which progenitors rebuild the injured nervous system?", "theme": "regeneration", "summary": "Tracing Neurog1-expressing progenitor cells through regeneration with live imaging in young zebrafish.", "people": "Christel Sourander", "status": "Ongoing", "image": "assets/img/placeholder-1.svg" },
+    { "title": "What goes wrong first in Sanfilippo syndrome", "theme": "sanfilippo", "summary": "Early changes in neurons, synapses and Wnt signalling in sgsh mutant fish, and whether neuroinflammation and senescent cells can be targeted with drugs.", "people": "Anton, Marina, Kaisa", "status": "Ongoing", "image": "assets/img/placeholder-2.svg" },
+    { "title": "An atlas of double-stranded RNA in injury and aging", "theme": "rna-signals", "summary": "Mapping dsRNA from repetitive elements after spinal cord injury and in stressed cells, and testing PKR as a switch between repair and degeneration.", "people": "Ajai Chinnaiah Nagaraj", "status": "Ongoing", "image": "assets/img/placeholder-3.svg" },
+    { "title": "Shark single-cell evo-devo", "theme": "evolution", "summary": "Single-cell data from sharks to compare cell types and regenerative programmes across vertebrate evolution.", "people": "Jan Kaslin, Christel Sourander, Shayan", "status": "New", "image": "assets/img/placeholder-5.svg" }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "_help": "Lab members. Add a photo to assets/img/team/ and set 'photo'. 'pubmed' is how the person's name appears on PubMed (e.g. 'Sourander C'); the weekly update adds their papers that list the Turku Institute of Biomedicine. Optional 'since' (year) limits it to papers from that year on. When someone leaves, move their entry to 'alumni' and add 'until' (year they left, e.g. 2027) and 'now' (where they went): their papers from their lab years stay listed, later ones are not added.",
+  "pi": {
+    "name": "Jan Kaslin",
+    "title": "Group leader",
+    "affiliation": "Institute of Biomedicine, University of Turku",
+    "photo": "",
+    "bio": [
+      "Jan Kaslin studies how the vertebrate nervous system maintains and repairs itself, using zebrafish as a model. His research covers neural stem cells, brain and spinal cord regeneration, childhood neurodegenerative disease, and how regeneration evolved.",
+      "He trained in neurobiology in Turku at Åbo Akademi University, worked on adult neurogenesis and brain regeneration at TU Dresden, and led a research group at the Australian Regenerative Medicine Institute (ARMI), Monash University, Melbourne, before establishing his lab at the University of Turku."
+    ],
+    "bioDraft": true,
+    "cv": [
+      [
+        "Now",
+        "Institute of Biomedicine, University of Turku, Finland"
+      ],
+      [
+        "Also",
+        "Australian Regenerative Medicine Institute, Monash University, Australia (joint affiliation)"
+      ],
+      [
+        "Earlier",
+        "Postdoctoral research, TU Dresden (Biotechnology Center / CRTD), Germany"
+      ],
+      [
+        "Training",
+        "Åbo Akademi University, Turku, Finland"
+      ]
+    ]
+  },
+  "members": [
+    {
+      "name": "Christel Sourander",
+      "role": "Postdoctoral researcher",
+      "focus": "Brain and spinal cord regeneration in live zebrafish, lineage tracing of Neurog1 progenitors, and regeneration in the Sanfilippo model.",
+      "pubmed": "Sourander C",
+      "photo": "",
+      "email": "",
+      "orcid": ""
+    },
+    {
+      "name": "Ehsan Pashay Ahi",
+      "role": "Postdoctoral researcher",
+      "focus": "Comparative fish transcriptomics, evo-devo and RNA modifications. Joint with the University of Helsinki.",
+      "pubmed": "Ahi EP OR Pashay Ahi E",
+      "photo": "",
+      "email": "",
+      "orcid": ""
+    },
+    {
+      "name": "Ajai Chinnaiah Nagaraj",
+      "role": "Doctoral researcher",
+      "focus": "Double-stranded RNA as a stress signal that tips cells toward repair or degeneration (PKR and the integrated stress response).",
+      "pubmed": "Nagaraj AC",
+      "photo": "",
+      "email": "",
+      "orcid": ""
+    },
+    {
+      "name": "Anton",
+      "role": "Doctoral researcher",
+      "focus": "Sanfilippo syndrome in zebrafish.",
+      "pubmed": "",
+      "photo": "",
+      "email": "",
+      "orcid": ""
+    },
+    {
+      "name": "Shayan",
+      "role": "Bioinformatics researcher",
+      "focus": "",
+      "pubmed": "",
+      "photo": "",
+      "email": "",
+      "orcid": ""
+    },
+    {
+      "name": "Marina",
+      "role": "Master's student, Åbo Akademi University",
+      "focus": "Early neuronal changes and Wnt signalling in Sanfilippo zebrafish.",
+      "pubmed": "",
+      "photo": "",
+      "email": "",
+      "orcid": ""
+    },
+    {
+      "name": "Kaisa",
+      "role": "Master's student",
+      "focus": "Neuroinflammation and senolytic drugs in Sanfilippo disease.",
+      "pubmed": "",
+      "photo": "",
+      "email": "",
+      "orcid": ""
+    }
+  ],
+  "alumni": []
+}

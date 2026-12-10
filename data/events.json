@@ -1,0 +1,7 @@
+{
+  "_help": "Events. Upcoming ones (date today or later) show first; past ones move to the archive automatically. 'date' as YYYY-MM-DD, optional 'time' (e.g. '14:00'), 'end' for multi-day events. 'type': Talk, Seminar, Defence, Conference, Course, Outreach, Lab. Set 'public': false to keep an entry off the website.",
+  "events": [
+    { "date": "2026-12-17", "time": "09:00", "title": "Lab cleaning day", "type": "Lab", "place": "Lab", "public": false },
+    { "date": "2027-01-15", "title": "Example: Research seminar", "type": "Seminar", "place": "Institute of Biomedicine, University of Turku", "text": "Replace this example with a real event, or delete it.", "link": "", "public": true, "placeholder": true }
+  ]
+}

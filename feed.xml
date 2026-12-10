@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Kaslin Lab news</title>
+  <link>https://kaslinlab.github.io/news.html</link>
+  <atom:link href="https://kaslinlab.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>News from the Kaslin Lab, zebrafish brain repair at the University of Turku.</description>
+  <language>en</language>
+  <lastBuildDate>Thu, 01 Oct 2026 09:00:00 +0000</lastBuildDate>
+  <item>
+    <title>Two new papers on behaviour tracking</title>
+    <link>https://kaslinlab.github.io/publications.html?q=behaviour</link>
+    <guid isPermaLink="false">https://kaslinlab.github.io/news.html#2026-10-twonewpapersonbehaviourtracking</guid>
+    <pubDate>Thu, 01 Oct 2026 09:00:00 +0000</pubDate>
+    <description>Practical guides to affordable video tracking and custom test chambers for small aquatic organisms, out in Behavioural Pharmacology and Zebrafish.</description>
+  </item>
+  <item>
+    <title>RNA as a signal for repair</title>
+    <link>https://doi.org/10.1016/j.gde.2026.102478</link>
+    <guid isPermaLink="false">https://kaslinlab.github.io/news.html#2026-04-rnaasasignalforrepair</guid>
+    <pubDate>Wed, 01 Apr 2026 09:00:00 +0000</pubDate>
+    <description>Our review in Current Opinion in Genetics &amp; Development looks at how RNA released by cells steers plasticity in homeostasis and regeneration.</description>
+  </item>
+  <item>
+    <title>Scavenger cells at brain borders, in Nature</title>
+    <link>https://doi.org/10.1038/s41586-025-10003-3</link>
+    <guid isPermaLink="false">https://kaslinlab.github.io/news.html#2026-01-scavengercellsatbrainbordersinnature</guid>
+    <pubDate>Thu, 01 Jan 2026 09:00:00 +0000</pubDate>
+    <description>With the Hogan lab and colleagues we show that fish and mammals evolved different cell types to clean up at the brain's borders.</description>
+  </item>
+  <item>
+    <title>The lab is now in Turku</title>
+    <link>https://kaslinlab.github.io/news.html</link>
+    <guid isPermaLink="false">https://kaslinlab.github.io/news.html#2026-thelabisnowinturku</guid>
+    <pubDate>Thu, 01 Jan 2026 09:00:00 +0000</pubDate>
+    <description>The Kaslin Lab has moved from ARMI, Monash University in Melbourne to the Institute of Biomedicine at the University of Turku.</description>
+  </item>
+</channel>
+</rss>

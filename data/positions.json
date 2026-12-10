@@ -1,0 +1,4 @@
+{
+  "_help": "Open, advertised positions. Leave the list empty when there are none; the Join page then shows a note about self-funded applications. 'role' must be one of: postdoc, phd, masters, collaborator.",
+  "positions": []
+}

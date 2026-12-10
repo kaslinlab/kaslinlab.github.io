@@ -1,0 +1,65 @@
+{
+  "_help": "Research themes. 'region' links a theme to a part of the zebrafish drawing on the home page: telencephalon (forebrain), tectum (midbrain), spinalcord, shark. Themes without a region appear only on the Research page. 'papers' are PubMed IDs shown under the theme. 'people' are names from data/team.json.",
+  "themes": [
+    {
+      "id": "regeneration",
+      "region": "telencephalon",
+      "color": "lingon",
+      "title": "Brain and spinal cord regeneration",
+      "short": "How zebrafish rebuild lost neurons and circuits after injury.",
+      "lead": "After an injury to the brain or spinal cord, zebrafish switch on a regenerative programme and replace the neurons they lost. We follow which progenitor cells do the rebuilding, which signals wake them up, and how new neurons find their place in existing circuits.",
+      "body": "Earlier work from the lab showed that acute inflammation is needed to start regeneration in the adult zebrafish brain, and that radial glia and neuroepithelial-like progenitors take on different roles. Today we image regeneration live in young fish and trace specific progenitor lineages, such as Neurog1-expressing cells, through repair.",
+      "methods": ["Injury models", "Live fluorescence imaging", "Inducible lineage tracing", "Image analysis"],
+      "people": ["Jan Kaslin", "Christel Sourander"],
+      "papers": ["23138980", "22007133", "28289134", "34428400"]
+    },
+    {
+      "id": "sanfilippo",
+      "region": "tectum",
+      "color": "birch",
+      "title": "Sanfilippo syndrome",
+      "short": "A childhood dementia, modelled in fish to find what goes wrong first.",
+      "lead": "Sanfilippo syndrome (mucopolysaccharidosis type III) is an inherited lysosomal storage disease that causes dementia in children. Our sgsh mutant zebrafish reproduce key molecular and behavioural features of the disease, so we can watch it start and test treatments in a living brain.",
+      "body": "We look at the earliest changes in neurons and synapses, Wnt signalling, neuroinflammation and cellular senescence, and test whether senolytic drugs or other treatments change the course of the disease. We also ask how the diseased brain responds to injury.",
+      "methods": ["Genetic disease models", "Synaptic markers", "Transcriptomics", "Drug testing", "Behaviour"],
+      "people": ["Anton", "Marina", "Kaisa", "Christel Sourander"],
+      "papers": ["34073041", "42291207", "34913468", "31978074"]
+    },
+    {
+      "id": "rna-signals",
+      "region": "spinalcord",
+      "color": "moss",
+      "title": "RNA as a damage and repair signal",
+      "short": "When double-stranded RNA tells cells to repair, and when it pushes them to degenerate.",
+      "lead": "Injured and stressed cells release RNA, and other cells listen. A short burst of double-stranded RNA can switch on repair, while chronic double-stranded RNA inside cells activates the kinase PKR and the integrated stress response, and drives inflammation and cell death.",
+      "body": "We map which double-stranded RNAs appear after spinal cord injury and in aging or stressed cells, many of them coming from repetitive elements in the genome, and test whether turning PKR and its stress response up or down tips cells between regeneration and degeneration.",
+      "methods": ["RIP-seq", "Nascent RNA labelling", "CRISPR/Cas9", "Super-resolution imaging"],
+      "people": ["Ajai Chinnaiah Nagaraj", "Ehsan Pashay Ahi"],
+      "papers": ["42054856", "34428400"]
+    },
+    {
+      "id": "evolution",
+      "region": "shark",
+      "color": "lake",
+      "title": "Evolution of regeneration",
+      "short": "Comparing fish, sharks and mammals to see how repair evolved.",
+      "lead": "Why can some vertebrates regenerate their nervous system while others cannot? Comparing species tells us which repair programmes are ancient and which were lost or reinvented along the way.",
+      "body": "A new project uses single-cell data from sharks, cartilaginous fish that branched off early in vertebrate evolution, to study cell types and regenerative programmes from an evolutionary angle. It builds on cross-species work on brain-border scavenger cells and heart regeneration.",
+      "methods": ["Single-cell transcriptomics", "Comparative genomics", "Evo-devo"],
+      "people": ["Jan Kaslin", "Christel Sourander", "Shayan"],
+      "papers": ["41565812", "39747457", "42291207"]
+    },
+    {
+      "id": "tools",
+      "region": null,
+      "color": "cloud",
+      "title": "Tools for seeing the brain",
+      "short": "Open, affordable imaging and behaviour tools for small fish.",
+      "lead": "Good questions need good tools. We develop and share methods for imaging whole zebrafish brains and for measuring behaviour at scale, often with low-cost, open designs that any lab can build.",
+      "body": "Examples include whole-brain staining and clearing pipelines, optical projection tomography, millifluidic imaging plates, and open-source hardware and software for behaviour tests.",
+      "methods": ["Tissue clearing", "Light-sheet and OPT imaging", "Millifluidics", "Automated tracking"],
+      "people": [],
+      "papers": ["29386991", "28296621", "30422102", "42430751"]
+    }
+  ]
+}
