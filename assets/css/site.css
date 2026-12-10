@@ -506,3 +506,6 @@ p { margin: 0 0 1em; text-wrap: pretty; }
 .follow-box code { font: 600 .95rem/1.4 ui-monospace, monospace; color: var(--deep); overflow-wrap: anywhere; }
 .follow-box .status-msg { margin: 0; min-height: 1.4em; }
 @media (max-width: 760px) { .follow { grid-template-columns: 1fr; } }
+/* paper depth for the smaller cut-outs, matching the hero fish */
+.theme .dot, .theme-block svg { filter: drop-shadow(0 4px 4px rgba(15, 46, 77, .28)); }
+.masthead .cut { filter: drop-shadow(0 12px 14px rgba(3, 11, 22, .45)); }
