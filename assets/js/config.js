@@ -10,7 +10,8 @@ window.LAB = {
   address: [
     "Institute of Biomedicine",
     "Faculty of Medicine, University of Turku",
-    "Kiinamyllynkatu 10",                  // CONFIRM building / street
+    "Medisiina A–C",
+    "Kiinamyllynkatu 10",
     "20520 Turku, Finland"
   ],
   profiles: {

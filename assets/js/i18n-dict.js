@@ -316,7 +316,8 @@ window.I18N_DICT = {
   "whole cleared brain, light-sheet": "kokonainen kirkastettu aivo, valolevykuvantaminen",
   "lab retreat": "laboratorion virkistyspäivä",
   "Paper list": "Julkaisuluettelo",
-  "No upcoming events right now. Check back soon.": "Ei tulevia tapahtumia juuri nyt. Katso myöhemmin uudelleen."
+  "No upcoming events right now. Check back soon.": "Ei tulevia tapahtumia juuri nyt. Katso myöhemmin uudelleen.",
+  "Map: Medisiina A–C, University of Turku": "Kartta: Medisiina A–C, Turun yliopisto"
  },
  "sv": {
   "Skip to content": "Hoppa till innehållet",
@@ -631,6 +632,7 @@ window.I18N_DICT = {
   "whole cleared brain, light-sheet": "hel clearad hjärna, ljusarksmikroskopi",
   "lab retreat": "labbets internat",
   "Paper list": "Publikationslista",
-  "No upcoming events right now. Check back soon.": "Inga kommande evenemang just nu. Titta in senare."
+  "No upcoming events right now. Check back soon.": "Inga kommande evenemang just nu. Titta in senare.",
+  "Map: Medisiina A–C, University of Turku": "Karta: Medisiina A–C, Åbo universitet"
  }
 };

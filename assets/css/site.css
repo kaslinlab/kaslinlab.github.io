@@ -493,3 +493,4 @@ p { margin: 0 0 1em; text-wrap: pretty; }
 }
 .masthead .rss-link { color: var(--gold); }
 @media (max-width: 860px) { .lang button { min-width: 2.3rem; padding-inline: .45rem; } }
+.map-credit { position: absolute; right: .5rem; bottom: .5rem; background: rgba(243,245,242,.92); color: var(--ink); font-size: .75rem; padding: .15rem .5rem; border-radius: 999px; }

@@ -95,7 +95,7 @@ NAV = [("index.html", "Home"), ("research.html", "Research"), ("team.html", "Tea
 SITE = "https://kaslinlab.github.io/"
 JSONLD = """<script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
- {"@type":"ResearchOrganization","@id":"https://kaslinlab.github.io/#lab","name":"Kaslin Lab","alternateName":"Kaslin Lab, University of Turku","url":"https://kaslinlab.github.io/","logo":"https://kaslinlab.github.io/assets/img/favicon.svg","image":"https://kaslinlab.github.io/assets/img/og-image.png","description":"Zebrafish brain and spinal cord regeneration, neural stem cells, Sanfilippo syndrome, RNA damage signals and the evolution of regeneration.","parentOrganization":{"@type":"CollegeOrUniversity","name":"University of Turku","url":"https://www.utu.fi/en"},"address":{"@type":"PostalAddress","streetAddress":"Kiinamyllynkatu 10","postalCode":"20520","addressLocality":"Turku","addressCountry":"FI"},"sameAs":["https://github.com/kaslinlab"],"founder":{"@id":"https://kaslinlab.github.io/#pi"},"knowsAbout":["Zebrafish","Neural regeneration","Neural stem cells","Sanfilippo syndrome","Double-stranded RNA","Evolution of regeneration"]},
+ {"@type":"ResearchOrganization","@id":"https://kaslinlab.github.io/#lab","name":"Kaslin Lab","alternateName":"Kaslin Lab, University of Turku","url":"https://kaslinlab.github.io/","logo":"https://kaslinlab.github.io/assets/img/favicon.svg","image":"https://kaslinlab.github.io/assets/img/og-image.png","description":"Zebrafish brain and spinal cord regeneration, neural stem cells, Sanfilippo syndrome, RNA damage signals and the evolution of regeneration.","parentOrganization":{"@type":"CollegeOrUniversity","name":"University of Turku","url":"https://www.utu.fi/en"},"address":{"@type":"PostalAddress","streetAddress":"Kiinamyllynkatu 10","postalCode":"20520","addressLocality":"Turku","addressCountry":"FI"},"geo":{"@type":"GeoCoordinates","latitude":60.451944,"longitude":22.292833},"sameAs":["https://github.com/kaslinlab"],"founder":{"@id":"https://kaslinlab.github.io/#pi"},"knowsAbout":["Zebrafish","Neural regeneration","Neural stem cells","Sanfilippo syndrome","Double-stranded RNA","Evolution of regeneration"]},
  {"@type":"Person","@id":"https://kaslinlab.github.io/#pi","name":"Jan Kaslin","jobTitle":"Group leader","worksFor":{"@id":"https://kaslinlab.github.io/#lab"},"affiliation":[{"@type":"Organization","name":"Institute of Biomedicine, University of Turku"},{"@type":"Organization","name":"Australian Regenerative Medicine Institute, Monash University"}],"sameAs":["https://orcid.org/0000-0002-9501-8208"]}
 ]}
 </script>"""
@@ -105,7 +105,7 @@ def page(fname, title, desc, body, page_id, scripts=("app.js",)):
         f'<li><a href="{h}"{" class=\"nav-join\"" if h == "join.html" else ""}{" aria-current=\"page\"" if h == fname else ""}>{t}</a></li>'
         for h, t in NAV)
     full_title = "Kaslin Lab · University of Turku" if fname == "index.html" else f"{title} · Kaslin Lab"
-    js = "".join(f'<script src="assets/js/{s}?v=202612101650" defer></script>' for s in ("config.js", "i18n.js") + tuple(scripts))
+    js = "".join(f'<script src="assets/js/{s}?v=202612101740" defer></script>' for s in ("config.js", "i18n.js") + tuple(scripts))
     url = SITE if fname == "index.html" else SITE + fname
     ld = JSONLD if fname == "index.html" else ""
     return f'''<!DOCTYPE html>
@@ -130,7 +130,7 @@ def page(fname, title, desc, body, page_id, scripts=("app.js",)):
 <meta name="theme-color" content="#0f2e4d">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/familjengrotesk-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/site.css?v=202612101650">
+<link rel="stylesheet" href="assets/css/site.css?v=202612101740">
 <script>(function(d){{d.classList.add("js");try{{var l=new URLSearchParams(location.search).get("lang")||localStorage.getItem("kaslinlab-lang");if(l==="fi"||l==="sv"){{d.classList.add("i18n-wait");setTimeout(function(){{d.classList.remove("i18n-wait")}},1500)}}}}catch(e){{}}}})(document.documentElement)</script>
 {js}
 {ld}
@@ -363,21 +363,19 @@ news = f'''
 </section>
 '''
 
-MAP_Q = "Kiinamyllynkatu+10,+20520+Turku,+Finland"
+MAP_Q = "60.451944,22.292833"
 findus = f'''
 <section class="section section-water" id="find-us">
   <div class="wrap find-us">
     <div>
       <h2>Find us</h2>
-      <address data-address>Institute of Biomedicine<br>Faculty of Medicine, University of Turku<br>Kiinamyllynkatu 10<br>20520 Turku, Finland</address>
+      <address data-address>Institute of Biomedicine<br>Faculty of Medicine, University of Turku<br>Medisiina A–C<br>Kiinamyllynkatu 10<br>20520 Turku, Finland</address>
       <p>The building is a short walk from Kupittaa railway station and about 20 minutes on foot from the city centre.</p>
       <p><a class="btn btn-ink" href="https://www.google.com/maps/search/?api=1&amp;query={MAP_Q}">Open in Google Maps {A}</a></p>
     </div>
-    <div class="map" data-map data-src="https://www.google.com/maps?q={MAP_Q}&amp;output=embed&amp;z=16">
-      <button type="button" class="map-load" data-map-load>
-        <span class="map-pin" aria-hidden="true"></span>
-        <span><b>Show the map</b><small>Loads Google Maps, which may set cookies.</small></span>
-      </button>
+    <div class="map">
+      <iframe src="https://www.openstreetmap.org/export/embed.html?bbox=22.286833%2C60.449144%2C22.298833%2C60.454744&amp;layer=mapnik&amp;marker=60.451944%2C22.292833" title="Map: Medisiina A–C, University of Turku" loading="lazy"></iframe>
+      <a class="map-credit" href="https://www.openstreetmap.org/?mlat=60.451944&amp;mlon=22.292833#map=17/60.451944/22.292833">© OpenStreetMap</a>
     </div>
   </div>
 </section>
