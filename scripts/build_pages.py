@@ -117,7 +117,7 @@ def page(fname, title, desc, body, page_id, scripts=("app.js",)):
         f'<li><a href="{h}"{" class=\"nav-join\"" if h == "join.html" else ""}{" aria-current=\"page\"" if h == fname else ""}>{t}</a></li>'
         for h, t in NAV)
     full_title = "Kaslin Lab · University of Turku" if fname == "index.html" else f"{title} · Kaslin Lab"
-    js = "".join(f'<script src="assets/js/{s}?v=202612101805" defer></script>' for s in ("config.js", "i18n.js") + tuple(scripts))
+    js = "".join(f'<script src="assets/js/{s}?v=202612101809" defer></script>' for s in ("config.js", "i18n.js") + tuple(scripts))
     url = SITE if fname == "index.html" else SITE + fname
     ld = JSONLD if fname == "index.html" else ""
     return f'''<!DOCTYPE html>
@@ -142,7 +142,7 @@ def page(fname, title, desc, body, page_id, scripts=("app.js",)):
 <meta name="theme-color" content="#0f2e4d">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/familjengrotesk-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/site.css?v=202612101805">
+<link rel="stylesheet" href="assets/css/site.css?v=202612101809">
 <script>(function(d){{d.classList.add("js");try{{var l=new URLSearchParams(location.search).get("lang")||localStorage.getItem("kaslinlab-lang");if(l==="fi"||l==="sv"){{d.classList.add("i18n-wait");setTimeout(function(){{d.classList.remove("i18n-wait")}},1500)}}}}catch(e){{}}}})(document.documentElement)</script>
 {js}
 {ld}
@@ -194,8 +194,8 @@ home = f'''
 <section class="hero">
   <div class="wrap">
     <div>
-      <h1>Kaslin Lab <span>Zebrafish brain repair</span></h1>
-      <p class="lede">Zebrafish keep making new neurons all their lives and rebuild their brain and spinal cord after injury. We study how, and what goes wrong in disease, so that one day human nervous systems might do more of the same.</p>
+      <h1>Kaslin Lab <span>Neuroregeneration</span></h1>
+      <p class="lede">Zebrafish rebuild their brain and spinal cord after injury, and keep making new neurons all their lives. We find the cells and signals behind this repair, compare it with sharks to learn how it evolved, and study why it fails in childhood brain disease. The aim is ideas that could one day help the human nervous system heal.</p>
       <div class="btn-row">
         <a class="btn btn-light" href="research.html">Explore our research {A}</a>
         <a class="btn btn-ghost" href="join.html">Join the lab</a>
@@ -482,7 +482,7 @@ join = f'''
 '''
 
 pages = [
- ("index.html", "Home", "The Kaslin Lab at the University of Turku studies how the adult zebrafish brain makes new neurons and regenerates after injury.", home, "home"),
+ ("index.html", "Home", "The Kaslin Lab at the University of Turku studies neuroregeneration: how zebrafish rebuild their brain and spinal cord, how this ability evolved, and why it fails in childhood brain disease.", home, "home"),
  ("research.html", "Research", "Research themes and current projects of the Kaslin Lab: neural stem cells, brain regeneration, disease models and imaging tools.", research, "research"),
  ("team.html", "Team", "People in the Kaslin Lab at the University of Turku.", team, "team"),
  ("publications.html", "Publications", "All publications of the Kaslin Lab, updated automatically from PubMed.", pubs, "publications"),

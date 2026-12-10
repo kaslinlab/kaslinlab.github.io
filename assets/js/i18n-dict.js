@@ -13,8 +13,6 @@ window.I18N_DICT = {
   "Publications": "Julkaisut",
   "Gallery": "Galleria",
   "Join us": "Liity meihin",
-  "Zebrafish brain repair": "Seeprakalan aivojen korjaus",
-  "Zebrafish keep making new neurons all their lives and rebuild their brain and spinal cord after injury. We study how, and what goes wrong in disease, so that one day human nervous systems might do more of the same.": "Seeprakalat tuottavat uusia hermosoluja koko elämänsä ajan ja rakentavat aivonsa ja selkäytimensä uudelleen vaurion jälkeen. Tutkimme, miten se tapahtuu ja mikä menee vikaan sairauksissa, jotta ihmisen hermosto voisi joskus tehdä samoin.",
   "Explore our research": "Tutustu tutkimukseemme",
   "Join the lab": "Liity laboratorioon",
   "Institute of Biomedicine, University of Turku, Finland": "Biolääketieteen laitos, Turun yliopisto, Suomi",
@@ -67,7 +65,6 @@ window.I18N_DICT = {
   "Kaslin Lab news": "Kaslin Labin uutiset",
   "Language": "Kieli",
   "Main": "Päävalikko",
-  "The Kaslin Lab at the University of Turku studies how the adult zebrafish brain makes new neurons and regenerates after injury.": "Kaslin Lab Turun yliopistossa tutkii, miten aikuisen seeprakalan aivot tuottavat uusia hermosoluja ja uudistuvat vaurion jälkeen.",
   "How the brain rebuilds itself": "Miten aivot rakentavat itsensä uudelleen",
   "We use zebrafish, which make new neurons throughout life and repair injuries to the brain and spinal cord, to find the cells and signals that make regeneration possible, and to learn what breaks in disease.": "Seeprakalat tuottavat uusia hermosoluja koko elämänsä ajan ja korjaavat aivojen ja selkäytimen vauriot. Käytämme niitä löytääksemme solut ja signaalit, jotka tekevät uudistumisen mahdolliseksi, ja selvittääksemme, mikä sairauksissa menee rikki.",
   "After an injury to the brain or spinal cord, zebrafish switch on a regenerative programme and replace the neurons they lost. We follow which progenitor cells do the rebuilding, which signals wake them up, and how new neurons find their place in existing circuits.": "Aivo- tai selkäydinvaurion jälkeen seeprakala käynnistää uudistumisohjelman ja korvaa menettämänsä hermosolut. Seuraamme, mitkä esisolut tekevät rakennustyön, mitkä signaalit herättävät ne ja miten uudet hermosolut löytävät paikkansa olemassa olevista hermoverkoista.",
@@ -322,7 +319,10 @@ window.I18N_DICT = {
   "Get new posts automatically in a news reader app such as Feedly, Inoreader or NetNewsWire. Copy the address below and add it in the app as a new feed.": "Saat uudet julkaisut automaattisesti uutistenlukusovellukseen, kuten Feedlyyn, Inoreaderiin tai NetNewsWireen. Kopioi alla oleva osoite ja lisää se sovellukseen uutena syötteenä.",
   "Copy feed address": "Kopioi syötteen osoite",
   "Copied. Paste it into your news reader.": "Kopioitu. Liitä se uutistenlukijaasi.",
-  "Bioinformatics across the lab: transcriptomics and single-cell analysis with Christel, Ehsan and Ajai on regeneration, RNA signalling and shark evolution.": "Bioinformatiikkaa koko laboratoriolle: transkriptomiikkaa ja yksisoluanalyysiä Christelin, Ehsanin ja Ajain kanssa uudistumisen, RNA-signaloinnin ja haiden evoluution hankkeissa."
+  "Bioinformatics across the lab: transcriptomics and single-cell analysis with Christel, Ehsan and Ajai on regeneration, RNA signalling and shark evolution.": "Bioinformatiikkaa koko laboratoriolle: transkriptomiikkaa ja yksisoluanalyysiä Christelin, Ehsanin ja Ajain kanssa uudistumisen, RNA-signaloinnin ja haiden evoluution hankkeissa.",
+  "Neuroregeneration": "Hermoston uudistuminen",
+  "Zebrafish rebuild their brain and spinal cord after injury, and keep making new neurons all their lives. We find the cells and signals behind this repair, compare it with sharks to learn how it evolved, and study why it fails in childhood brain disease. The aim is ideas that could one day help the human nervous system heal.": "Seeprakalat rakentavat aivonsa ja selkäytimensä uudelleen vaurion jälkeen ja tuottavat uusia hermosoluja koko elämänsä ajan. Etsimme solut ja signaalit tämän korjauksen takana, vertaamme sitä haihin ymmärtääksemme, miten kyky on kehittynyt, ja tutkimme, miksi se pettää lapsuusiän aivosairauksissa. Tavoitteena ovat ideat, jotka voisivat joskus auttaa ihmisen hermostoa paranemaan.",
+  "The Kaslin Lab at the University of Turku studies neuroregeneration: how zebrafish rebuild their brain and spinal cord, how this ability evolved, and why it fails in childhood brain disease.": "Turun yliopiston Kaslin Lab tutkii hermoston uudistumista: miten seeprakalat rakentavat aivonsa ja selkäytimensä uudelleen, miten tämä kyky on kehittynyt ja miksi se pettää lapsuusiän aivosairauksissa."
  },
  "sv": {
   "Skip to content": "Hoppa till innehållet",
@@ -334,8 +334,6 @@ window.I18N_DICT = {
   "Publications": "Publikationer",
   "Gallery": "Galleri",
   "Join us": "Bli en av oss",
-  "Zebrafish brain repair": "Reparation av zebrafiskens hjärna",
-  "Zebrafish keep making new neurons all their lives and rebuild their brain and spinal cord after injury. We study how, and what goes wrong in disease, so that one day human nervous systems might do more of the same.": "Zebrafiskar bildar nya nervceller hela livet och bygger upp hjärnan och ryggmärgen på nytt efter en skada. Vi studerar hur det går till och vad som går fel vid sjukdom, så att människans nervsystem en dag kunde göra mer av detsamma.",
   "Explore our research": "Utforska vår forskning",
   "Join the lab": "Gå med i labbet",
   "Institute of Biomedicine, University of Turku, Finland": "Institutionen för biomedicin, Åbo universitet, Finland",
@@ -388,7 +386,6 @@ window.I18N_DICT = {
   "Kaslin Lab news": "Nyheter från Kaslin Lab",
   "Language": "Språk",
   "Main": "Huvudmeny",
-  "The Kaslin Lab at the University of Turku studies how the adult zebrafish brain makes new neurons and regenerates after injury.": "Kaslin Lab vid Åbo universitet studerar hur den vuxna zebrafiskens hjärna bildar nya nervceller och återbildas efter skada.",
   "How the brain rebuilds itself": "Hur hjärnan bygger upp sig själv",
   "We use zebrafish, which make new neurons throughout life and repair injuries to the brain and spinal cord, to find the cells and signals that make regeneration possible, and to learn what breaks in disease.": "Zebrafiskar bildar nya nervceller hela livet och reparerar skador i hjärnan och ryggmärgen. Vi använder dem för att hitta de celler och signaler som gör regeneration möjlig, och för att förstå vad som går sönder vid sjukdom.",
   "After an injury to the brain or spinal cord, zebrafish switch on a regenerative programme and replace the neurons they lost. We follow which progenitor cells do the rebuilding, which signals wake them up, and how new neurons find their place in existing circuits.": "Efter en skada i hjärnan eller ryggmärgen sätter zebrafisken i gång ett regenerationsprogram och ersätter de nervceller den förlorat. Vi följer vilka stamceller som bygger upp, vilka signaler som väcker dem och hur nya nervceller hittar sin plats i befintliga nätverk.",
@@ -643,6 +640,9 @@ window.I18N_DICT = {
   "Get new posts automatically in a news reader app such as Feedly, Inoreader or NetNewsWire. Copy the address below and add it in the app as a new feed.": "Få nya inlägg automatiskt i en nyhetsläsare som Feedly, Inoreader eller NetNewsWire. Kopiera adressen nedan och lägg till den i appen som ett nytt flöde.",
   "Copy feed address": "Kopiera flödesadressen",
   "Copied. Paste it into your news reader.": "Kopierat. Klistra in den i din nyhetsläsare.",
-  "Bioinformatics across the lab: transcriptomics and single-cell analysis with Christel, Ehsan and Ajai on regeneration, RNA signalling and shark evolution.": "Bioinformatik i hela labbet: transkriptomik och encellsanalys tillsammans med Christel, Ehsan och Ajai inom regeneration, RNA-signalering och hajarnas evolution."
+  "Bioinformatics across the lab: transcriptomics and single-cell analysis with Christel, Ehsan and Ajai on regeneration, RNA signalling and shark evolution.": "Bioinformatik i hela labbet: transkriptomik och encellsanalys tillsammans med Christel, Ehsan och Ajai inom regeneration, RNA-signalering och hajarnas evolution.",
+  "Neuroregeneration": "Neuroregeneration",
+  "Zebrafish rebuild their brain and spinal cord after injury, and keep making new neurons all their lives. We find the cells and signals behind this repair, compare it with sharks to learn how it evolved, and study why it fails in childhood brain disease. The aim is ideas that could one day help the human nervous system heal.": "Zebrafiskar bygger upp hjärnan och ryggmärgen på nytt efter en skada och bildar nya nervceller hela livet. Vi letar efter de celler och signaler som ligger bakom reparationen, jämför med hajar för att förstå hur förmågan har utvecklats och undersöker varför den sviktar vid hjärnsjukdomar hos barn. Målet är idéer som en dag kan hjälpa människans nervsystem att läka.",
+  "The Kaslin Lab at the University of Turku studies neuroregeneration: how zebrafish rebuild their brain and spinal cord, how this ability evolved, and why it fails in childhood brain disease.": "Kaslin Lab vid Åbo universitet forskar i neuroregeneration: hur zebrafiskar bygger upp hjärnan och ryggmärgen, hur förmågan har utvecklats och varför den sviktar vid hjärnsjukdomar hos barn."
  }
 };
