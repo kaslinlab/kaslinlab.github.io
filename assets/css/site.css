@@ -494,3 +494,8 @@ p { margin: 0 0 1em; text-wrap: pretty; }
 .masthead .rss-link { color: var(--gold); }
 @media (max-width: 860px) { .lang button { min-width: 2.3rem; padding-inline: .45rem; } }
 .map-credit { position: absolute; right: .5rem; bottom: .5rem; background: rgba(243,245,242,.92); color: var(--ink); font-size: .75rem; padding: .15rem .5rem; border-radius: 999px; }
+/* layered-paper depth: parallax between shark, fish and brain */
+.brainmap .layer-back, .brainmap .layer-mid, .brainmap .region-spine, .brainmap .layer-brain { transition: translate .7s var(--ease); }
+.brainmap .layer-back { translate: calc(var(--px, 0) * -18px) calc(var(--py, 0) * -9px); }
+.brainmap .layer-mid, .brainmap .region-spine { translate: calc(var(--px, 0) * 8px) calc(var(--py, 0) * 5px); }
+.brainmap .layer-brain { translate: calc(var(--px, 0) * 13px) calc(var(--py, 0) * 8px); }

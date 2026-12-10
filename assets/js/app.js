@@ -120,6 +120,16 @@
   };
   async function home() {
     const map = $("[data-brainmap]");
+    if (map && matchMedia("(pointer: fine)").matches && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      let raf = 0;
+      map.addEventListener("pointermove", (e) => {
+        const r = map.getBoundingClientRect();
+        const px = ((e.clientX - r.left) / r.width) * 2 - 1, py = ((e.clientY - r.top) / r.height) * 2 - 1;
+        cancelAnimationFrame(raf);
+        raf = requestAnimationFrame(() => { map.style.setProperty("--px", px.toFixed(3)); map.style.setProperty("--py", py.toFixed(3)); });
+      });
+      map.addEventListener("pointerleave", () => { map.style.setProperty("--px", 0); map.style.setProperty("--py", 0); });
+    }
     let research;
     try { research = await load("research"); } catch (e) { research = { themes: [] }; }
     const byRegion = Object.fromEntries(research.themes.map((t) => [t.region, t]));

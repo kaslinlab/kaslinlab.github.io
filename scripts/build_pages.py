@@ -48,27 +48,30 @@ def stripes(x0=250):
         out.append(f'<path d="M{x0},{y} C500,{y-6} 760,{y+4} 960,{y}" stroke="{col}" stroke-width="15" fill="none"/>')
     return "".join(out)
 
+BEVEL = 'filter="url(#f-bevel)"'
+
 def fish_svg():
     o = ['<svg viewBox="0 -40 960 500" role="group" aria-labelledby="fish-title"><title id="fish-title">A cut-paper adult zebrafish with its brain and spinal cord showing, and a shark behind it. Each highlighted part links to a research theme.</title>',
-         '<defs><clipPath id="fishclip">' + "".join(f'<path d="{FISH[k]}"/>' for k in ("body", "tail", "anal", "dorsal")) + '</clipPath></defs>',
+         '<defs><linearGradient id="g-gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fde6a8"/><stop offset=".45" stop-color="#f6cf72"/><stop offset="1" stop-color="#d9a243"/></linearGradient><linearGradient id="g-fin" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f9db8e"/><stop offset="1" stop-color="#d49a3a"/></linearGradient><linearGradient id="g-round" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".38"/><stop offset=".3" stop-color="#fff" stop-opacity="0"/><stop offset=".62" stop-color="#0b2440" stop-opacity="0"/><stop offset="1" stop-color="#0b2440" stop-opacity=".42"/></linearGradient><linearGradient id="g-shark" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a6aa6"/><stop offset="1" stop-color="#143a63"/></linearGradient><radialGradient id="g-window" cx=".5" cy=".45" r=".6"><stop offset=".6" stop-color="#0b2440"/><stop offset="1" stop-color="#050f1c"/></radialGradient><filter id="f-paper" x="-10%" y="-10%" width="125%" height="135%"><feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#030b16" flood-opacity=".55"/></filter><filter id="f-paper-soft" x="-10%" y="-20%" width="125%" height="150%"><feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#030b16" flood-opacity=".4"/></filter><filter id="f-bevel" x="-15%" y="-15%" width="130%" height="140%"><feGaussianBlur in="SourceAlpha" stdDeviation="7" result="b"/><feSpecularLighting in="b" surfaceScale="5" specularConstant=".75" specularExponent="16" lighting-color="#ffffff" result="s"><feDistantLight azimuth="235" elevation="50"/></feSpecularLighting><feComposite in="s" in2="SourceAlpha" operator="in" result="sp"/><feComposite in="SourceGraphic" in2="sp" operator="arithmetic" k1="0" k2="1" k3=".55" k4="0" result="lit"/><feDropShadow in="lit" dx="0" dy="6" stdDeviation="5" flood-color="#000" flood-opacity=".45"/></filter><filter id="f-tube" x="-5%" y="-200%" width="110%" height="500%"><feGaussianBlur in="SourceAlpha" stdDeviation="2.5" result="b"/><feSpecularLighting in="b" surfaceScale="3" specularConstant=".8" specularExponent="20" lighting-color="#ffffff" result="s"><feDistantLight azimuth="270" elevation="55"/></feSpecularLighting><feComposite in="s" in2="SourceAlpha" operator="in" result="sp"/><feComposite in="SourceGraphic" in2="sp" operator="arithmetic" k1="0" k2="1" k3=".6" k4="0"/></filter><clipPath id="fishclip">' + "".join(f'<path d="{FISH[k]}"/>' for k in ("body", "tail", "anal", "dorsal")) + '</clipPath></defs>',
          '<g class="regions">',
-         f'<g class="region region-shark" data-region="shark" tabindex="0" role="button" aria-label="Shark"><path transform="translate(380,-36) scale(0.9)" d="{SHARK}" fill="#1d4b7a"/></g>',
-         '<g class="fish" aria-hidden="true">',
-         "".join(f'<path d="{FISH[k]}" fill="{GOLD}"/>' for k in ("tail", "dorsal", "anal", "pelvic", "body")),
+         f'<g class="region region-shark" data-region="shark" tabindex="0" role="button" aria-label="Shark"><g class="layer-back"><path transform="translate(380,-36) scale(0.9)" d="{SHARK}" fill="url(#g-shark)" filter="url(#f-paper-soft)"/></g></g>',
+         '<g class="fish layer-mid" aria-hidden="true">',
+         '<g filter="url(#f-paper)">' + "".join(f'<path d="{FISH[k]}" fill="url(#g-fin)"/>' for k in ("tail", "dorsal", "anal", "pelvic")) + f'<path d="{FISH["body"]}" fill="url(#g-gold)"/></g>',
          f'<g clip-path="url(#fishclip)">{stripes()}</g>',
-         f'<path d="{FISH["pectoral"]}" fill="#f9dd98"/>',
-         f'<path d="M344,124 C396,170 406,300 348,376 L120,376 L120,124Z" fill="{GOLD}" clip-path="url(#fishclip)"/>',
+         f'<path d="M344,124 C396,170 406,300 348,376 L120,376 L120,124Z" fill="url(#g-gold)" clip-path="url(#fishclip)"/>',
+         f'<rect x="0" y="100" width="960" height="300" fill="url(#g-round)" clip-path="url(#fishclip)"/>',
+         f'<path d="{FISH["pectoral"]}" fill="url(#g-fin)" filter="url(#f-paper-soft)"/>',
          '<path d="M344,124 C396,170 406,300 348,376" stroke="#e3b54f" stroke-width="5" fill="none" clip-path="url(#fishclip)"/>',
-         '<ellipse cx="238" cy="226" rx="142" ry="86" fill="#0b2440"/>',
-         '<circle cx="76" cy="226" r="14" fill="#f3f5f2"/><circle cx="73" cy="226" r="7" fill="#0b2440"/>',
+         '<ellipse cx="238" cy="226" rx="142" ry="86" fill="url(#g-window)"/><ellipse cx="238" cy="226" rx="142" ry="86" fill="none" stroke="#c9923a" stroke-width="5"/>',
+         '<circle cx="76" cy="226" r="14" fill="#f3f5f2"/><circle cx="73" cy="226" r="7" fill="#0b2440"/><circle cx="70.5" cy="222.5" r="2.6" fill="#fff"/>',
          '<path d="M40,262 C50,266 60,266 70,262" stroke="#0b2440" stroke-width="3" fill="none" stroke-linecap="round"/>',
          '</g>',
-         f'<g class="region region-spine" data-region="spinalcord" tabindex="0" role="button" aria-label="Spinal cord"><path d="{SPINE}" stroke="transparent" stroke-width="30" fill="none"/><path d="{SPINE}" stroke="#5fa86a" stroke-width="11" fill="none" stroke-linecap="round"/></g>',
-         '<g transform="translate(92,146) scale(0.42)">']
+         f'<g class="region region-spine" data-region="spinalcord" tabindex="0" role="button" aria-label="Spinal cord"><path d="{SPINE}" stroke="transparent" stroke-width="30" fill="none"/><path d="{SPINE}" stroke="#5fa86a" stroke-width="11" fill="none" stroke-linecap="round" filter="url(#f-tube)"/></g>',
+         '<g class="layer-brain" transform="translate(92,146) scale(0.42)">']
     for r in ["hindbrain", "cerebellum", "hypothalamus", "olfactory"]:
-        o.append(f'<g aria-hidden="true">{shape(r)}</g>')
+        o.append(f'<g aria-hidden="true">{shape(r, BEVEL)}</g>')
     for r in ["telencephalon", "tectum"]:
-        o.append(f'<g class="region" data-region="{r}" tabindex="0" role="button" aria-label="{NAMES[r]}">{shape(r)}</g>')
+        o.append(f'<g class="region" data-region="{r}" tabindex="0" role="button" aria-label="{NAMES[r]}">{shape(r, BEVEL)}</g>')
     o.append('<g aria-hidden="true">')
     for i, (x, y) in enumerate(CELLS[:34]):
         o.append(f'<circle class="cell" style="--i:{i}" cx="{x}" cy="{y}" r="{7 if i % 3 else 9}"/>')
@@ -105,7 +108,7 @@ def page(fname, title, desc, body, page_id, scripts=("app.js",)):
         f'<li><a href="{h}"{" class=\"nav-join\"" if h == "join.html" else ""}{" aria-current=\"page\"" if h == fname else ""}>{t}</a></li>'
         for h, t in NAV)
     full_title = "Kaslin Lab · University of Turku" if fname == "index.html" else f"{title} · Kaslin Lab"
-    js = "".join(f'<script src="assets/js/{s}?v=202612101740" defer></script>' for s in ("config.js", "i18n.js") + tuple(scripts))
+    js = "".join(f'<script src="assets/js/{s}?v=202612101745" defer></script>' for s in ("config.js", "i18n.js") + tuple(scripts))
     url = SITE if fname == "index.html" else SITE + fname
     ld = JSONLD if fname == "index.html" else ""
     return f'''<!DOCTYPE html>
@@ -130,7 +133,7 @@ def page(fname, title, desc, body, page_id, scripts=("app.js",)):
 <meta name="theme-color" content="#0f2e4d">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/familjengrotesk-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/site.css?v=202612101740">
+<link rel="stylesheet" href="assets/css/site.css?v=202612101745">
 <script>(function(d){{d.classList.add("js");try{{var l=new URLSearchParams(location.search).get("lang")||localStorage.getItem("kaslinlab-lang");if(l==="fi"||l==="sv"){{d.classList.add("i18n-wait");setTimeout(function(){{d.classList.remove("i18n-wait")}},1500)}}}}catch(e){{}}}})(document.documentElement)</script>
 {js}
 {ld}
