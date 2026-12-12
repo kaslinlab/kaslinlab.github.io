@@ -468,3 +468,14 @@
 [data-style="atlas"] .region-card .swatch { background: #bdf0d9 !important; border-radius: 2px; }
 .alt .brand small { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 @media (max-width: 860px) { [data-theme="microscopy"] .brand small { display: none; } }
+
+/* Style menu on phones: one floating button, the same in every style */
+@media (max-width: 860px) {
+  .nav .style-switch { display: none !important; }
+  .site-header .style-switch:not(li) { display: block !important; position: fixed; right: calc(.9rem + env(safe-area-inset-right)); bottom: calc(.9rem + env(safe-area-inset-bottom)); z-index: 60; margin: 0; }
+  html .site-header .style-switch:not(li) select { font: 600 .9rem/1 system-ui, -apple-system, "Segoe UI", sans-serif !important; color: #fff !important; background-color: #111827 !important;
+    border: 1px solid rgba(255,255,255,.25) !important; border-radius: 999px !important; min-height: 2.9rem; padding: .7rem 2.2rem .7rem 1.1rem !important;
+    box-shadow: 0 6px 20px rgba(0,0,0,.28); background-position: calc(100% - 18px) 52%, calc(100% - 13px) 52% !important; }
+  html .site-header .style-switch:not(li) select option { color: #111827; background: #fff; }
+  .site-footer { padding-bottom: 5rem; }
+}

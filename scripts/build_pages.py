@@ -117,7 +117,7 @@ def page(fname, title, desc, body, page_id, scripts=("app.js",)):
         f'<li><a href="{h}"{" class=\"nav-join\"" if h == "join.html" else ""}{" aria-current=\"page\"" if h == fname else ""}>{t}</a></li>'
         for h, t in NAV)
     full_title = "Kaslin Lab · University of Turku" if fname == "index.html" else f"{title} · Kaslin Lab"
-    js = "".join(f'<script src="assets/js/{s}?v=202612121212" defer></script>' for s in ("config.js", "i18n.js", "themes.js") + tuple(scripts))
+    js = "".join(f'<script src="assets/js/{s}?v=202612121222" defer></script>' for s in ("config.js", "i18n.js", "themes.js") + tuple(scripts))
     url = SITE if fname == "index.html" else SITE + fname
     ld = JSONLD if fname == "index.html" else ""
     return f'''<!DOCTYPE html>
@@ -142,12 +142,12 @@ def page(fname, title, desc, body, page_id, scripts=("app.js",)):
 <meta name="theme-color" content="#0f2e4d">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/familjengrotesk-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/site.css?v=202612121212">
-<link rel="stylesheet" href="assets/css/themes.css?v=202612121212">
-<link rel="stylesheet" href="assets/css/style-microscopy.css?v=202612121212">
-<link rel="stylesheet" href="assets/css/style-journal.css?v=202612121212">
-<link rel="stylesheet" href="assets/css/style-nordic.css?v=202612121212">
-<link rel="stylesheet" href="assets/css/style-story.css?v=202612121212">
+<link rel="stylesheet" href="assets/css/site.css?v=202612121222">
+<link rel="stylesheet" href="assets/css/themes.css?v=202612121222">
+<link rel="stylesheet" href="assets/css/style-microscopy.css?v=202612121222">
+<link rel="stylesheet" href="assets/css/style-journal.css?v=202612121222">
+<link rel="stylesheet" href="assets/css/style-nordic.css?v=202612121222">
+<link rel="stylesheet" href="assets/css/style-story.css?v=202612121222">
 <script>(function(d){{d.classList.add("js");try{{var st=new URLSearchParams(location.search).get("style")||localStorage.getItem("kaslinlab-style");var T={{institute:1,portal:1,microscopy:1,journal:1,nordic:1,story:1}};if(st==="atlas"){{d.dataset.theme="institute";d.dataset.style="atlas";d.classList.add("alt")}}else if(T[st]===1){{d.dataset.theme=st;d.classList.add("alt")}}}}catch(e){{}}try{{var l=new URLSearchParams(location.search).get("lang")||localStorage.getItem("kaslinlab-lang");if(l==="fi"||l==="sv"){{d.classList.add("i18n-wait");setTimeout(function(){{d.classList.remove("i18n-wait")}},1500)}}}}catch(e){{}}}})(document.documentElement)</script>
 {js}
 {ld}
