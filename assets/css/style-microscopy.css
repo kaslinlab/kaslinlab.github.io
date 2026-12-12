@@ -1,0 +1,188 @@
+/* Microscopy style: dark, image-led, fluorescence colours. Used with ?style=microscopy. */
+@font-face { font-family: "IBM Plex Mono"; font-style: normal; font-weight: 400; font-display: swap; src: url(../fonts/ibm-plex-mono-latin-400-normal.woff2) format("woff2"); }
+@font-face { font-family: "IBM Plex Mono"; font-style: normal; font-weight: 500; font-display: swap; src: url(../fonts/ibm-plex-mono-latin-500-normal.woff2) format("woff2"); }
+
+[data-theme="microscopy"] {
+  --birch: #070a0e; --birch-2: #1d2630; --ink: #e7edf3; --ink-soft: #9fadbb;
+  --deep: #0c1117; --deep-2: #141b23; --on-deep: #e7edf3; --on-deep-soft: #9fadbb;
+  --lingon: #3ddc84; --lingon-ink: #5ef09a; --cloud: #3ddc84; --lake: #4cc9ff; --gfp: #3ddc84; --water: #0a0e13; --moss: #3ddc84; --gold: #5ef09a;
+  --display: "IBM Plex Sans", system-ui, sans-serif; --body: "IBM Plex Sans", system-ui, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, monospace;
+  --mag: #ff4fd8; --cyan: #4cc9ff; --amber: #ffc857;
+  --step-3: clamp(1.7rem, 1.4rem + 1.2vw, 2.4rem); --step-4: clamp(2.4rem, 1.7rem + 3vw, 4.2rem);
+  color-scheme: dark;
+}
+[data-theme="microscopy"] body { background: var(--birch); }
+[data-theme="microscopy"] ::selection { background: #3ddc84; color: #04140b; }
+
+/* header */
+[data-theme="microscopy"] .site-header { background: rgba(7,10,14,.92); border-bottom: 1px solid var(--birch-2); }
+[data-theme="microscopy"] .brand { color: #fff; font-weight: 600; }
+[data-theme="microscopy"] .brand small { color: var(--ink-soft); font-family: var(--mono); font-size: .7rem; letter-spacing: .02em; }
+[data-theme="microscopy"] .brand-tile { background: #04120a; color: #3ddc84; border: 1px solid #3ddc84; border-radius: 6px; box-shadow: 0 0 14px rgba(61,220,132,.35), inset 0 0 10px rgba(61,220,132,.15); }
+[data-theme="microscopy"] .nav a { color: #c9d3dc; border-radius: 6px; font-weight: 500; }
+[data-theme="microscopy"] .nav a:hover { background: #141b23; color: #fff; }
+[data-theme="microscopy"] .nav a[aria-current="page"] { background: none; color: #3ddc84; box-shadow: inset 0 -2px 0 #3ddc84; border-radius: 0; }
+[data-theme="microscopy"] .nav a.nav-join { background: #3ddc84; color: #04140b; border-radius: 6px; box-shadow: 0 0 16px rgba(61,220,132,.35); }
+[data-theme="microscopy"] .nav a.nav-join:hover, [data-theme="microscopy"] .nav a.nav-join[aria-current="page"] { background: #5ef09a; color: #04140b; }
+[data-theme="microscopy"] .lang, [data-theme="microscopy"] .style-switch select { border-color: #2c3844; border-radius: 6px; color: #e7edf3; }
+[data-theme="microscopy"] .lang button { border-radius: 4px; color: #e7edf3; }
+[data-theme="microscopy"] .lang button:hover { background: #141b23; }
+[data-theme="microscopy"] .lang button[aria-pressed="true"] { background: #3ddc84; color: #04140b; }
+[data-theme="microscopy"] .style-switch select option { background: #0c1117; color: #e7edf3; }
+@media (max-width: 860px) { [data-theme="microscopy"] .nav { background: #0c1117; border-bottom: 1px solid var(--birch-2); } }
+
+/* hero: the fish as a fluorescence image */
+[data-theme="microscopy"] .hero { background:
+    radial-gradient(55% 75% at 76% 46%, rgba(61,220,132,.10), transparent 62%),
+    radial-gradient(35% 45% at 88% 72%, rgba(255,79,216,.08), transparent 70%),
+    radial-gradient(30% 40% at 60% 20%, rgba(76,201,255,.06), transparent 70%), #05070a; color: #fff; }
+[data-theme="microscopy"] .hero .brainmap { display: block !important; position: relative; }
+@media (min-width: 901px) { [data-theme="microscopy"] .hero .wrap { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); } }
+[data-theme="microscopy"] .hero .wrap { padding-block: clamp(3rem, 6vw, 5rem); }
+[data-theme="microscopy"] .hero h1 { font-weight: 600; letter-spacing: -0.03em; line-height: 1; color: #fff; }
+[data-theme="microscopy"] .hero h1 span { color: #3ddc84; text-shadow: 0 0 28px rgba(61,220,132,.45); }
+[data-theme="microscopy"] .hero .lede { color: #c9d3dc; font-size: 1.12rem; line-height: 1.65; max-width: 44ch; }
+[data-theme="microscopy"] .hero .affil { color: var(--ink-soft); font-family: var(--mono); font-size: .78rem; }
+[data-theme="microscopy"] .brainmap svg { filter: drop-shadow(0 0 3px rgba(76,201,255,.55)); }
+[data-theme="microscopy"] .brainmap svg * { vector-effect: non-scaling-stroke; }
+[data-theme="microscopy"] .brainmap svg path, [data-theme="microscopy"] .brainmap svg ellipse, [data-theme="microscopy"] .brainmap svg circle:not(.cell) {
+  fill: none !important; stroke: rgba(76,201,255,.62); stroke-width: 1.4px; filter: none !important; }
+[data-theme="microscopy"] .brainmap svg rect { display: none; }
+[data-theme="microscopy"] .brainmap .fish g[clip-path] path { stroke: rgba(76,201,255,.14); stroke-width: 1px; }
+[data-theme="microscopy"] .brainmap .fish > ellipse:first-of-type { fill: rgba(0,0,0,.55) !important; stroke: none; }
+[data-theme="microscopy"] .brainmap .region-shark path { stroke: rgba(255,200,87,.45); stroke-dasharray: 3 5; }
+[data-theme="microscopy"] .brainmap .layer-brain path, [data-theme="microscopy"] .brainmap .layer-brain ellipse { stroke: rgba(76,201,255,.85); fill: rgba(76,201,255,.06) !important; }
+[data-theme="microscopy"] .brainmap [data-region="telencephalon"] path { stroke: #ff4fd8; fill: rgba(255,79,216,.14) !important; stroke-width: 1.8px; }
+[data-theme="microscopy"] .brainmap [data-region="tectum"] path { stroke: #3ddc84; fill: rgba(61,220,132,.12) !important; stroke-width: 1.8px; }
+[data-theme="microscopy"] .brainmap .region-spine path:last-child { stroke: #3ddc84; stroke-width: 3px; }
+[data-theme="microscopy"] .brainmap .region-spine path:first-child { stroke: transparent; stroke-width: 30px; }
+[data-theme="microscopy"] .brainmap .region:hover path, [data-theme="microscopy"] .brainmap .region.is-active path { stroke-width: 2.6px; }
+[data-theme="microscopy"] .brainmap [data-region="telencephalon"].is-active path, [data-theme="microscopy"] .brainmap [data-region="telencephalon"]:hover path { fill: rgba(255,79,216,.4) !important; }
+[data-theme="microscopy"] .brainmap [data-region="tectum"].is-active path, [data-theme="microscopy"] .brainmap [data-region="tectum"]:hover path { fill: rgba(61,220,132,.38) !important; }
+[data-theme="microscopy"] .brainmap .region-shark.is-active path, [data-theme="microscopy"] .brainmap .region-shark:hover path { stroke: #ffc857; stroke-dasharray: none; fill: rgba(255,200,87,.08) !important; }
+[data-theme="microscopy"] .brainmap .region-spine.is-active path:last-child, [data-theme="microscopy"] .brainmap .region-spine:hover path:last-child { stroke: #a6ffc9; stroke-width: 5px; }
+[data-theme="microscopy"] .brainmap .regions.has-active .region:not(.is-active) { filter: none; opacity: .5; }
+[data-theme="microscopy"] .brainmap .cell { fill: #a6ffc9; }
+[data-theme="microscopy"] .brainmap .label { fill: #e7edf3; font-family: var(--mono); }
+[data-theme="microscopy"] .brainmap .leader { stroke: rgba(231,237,243,.4); }
+[data-theme="microscopy"] .scope-meta { display: flex; flex-wrap: wrap; gap: .4rem .9rem; align-items: center; font: 500 .72rem/1 var(--mono); letter-spacing: .04em; color: #c9d3dc; margin-bottom: .6rem; }
+[data-theme="microscopy"] .scope-meta .ch::before { content: ""; display: inline-block; width: .55rem; height: .55rem; border-radius: 1px; margin-right: .35rem; vertical-align: -.02em; }
+[data-theme="microscopy"] .ch-dapi::before { background: #6f8bff; box-shadow: 0 0 6px #6f8bff; }
+[data-theme="microscopy"] .ch-gfp::before { background: #3ddc84; box-shadow: 0 0 6px #3ddc84; }
+[data-theme="microscopy"] .ch-mch::before { background: #ff4fd8; box-shadow: 0 0 6px #ff4fd8; }
+[data-theme="microscopy"] .scalebar { margin-left: auto; display: inline-flex; align-items: center; gap: .5rem; }
+[data-theme="microscopy"] .scalebar i { display: inline-block; width: 4rem; height: 3px; background: #fff; }
+[data-theme="microscopy"] .region-card { border-top-color: var(--birch-2); }
+[data-theme="microscopy"] .region-card h2 { color: #fff; }
+[data-theme="microscopy"] .region-card p, [data-theme="microscopy"] .brain-hint { color: var(--ink-soft); }
+[data-theme="microscopy"] .region-card a { color: #5ef09a; }
+[data-theme="microscopy"] .region-card .swatch { background: #3ddc84 !important; box-shadow: 0 0 10px #3ddc84; }
+
+/* inner page header */
+[data-theme="microscopy"] .masthead { background: radial-gradient(40% 120% at 90% 0%, rgba(61,220,132,.10), transparent 70%), #05070a; color: #fff; border-bottom: 1px solid var(--birch-2); }
+[data-theme="microscopy"] .masthead .wrap { padding-block: 1.6rem 2.8rem; }
+[data-theme="microscopy"] .masthead h1 { font-weight: 600; letter-spacing: -0.03em; max-width: 22ch; }
+[data-theme="microscopy"] .masthead p { color: var(--ink-soft); font-size: 1.1rem; max-width: 60ch; }
+[data-theme="microscopy"] .masthead .rss-link { color: #5ef09a; }
+[data-theme="microscopy"] .crumbs ol { font: 500 .74rem/1 var(--mono); letter-spacing: .06em; text-transform: uppercase; }
+[data-theme="microscopy"] .crumbs a { color: #5ef09a; }
+
+/* sections */
+[data-theme="microscopy"] .section { padding-block: clamp(2.8rem, 6vw, 4.8rem); }
+[data-theme="microscopy"] .section-deep { background: #0c1117; border-block: 1px solid var(--birch-2); }
+[data-theme="microscopy"] .section-water { background: #0a0e13; }
+[data-theme="microscopy"] .section-head h2 { color: #fff; font-weight: 600; }
+[data-theme="microscopy"] .section-head h2::before { content: ""; display: block; width: 2rem; height: 2px; background: #3ddc84; box-shadow: 0 0 10px #3ddc84; margin-bottom: 1rem; }
+[data-theme="microscopy"] .more-link { color: #5ef09a; font-family: var(--mono); font-size: .85rem; text-transform: uppercase; letter-spacing: .05em; text-decoration: none; }
+[data-theme="microscopy"] .section-lingon.join-band { background: linear-gradient(120deg, #0c1117 30%, #0d2018); color: #e7edf3; border-top: 1px solid var(--birch-2); }
+[data-theme="microscopy"] .join-paths a { color: #fff; border-color: #24303c !important; font-weight: 600; }
+[data-theme="microscopy"] .join-paths a:hover { color: #5ef09a; }
+
+/* buttons and controls */
+[data-theme="microscopy"] .btn { border-radius: 6px; border-width: 1px; }
+[data-theme="microscopy"] .btn-light, [data-theme="microscopy"] .section-deep a.btn-light, [data-theme="microscopy"] .btn-primary { background: #3ddc84; color: #04140b; box-shadow: 0 0 18px rgba(61,220,132,.3); }
+[data-theme="microscopy"] .btn-light:hover, [data-theme="microscopy"] .btn-primary:hover { background: #5ef09a; }
+[data-theme="microscopy"] .btn-ghost { border-color: #3a4754; color: #e7edf3; }
+[data-theme="microscopy"] .btn-ink { background: #1d2630; color: #e7edf3; }
+[data-theme="microscopy"] .chip { border-radius: 6px; border: 1px solid #2c3844; color: var(--ink); font-family: var(--mono); font-size: .8rem; font-weight: 500; }
+[data-theme="microscopy"] .chip:hover { background: #141b23; }
+[data-theme="microscopy"] .chip[aria-pressed="true"] { background: #3ddc84; border-color: #3ddc84; color: #04140b; }
+[data-theme="microscopy"] .role-tab { border-radius: 6px; border: 1px solid #2c3844; color: var(--ink); }
+[data-theme="microscopy"] .role-tab:hover { background: #141b23; }
+[data-theme="microscopy"] .role-tab[aria-selected="true"] { background: #3ddc84; border-color: #3ddc84; color: #04140b; }
+[data-theme="microscopy"] .timeline button { background: #1f4250; border-radius: 1px 1px 0 0; }
+[data-theme="microscopy"] .timeline button:hover { background: #4cc9ff; }
+[data-theme="microscopy"] .timeline button[aria-pressed="true"] { background: #3ddc84; box-shadow: 0 0 10px #3ddc84; }
+[data-theme="microscopy"] .timeline button.is-empty { background: #141b23; }
+[data-theme="microscopy"] .timeline-axis, [data-theme="microscopy"] .result-meta { font-family: var(--mono); font-size: .78rem; }
+[data-theme="microscopy"] .search { border: 1px solid #2c3844; border-radius: 6px; padding: .2rem .8rem; }
+[data-theme="microscopy"] .search:focus-within { border-color: #3ddc84; }
+[data-theme="microscopy"] .tag { background: #141b23; color: #c9d3dc; border-radius: 4px; font-family: var(--mono); font-weight: 500; }
+[data-theme="microscopy"] .tag-lab { background: rgba(61,220,132,.14); color: #5ef09a; }
+[data-theme="microscopy"] .placeholder-note { background: #3ddc84; color: #04140b; border-radius: 4px; }
+[data-theme="microscopy"] .field input, [data-theme="microscopy"] .field select, [data-theme="microscopy"] .field textarea { background: #070a0e; color: var(--ink); border: 1px solid #2c3844; border-radius: 6px; }
+[data-theme="microscopy"] .field .hint { color: var(--ink-soft); }
+[data-theme="microscopy"] .radio-row label { border: 1px solid #2c3844; border-radius: 6px; }
+[data-theme="microscopy"] .radio-row label:has(input:checked) { background: #3ddc84; color: #04140b; border-color: #3ddc84; }
+[data-theme="microscopy"] .preview { background: #070a0e; color: var(--ink); border: 1px solid #2c3844; border-radius: 8px; }
+[data-theme="microscopy"] .preview pre { font-family: var(--mono); font-size: .86rem; }
+
+/* home themes: dark tiles with glowing icons */
+[data-theme="microscopy"] .themes { gap: 1rem; border: 0; }
+[data-theme="microscopy"] .themes .theme { background: #0c1117; border: 1px solid var(--birch-2); border-radius: 10px; padding: 1.5rem 1.4rem 1.6rem; transition: border-color .3s ease, box-shadow .3s ease; --c: #3ddc84; }
+[data-theme="microscopy"] .themes .theme:nth-child(1) { --c: #ff4fd8; }
+[data-theme="microscopy"] .themes .theme:nth-child(3) { --c: #4cc9ff; }
+[data-theme="microscopy"] .themes .theme:nth-child(4) { --c: #ffc857; }
+[data-theme="microscopy"] .themes .theme:hover { border-color: var(--c); box-shadow: 0 0 24px color-mix(in srgb, var(--c) 22%, transparent); }
+[data-theme="microscopy"] .theme .dot { width: 3.1rem; height: 3.1rem; border-radius: 50%; border: 1px solid var(--c); color: var(--c); margin-bottom: 1.1rem; box-shadow: 0 0 14px color-mix(in srgb, var(--c) 35%, transparent), inset 0 0 10px color-mix(in srgb, var(--c) 18%, transparent); }
+[data-theme="microscopy"] .theme h3 { color: #fff; }
+[data-theme="microscopy"] .theme:hover h3 { color: var(--c); }
+
+/* publications */
+[data-theme="microscopy"] .pub { border-color: var(--birch-2) !important; }
+[data-theme="microscopy"] .pub-year, [data-theme="microscopy"] .section-deep .pub-year { font: 500 .95rem/1.4 var(--mono); color: #3ddc84; }
+[data-theme="microscopy"] .pub h3 { font-size: 1.1rem; }
+[data-theme="microscopy"] .pub h3 a, [data-theme="microscopy"] .section-deep .pub h3 a { color: #fff; }
+[data-theme="microscopy"] .pub h3 a:hover { color: #5ef09a; }
+[data-theme="microscopy"] .pub .authors b { color: #fff; }
+
+/* research page */
+[data-theme="microscopy"] .theme-block { border-color: var(--birch-2); }
+[data-theme="microscopy"] .theme-block .shape { width: 4.6rem; height: 4.6rem; max-height: none; border-radius: 50%; border: 1px solid #3ddc84; color: #3ddc84; box-shadow: 0 0 18px rgba(61,220,132,.3); }
+[data-theme="microscopy"] .theme-block:nth-of-type(1) .shape { color: #ff4fd8; border-color: #ff4fd8; box-shadow: 0 0 18px rgba(255,79,216,.3); }
+[data-theme="microscopy"] .theme-block:nth-of-type(3) .shape { color: #4cc9ff; border-color: #4cc9ff; box-shadow: 0 0 18px rgba(76,201,255,.3); }
+[data-theme="microscopy"] .theme-block:nth-of-type(4) .shape { color: #ffc857; border-color: #ffc857; box-shadow: 0 0 18px rgba(255,200,87,.3); }
+[data-theme="microscopy"] .theme-block h3 { font-family: var(--mono); text-transform: uppercase; letter-spacing: .06em; font-size: .78rem; font-weight: 500; }
+[data-theme="microscopy"] .mini-pubs li { border-color: var(--birch-2); }
+[data-theme="microscopy"] .mini-pubs li a { color: #fff; }
+[data-theme="microscopy"] .project figure, [data-theme="microscopy"] .portrait { background: #0c1117; border-radius: 8px; border: 1px solid var(--birch-2); }
+[data-theme="microscopy"] .project .status { color: #3ddc84; font-family: var(--mono); }
+[data-theme="microscopy"] .project-people { color: #5ef09a !important; }
+@media (max-width: 800px) { [data-theme="microscopy"] .theme-block .shape { width: 3.4rem; height: 3.4rem; } }
+
+/* other parts */
+[data-theme="microscopy"] .cv li, [data-theme="microscopy"] .alumni li, [data-theme="microscopy"] .faq details, [data-theme="microscopy"] .event, [data-theme="microscopy"] .position { border-color: var(--birch-2) !important; }
+[data-theme="microscopy"] .ev-day { color: #3ddc84; font-family: var(--mono); font-weight: 500; }
+[data-theme="microscopy"] .ev-mon { color: var(--ink-soft); font-family: var(--mono); }
+[data-theme="microscopy"] .event .tag { background: #141b23; color: #c9d3dc; }
+[data-theme="microscopy"] .event h3 a { color: #fff; }
+[data-theme="microscopy"] .news li { border-top: 2px solid #3ddc84; }
+[data-theme="microscopy"] .news time { color: var(--ink-soft); font-family: var(--mono); }
+[data-theme="microscopy"] .news h3 a { color: #fff; }
+[data-theme="microscopy"] .aside-box, [data-theme="microscopy"] .section-cloud { background: #0c1117; color: var(--ink); border: 1px solid var(--birch-2); border-left: 3px solid #3ddc84; border-radius: 8px; }
+[data-theme="microscopy"] .section-cloud .funding li a, [data-theme="microscopy"] .aside-box .funding li a { color: #5ef09a; }
+[data-theme="microscopy"] .funding li { border-color: var(--birch-2); }
+[data-theme="microscopy"] .funding li span { color: var(--ink-soft); }
+[data-theme="microscopy"] .faq summary { font-family: var(--body); font-weight: 600; }
+[data-theme="microscopy"] .follow-box { background: #0c1117; border: 1px solid var(--birch-2); border-radius: 8px; color: var(--ink); }
+[data-theme="microscopy"] .follow-box code { color: #5ef09a; }
+[data-theme="microscopy"] .map { border-radius: 8px; overflow: hidden; border: 1px solid var(--birch-2); }
+[data-theme="microscopy"] .map iframe { filter: invert(.92) hue-rotate(180deg) saturate(.6); }
+[data-theme="microscopy"] .gallery img { border-radius: 8px; }
+[data-theme="microscopy"] .portrait svg rect { fill: #0c1117; }
+[data-theme="microscopy"] .portrait svg circle, [data-theme="microscopy"] .portrait svg path { fill: #1d2a35; stroke: #3ddc84; stroke-width: 1.5; }
+[data-theme="microscopy"] .lightbox::backdrop { background: rgba(0,0,0,.94); }
+[data-theme="microscopy"] .site-footer { background: #040608; color: var(--ink-soft); border-top: 1px solid var(--birch-2); }
+[data-theme="microscopy"] .site-footer a { color: #e7edf3; }
+[data-theme="microscopy"] .footer-grid h2 { color: #fff; font-family: var(--mono); font-weight: 500; text-transform: uppercase; letter-spacing: .06em; font-size: .8rem; }

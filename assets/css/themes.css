@@ -33,18 +33,18 @@
 /* =====================================================================
    Shared structure for Institute and Portal
    ===================================================================== */
-:is([data-theme="institute"], [data-theme="portal"]) {
+.alt {
   --step--1: .9rem; --step-0: 1rem; --step-1: 1.15rem; --step-2: 1.45rem;
 }
-:is([data-theme="institute"], [data-theme="portal"]) body { font-size: 1rem; line-height: 1.6; }
-:is([data-theme="institute"], [data-theme="portal"]) h1,
-:is([data-theme="institute"], [data-theme="portal"]) h2,
-:is([data-theme="institute"], [data-theme="portal"]) h3 { letter-spacing: -0.005em; font-weight: 600; }
-:is([data-theme="institute"], [data-theme="portal"]) .hero::after,
-:is([data-theme="institute"], [data-theme="portal"]) .masthead::after,
-:is([data-theme="institute"], [data-theme="portal"]) .masthead .cut,
-:is([data-theme="institute"], [data-theme="portal"]) .brainmap,
-:is([data-theme="institute"], [data-theme="portal"]) .nav .style-switch { display: none !important; }
+.alt body { font-size: 1rem; line-height: 1.6; }
+.alt h1,
+.alt h2,
+.alt h3 { letter-spacing: -0.005em; font-weight: 600; }
+.alt .hero::after,
+.alt .masthead::after,
+.alt .masthead .cut,
+.alt .brainmap,
+.utilbar ~ .wrap .nav .style-switch { display: none !important; }
 
 /* utility bar */
 .utilbar { font-size: .84rem; position: relative; z-index: 21; }
@@ -57,16 +57,16 @@
 .utilbar .style-switch { display: block !important; order: 0; }
 .utilbar .lang button { min-height: 1.9rem; min-width: 2.3rem; }
 @media (max-width: 860px) {
-  :is([data-theme="institute"], [data-theme="portal"]) .brand { flex: 1 1 0; min-width: 0; }
-  :is([data-theme="institute"], [data-theme="portal"]) .brand small { font-size: .75rem; }
+  .alt .brand { flex: 1 1 0; min-width: 0; }
+  .alt .brand small { font-size: .75rem; }
 }
 @media (max-width: 480px) { .utilbar .util-org { display: none; } }
 @media (max-width: 860px) { .util-sep, .util-unit { display: none; } .utilbar .lang button { min-height: 2.4rem; min-width: 2.4rem; } }
 
 /* brand tile */
 .brand-tile { width: 2.6rem; height: 2.6rem; display: grid; place-items: center; flex: none; border-radius: 2px; }
-:is([data-theme="institute"], [data-theme="portal"]) .brand .brand-tile svg { width: 1.9rem; height: 1.9rem; filter: none; }
-:is([data-theme="institute"], [data-theme="portal"]) .brand { line-height: 1.15; }
+.alt .brand .brand-tile svg { width: 1.9rem; height: 1.9rem; filter: none; }
+.alt .brand { line-height: 1.15; }
 
 /* header search */
 .hsearch { display: flex; align-items: stretch; margin-left: auto; }
@@ -83,13 +83,13 @@
 /* line icons */
 .licon { display: grid; place-items: center; flex: none; filter: none !important; transform: none !important; }
 .licon svg { width: 58%; height: 58%; }
-:is([data-theme="institute"], [data-theme="portal"]) .theme .dot,
-:is([data-theme="institute"], [data-theme="portal"]) .theme-block .shape,
-:is([data-theme="institute"], [data-theme="portal"]) .brand svg { filter: none; }
+.alt .theme .dot,
+.alt .theme-block .shape,
+.alt .brand svg { filter: none; }
 
 /* no paper motion */
-:is([data-theme="institute"], [data-theme="portal"]) .theme:hover .dot,
-:is([data-theme="institute"], [data-theme="portal"]) .theme-block:hover .shape { transform: none; }
+.alt .theme:hover .dot,
+.alt .theme-block:hover .shape { transform: none; }
 
 /* =====================================================================
    INSTITUTE: research-institute look. White, square, green accent,
@@ -418,19 +418,19 @@
 [data-theme="institute"] .portrait svg circle, [data-theme="institute"] .portrait svg path { fill: #a9bab4; }
 [data-theme="portal"] .portrait svg rect { fill: #e4e4e4; }
 [data-theme="portal"] .portrait svg circle, [data-theme="portal"] .portrait svg path { fill: #aeb0b5; }
-:is([data-theme="institute"], [data-theme="portal"]) .placeholder-note { color: #fff; border-radius: 2px; }
+.alt .placeholder-note { color: #fff; border-radius: 2px; }
 [data-theme="institute"] .project-people { color: var(--lingon-ink) !important; }
 [data-theme="portal"] .project-people { color: #2e6b3a !important; }
 [data-theme="portal"] .tag-lab { color: #216e33; }
 [data-theme="portal"] .join-paths a { color: #005ea2; }
-:is([data-theme="institute"], [data-theme="portal"]) .masthead .rss-link { color: var(--lingon-ink); }
-:is([data-theme="institute"], [data-theme="portal"]) .radio-row label { border-radius: 2px; border-width: 1px; }
-:is([data-theme="institute"], [data-theme="portal"]) .radio-row label:has(input:checked) { background: var(--lingon); color: #fff; border-color: var(--lingon); }
-:is([data-theme="institute"], [data-theme="portal"]) .field input, :is([data-theme="institute"], [data-theme="portal"]) .field select, :is([data-theme="institute"], [data-theme="portal"]) .field textarea { border: 1px solid #8d9693; background: #fff; }
-:is([data-theme="institute"], [data-theme="portal"]) .field input:focus, :is([data-theme="institute"], [data-theme="portal"]) .field select:focus, :is([data-theme="institute"], [data-theme="portal"]) .field textarea:focus { outline: 2px solid var(--cloud); outline-offset: 0; }
-:is([data-theme="institute"], [data-theme="portal"]) .field [aria-invalid="true"] { border-color: #b50909; }
-:is([data-theme="institute"], [data-theme="portal"]) .field .err { color: #b50909; }
-:is([data-theme="institute"], [data-theme="portal"]) .composer { border-radius: 2px; }
+.alt .masthead .rss-link { color: var(--lingon-ink); }
+.alt .radio-row label { border-radius: 2px; border-width: 1px; }
+.alt .radio-row label:has(input:checked) { background: var(--lingon); color: #fff; border-color: var(--lingon); }
+.alt .field input, .alt .field select, .alt .field textarea { border: 1px solid #8d9693; background: #fff; }
+.alt .field input:focus, .alt .field select:focus, .alt .field textarea:focus { outline: 2px solid var(--cloud); outline-offset: 0; }
+.alt .field [aria-invalid="true"] { border-color: #b50909; }
+.alt .field .err { color: #b50909; }
+.alt .composer { border-radius: 2px; }
 [data-theme="institute"] .preview { border: 1px solid var(--birch-2); border-radius: 2px; }
 [data-theme="portal"] .preview { border: 1px solid var(--birch-2); background: #f9f9f9; border-radius: 3px; }
 
@@ -466,3 +466,5 @@
 [data-style="atlas"] .region-card p, [data-style="atlas"] .brain-hint { color: rgba(255,255,255,.88); }
 [data-style="atlas"] .region-card a { color: #bdf0d9; }
 [data-style="atlas"] .region-card .swatch { background: #bdf0d9 !important; border-radius: 2px; }
+.alt .brand small { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+@media (max-width: 860px) { [data-theme="microscopy"] .brand small { display: none; } }

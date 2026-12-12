@@ -263,7 +263,7 @@
   const THEME_ICON = { telencephalon: "brain", tectum: "neuron" }; // theme icons; the home-page fish keeps the anatomical regions
   const themedSrc = (src) => { // placeholder images follow the chosen style
     const th = document.documentElement.dataset.theme;
-    return th === "institute" || th === "portal" ? String(src).replace(/placeholder-(\d)\.svg$/, `placeholder-${th}-$1.svg`) : src;
+    return th ? String(src).replace(/placeholder-(\d)\.svg$/, `placeholder-${th}-$1.svg`) : src;
   };
   const LINE = {
     brain: '<ellipse cx="6.2" cy="13.2" rx="3.6" ry="3.2"/><circle cx="12.6" cy="10.6" r="4.1"/><path d="M16.4 9c2.2-.6 4.1.6 4.1 2.6s-1.9 3-4.3 2.3"/><path d="M8.6 16.4c1.6 1.9 4.6 2.2 6.9 1.3h5"/><path d="M11 9.2c.9-.9 2.3-1 3.3-.3"/>',
@@ -277,7 +277,7 @@
   const lineIcon = (region, cls) => `<span class="${cls} licon" data-icon="${LINE_FOR[region] || "microscope"}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${LINE[LINE_FOR[region] || "microscope"]}</svg></span>`;
   const regionShape = (region, fill, cls) => {
     const th = document.documentElement.dataset.theme;
-    if (th === "institute" || th === "portal") return lineIcon(region, cls);
+    if (th) return lineIcon(region, cls);
     const r = THEME_ICON[region] || region;
     const s = SHAPES[r] || SHAPES.fish;
     const grad = r === "shark" || r === "spinalcord" || !SHAPES[r] ? "g-shade" : "g-blob";
