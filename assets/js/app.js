@@ -26,11 +26,10 @@
       sel.value = root.dataset.theme || "paper";
       sel.addEventListener("change", () => {
         const v = sel.value;
-        if (v === "paper") root.removeAttribute("data-theme"); else root.dataset.theme = v;
         try { localStorage.setItem("kaslinlab-style", v); } catch (e) { /* private mode */ }
         const u = new URL(location.href);
         if (v === "paper") u.searchParams.delete("style"); else u.searchParams.set("style", v);
-        history.replaceState(history.state, "", u);
+        location.replace(u); // each style has its own page structure, so reload
         sels.forEach((o) => (o.value = v));
       });
     });
@@ -262,7 +261,19 @@
     fish: ["30 60 920 370", "M40,250 C52,180 140,128 290,118 C450,108 600,140 720,196 C750,208 776,218 800,226 L800,274 C776,282 750,292 720,304 C600,356 450,384 290,376 C140,368 52,320 40,250Z M792,232 C830,200 880,150 940,118 C922,180 914,224 930,250 C914,276 922,320 942,384 C884,352 830,304 792,270Z M520,128 C548,80 620,66 668,74 C656,104 662,140 672,166 C620,150 566,136 520,128Z M520,368 C560,410 630,424 690,418 C672,390 664,360 666,330 C618,350 566,362 520,368Z"],
   };
   const THEME_ICON = { telencephalon: "brain", tectum: "neuron" }; // theme icons; the home-page fish keeps the anatomical regions
+  const LINE = {
+    brain: '<ellipse cx="6.2" cy="13.2" rx="3.6" ry="3.2"/><circle cx="12.6" cy="10.6" r="4.1"/><path d="M16.4 9c2.2-.6 4.1.6 4.1 2.6s-1.9 3-4.3 2.3"/><path d="M8.6 16.4c1.6 1.9 4.6 2.2 6.9 1.3h5"/><path d="M11 9.2c.9-.9 2.3-1 3.3-.3"/>',
+    neuron: '<circle cx="9" cy="10" r="3.2"/><path d="M11.4 12.2 20 19.5m0 0 1.6-.3m-1.6.3.2 1.6M7.2 7.4 4.6 3.6m0 0-1.4.6m1.4-.6.1-1.5M6.4 12.3 3 14.6M10.2 6.9l.9-3.6"/><path d="M14.6 15.2l1.4-.6m.8 2.4.3-1.5"/>',
+    rna: '<path d="M7 2.5c0 5 10 4.5 10 9.5s-10 4.5-10 9.5"/><path d="M17 2.5c0 5-10 4.5-10 9.5s10 4.5 10 9.5"/><path d="M8.6 6h6.8M8.6 18h6.8M10.3 9h3.4M10.3 15h3.4"/>',
+    tree: '<path d="M2.5 12H6m0-6.5v13M6 5.5h5.5M6 18.5h14.5m-9-13v-3m0 3v3m0-6H20.5m-9 6H20.5"/><circle cx="20.5" cy="2.5" r=".4" fill="currentColor"/><circle cx="20.5" cy="8.5" r=".4" fill="currentColor"/><circle cx="20.5" cy="18.5" r=".4" fill="currentColor"/>',
+    microscope: '<path d="M5 21h14M8.5 21v-2.5h7.5"/><path d="M14.5 18.5a5.5 5.5 0 0 0-2.2-9.6"/><path d="m8.8 2.8 3.4 1.4-3 7.3-3.4-1.4z"/><path d="M6.2 13.4l2.6 1.1M3.5 17h6"/>',
+    fish: '<path d="M2.5 12c3.2-5.2 10.5-6.2 15.5 0-5 6.2-12.3 5.2-15.5 0z"/><path d="M18 12l3.5-3.6v7.2z"/><circle cx="6.6" cy="11.2" r=".6" fill="currentColor"/>',
+  };
+  const LINE_FOR = { telencephalon: "brain", tectum: "neuron", spinalcord: "rna", shark: "tree" };
+  const lineIcon = (region, cls) => `<span class="${cls} licon" data-icon="${LINE_FOR[region] || "microscope"}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${LINE[LINE_FOR[region] || "microscope"]}</svg></span>`;
   const regionShape = (region, fill, cls) => {
+    const th = document.documentElement.dataset.theme;
+    if (th === "institute" || th === "portal") return lineIcon(region, cls);
     const r = THEME_ICON[region] || region;
     const s = SHAPES[r] || SHAPES.fish;
     const grad = r === "shark" || r === "spinalcord" || !SHAPES[r] ? "g-shade" : "g-blob";

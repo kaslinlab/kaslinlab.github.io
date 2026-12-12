@@ -332,7 +332,13 @@ window.I18N_DICT = {
   "Style: Paper": "Tyyli: Paperi",
   "Style: Institute": "Tyyli: Instituutti",
   "Style: Classic": "Tyyli: Klassinen",
-  "Style: Dark": "Tyyli: Tumma"
+  "Style: Dark": "Tyyli: Tumma",
+  "Faculty of Medicine": "Lääketieteellinen tiedekunta",
+  "Search": "Hae",
+  "On this page": "Tällä sivulla",
+  "Sections": "Osiot",
+  "Breadcrumb": "Murupolku",
+  "Style: Portal": "Tyyli: Portaali"
  },
  "sv": {
   "Skip to content": "Hoppa till innehållet",
@@ -663,6 +669,12 @@ window.I18N_DICT = {
   "Style: Paper": "Stil: Papper",
   "Style: Institute": "Stil: Institut",
   "Style: Classic": "Stil: Klassisk",
-  "Style: Dark": "Stil: Mörk"
+  "Style: Dark": "Stil: Mörk",
+  "Faculty of Medicine": "Medicinska fakulteten",
+  "Search": "Sök",
+  "On this page": "På den här sidan",
+  "Sections": "Avsnitt",
+  "Breadcrumb": "Brödsmulor",
+  "Style: Portal": "Stil: Portal"
  }
 };
