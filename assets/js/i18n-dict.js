@@ -356,7 +356,9 @@ window.I18N_DICT = {
   "Damaged cells release warning signals, including double-stranded RNA, and a short burst of inflammation follows. We showed that this inflammation is needed to start regeneration.": "Vaurioituneet solut vapauttavat varoitussignaaleja, kuten kaksijuosteista RNA:ta, ja seuraa lyhyt tulehdusvaihe. Osoitimme, että tämä tulehdus tarvitaan uudistumisen käynnistämiseen.",
   "Radial glia, the stem cells that line the brain's fluid spaces, start dividing and make new progenitor cells.": "Radiaaliglia, aivojen nesteontelöitä reunustavat kantasolut, alkavat jakautua ja tuottavat uusia esiastesoluja.",
   "The progenitors turn into new neurons. They move into the damaged area and connect to the circuits that are already there.": "Esiastesoluista kehittyy uusia hermosoluja. Ne siirtyvät vaurioalueelle ja liittyvät jo olemassa oleviin hermoverkkoihin.",
-  "We compare this with sharks to see how regeneration evolved, and study Sanfilippo syndrome to learn what happens when a brain cannot cope.": "Vertaamme tätä haihin nähdäksemme, miten uudistumiskyky on kehittynyt, ja tutkimme Sanfilippon oireyhtymää ymmärtääksemme, mitä tapahtuu, kun aivot eivät selviä."
+  "We compare this with sharks to see how regeneration evolved, and study Sanfilippo syndrome to learn what happens when a brain cannot cope.": "Vertaamme tätä haihin nähdäksemme, miten uudistumiskyky on kehittynyt, ja tutkimme Sanfilippon oireyhtymää ymmärtääksemme, mitä tapahtuu, kun aivot eivät selviä.",
+  "Test website": "Testisivusto",
+  "This is a test version of the website": "Tämä on sivuston testiversio"
  },
  "sv": {
   "Skip to content": "Hoppa till innehållet",
@@ -711,6 +713,8 @@ window.I18N_DICT = {
   "Damaged cells release warning signals, including double-stranded RNA, and a short burst of inflammation follows. We showed that this inflammation is needed to start regeneration.": "Skadade celler frisätter varningssignaler, bland annat dubbelsträngat RNA, och en kort inflammation följer. Vi visade att denna inflammation behövs för att regenereringen ska starta.",
   "Radial glia, the stem cells that line the brain's fluid spaces, start dividing and make new progenitor cells.": "Radiell glia, stamcellerna som kantar hjärnans vätskefyllda hålrum, börjar dela sig och bildar nya förstadieceller.",
   "The progenitors turn into new neurons. They move into the damaged area and connect to the circuits that are already there.": "Förstadiecellerna blir nya nervceller. De vandrar in i det skadade området och kopplas till de nätverk som redan finns.",
-  "We compare this with sharks to see how regeneration evolved, and study Sanfilippo syndrome to learn what happens when a brain cannot cope.": "Vi jämför detta med hajar för att se hur regenereringen utvecklats, och studerar Sanfilippos syndrom för att förstå vad som händer när en hjärna inte klarar sig."
+  "We compare this with sharks to see how regeneration evolved, and study Sanfilippo syndrome to learn what happens when a brain cannot cope.": "Vi jämför detta med hajar för att se hur regenereringen utvecklats, och studerar Sanfilippos syndrom för att förstå vad som händer när en hjärna inte klarar sig.",
+  "Test website": "Testwebbplats",
+  "This is a test version of the website": "Det här är en testversion av webbplatsen"
  }
 };

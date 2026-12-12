@@ -467,10 +467,11 @@
 [data-style="atlas"] .region-card a { color: #bdf0d9; }
 [data-style="atlas"] .region-card .swatch { background: #bdf0d9 !important; border-radius: 2px; }
 .alt .brand small { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-@media (max-width: 860px) { [data-theme="microscopy"] .brand small { display: none; } }
+@media (max-width: 1500px) { [data-theme="microscopy"] .brand small { display: none; } }
+.site-header .nav a { white-space: nowrap; }
 
-/* Style menu on phones: one floating button, the same in every style */
-@media (max-width: 860px) {
+/* Style menu on phones and small laptops: one floating button, the same in every style */
+@media (max-width: 1200px) {
   .nav .style-switch { display: none !important; }
   .site-header .style-switch:not(li) { display: block !important; position: fixed; right: calc(.9rem + env(safe-area-inset-right)); bottom: calc(.9rem + env(safe-area-inset-bottom)); z-index: 60; margin: 0; }
   html .site-header .style-switch:not(li) select { font: 600 .9rem/1 system-ui, -apple-system, "Segoe UI", sans-serif !important; color: #fff !important; background-color: #111827 !important;
@@ -478,4 +479,13 @@
     box-shadow: 0 6px 20px rgba(0,0,0,.28); background-position: calc(100% - 18px) 52%, calc(100% - 13px) 52% !important; }
   html .site-header .style-switch:not(li) select option { color: #111827; background: #fff; }
   .site-footer { padding-bottom: 5rem; }
+}
+
+/* "Test website" label beside the Style menu (remove with the menu) */
+.site-header .style-switch:not(li) { display: flex; align-items: center; gap: .5rem; }
+.test-badge { font: 700 .66rem/1 system-ui, -apple-system, "Segoe UI", sans-serif; letter-spacing: .07em; text-transform: uppercase; white-space: nowrap;
+  background: #ffd23f; color: #1a1a1a; padding: .42rem .55rem; border-radius: 4px; box-shadow: 0 0 0 1px rgba(0,0,0,.12); }
+@media (max-width: 1200px) {
+  .site-header .style-switch:not(li) { display: flex !important; }
+  .test-badge { font-size: .7rem; padding: .55rem .65rem; box-shadow: 0 6px 20px rgba(0,0,0,.25); }
 }
