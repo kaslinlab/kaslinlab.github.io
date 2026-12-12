@@ -1,0 +1,84 @@
+/* Style preview: alternative looks with the same content.
+   Chosen with the Style menu in the header (or ?style=institute|classic|dark in the URL).
+   Once a style is picked, the others and this menu can be removed. */
+
+/* ---------- Institute: white, clean, square, one green accent ---------- */
+[data-theme="institute"] {
+  --deep: #f2f5f4; --deep-2: #e3e9e7; --on-deep: #17201f; --on-deep-soft: #4b5a58;
+  --birch: #ffffff; --birch-2: #e3e8e7; --ink: #17201f; --ink-soft: #4b5a58;
+  --lingon: #00785a; --lingon-ink: #006048; --cloud: #00785a; --water: #f2f5f4;
+  --display: "Hanken Grotesk", system-ui, sans-serif;
+}
+[data-theme="institute"] .site-header { background: #fff; border-bottom: 1px solid var(--birch-2); }
+[data-theme="institute"] .nav a[aria-current="page"] { background: none; color: var(--lingon); box-shadow: inset 0 -3px 0 var(--lingon); border-radius: 0; }
+[data-theme="institute"] .nav a:hover { background: var(--deep); }
+[data-theme="institute"] .nav a.nav-join { border-radius: 4px; }
+[data-theme="institute"] .nav a.nav-join[aria-current="page"] { background: var(--lingon); color: #fff; box-shadow: none; }
+[data-theme="institute"] .lang, [data-theme="institute"] .style-switch select { border-color: #c9d2d0; }
+[data-theme="institute"] .lang button[aria-pressed="true"] { background: var(--lingon); color: #fff; }
+[data-theme="institute"] .hero::after, [data-theme="institute"] .masthead::after { display: none; }
+[data-theme="institute"] .hero, [data-theme="institute"] .masthead { border-bottom: 1px solid var(--birch-2); }
+[data-theme="institute"] h1, [data-theme="institute"] h2, [data-theme="institute"] h3 { font-weight: 600; letter-spacing: -0.015em; }
+[data-theme="institute"] .hero h1, [data-theme="institute"] .masthead h1 { font-weight: 600; letter-spacing: -0.025em; }
+[data-theme="institute"] .btn, [data-theme="institute"] .chip, [data-theme="institute"] .lang, [data-theme="institute"] .lang button { border-radius: 4px; }
+[data-theme="institute"] .btn-light { background: var(--lingon); color: #fff; }
+[data-theme="institute"] .masthead .cut, [data-theme="institute"] .theme .dot, [data-theme="institute"] .theme-block svg { filter: none; }
+[data-theme="institute"] .map, [data-theme="institute"] .follow-box { border-radius: 4px; }
+[data-theme="institute"] .site-footer { background: #17201f; }
+[data-theme="institute"] .style-switch select, [data-theme="institute"] .lang button { color: var(--ink); }
+
+/* ---------- Classic: cream paper, serif headings, navy and burgundy ---------- */
+[data-theme="classic"] {
+  --deep: #1d2b45; --deep-2: #2a3a5a; --on-deep: #f7f3ea; --on-deep-soft: #c9cfdb;
+  --birch: #faf7f0; --birch-2: #e7e1d3; --ink: #1f2430; --ink-soft: #4e5463;
+  --lingon: #8c1d3c; --lingon-ink: #74162f; --cloud: #d8b45a; --water: #f1ebdd;
+  --display: "Iowan Old Style", "Palatino Linotype", Palatino, Charter, Georgia, serif;
+}
+[data-theme="classic"] h1, [data-theme="classic"] h2, [data-theme="classic"] h3 { font-weight: 600; letter-spacing: -0.01em; }
+[data-theme="classic"] .hero h1, [data-theme="classic"] .masthead h1 { font-weight: 600; letter-spacing: -0.02em; line-height: 1.02; }
+[data-theme="classic"] .hero h1 span { font-style: italic; font-weight: 500; }
+[data-theme="classic"] .hero::after, [data-theme="classic"] .masthead::after { height: 6px; -webkit-mask: none; mask: none; background: var(--cloud); bottom: 0; }
+[data-theme="classic"] .btn, [data-theme="classic"] .chip { border-radius: 2px; }
+[data-theme="classic"] .lang button[aria-pressed="true"] { background: var(--cloud); }
+[data-theme="classic"] .site-footer { background: #151f33; }
+
+/* ---------- Dark: microscope room, GFP green on near-black ---------- */
+[data-theme="dark"] {
+  color-scheme: dark;
+  --deep: #0d1620; --deep-2: #18242f; --on-deep: #e8eef2; --on-deep-soft: #9fb0bd;
+  --birch: #111a23; --birch-2: #24313d; --ink: #e8eef2; --ink-soft: #a9b8c3;
+  --lingon: #ff5c7a; --lingon-ink: #ff7d95; --cloud: #9be36d; --water: #16212c; --lake-ink: #7fb6e6;
+}
+[data-theme="dark"] .hero, [data-theme="dark"] .masthead, [data-theme="dark"] .site-header { background: #070d13; }
+[data-theme="dark"] .hero::after, [data-theme="dark"] .masthead::after { background: var(--birch); }
+[data-theme="dark"] .btn-primary, [data-theme="dark"] .section-lingon, [data-theme="dark"] .nav a.nav-join { background: #c42f4e; color: #fff; }
+[data-theme="dark"] .btn-ink, [data-theme="dark"] .btn-light { background: #e8eef2; color: #0d1620; }
+[data-theme="dark"] .section-cloud, [data-theme="dark"] .aside-box { background: #1b2a1a; color: var(--ink); }
+[data-theme="dark"] .aside-box .funding li a, [data-theme="dark"] .section-cloud .funding li a { color: var(--cloud); }
+[data-theme="dark"] .aside-box .funding li span, [data-theme="dark"] .section-cloud .funding li span { color: var(--ink-soft); }
+[data-theme="dark"] .follow-box { background: var(--deep-2); }
+[data-theme="dark"] .follow-box code { color: var(--cloud); }
+[data-theme="dark"] .site-footer { background: #070d13; }
+[data-theme="dark"] .placeholder-note { color: #0d1620; }
+[data-theme="dark"] input, [data-theme="dark"] select, [data-theme="dark"] textarea { background-color: var(--deep-2); color: var(--ink); }
+
+/* ---------- the Style menu ---------- */
+.style-switch { order: 3; flex: none; position: relative; list-style: none; }
+.style-switch select { appearance: none; -webkit-appearance: none; font: 600 .78rem/1 var(--body); color: var(--on-deep); background-color: transparent;
+  border: 1px solid var(--on-deep-soft); border-radius: 999px; padding: .55rem 1.9rem .55rem .9rem; min-height: 2.1rem; cursor: pointer;
+  background-image: linear-gradient(45deg, transparent 50%, currentColor 50%), linear-gradient(135deg, currentColor 50%, transparent 50%);
+  background-position: calc(100% - 15px) 52%, calc(100% - 10px) 52%; background-size: 5px 5px; background-repeat: no-repeat; }
+.style-switch select option { color: #10202f; background: #fff; }
+.nav .style-switch { display: none; }
+@media (max-width: 860px) {
+  .site-header .wrap > .style-switch { display: none; }
+  .nav .style-switch { display: block; padding: .6rem 1rem; }
+  .nav .style-switch select { font-size: 1rem; min-height: 2.75rem; }
+}
+[data-theme="dark"] .nav a[aria-current="page"] { background: #e8eef2; color: #0d1620; }
+[data-theme="dark"] svg[data-shape="neuron"] path:first-child { fill: #e8eef2; }
+[data-theme="institute"] .role-tab, [data-theme="dark"] .role-tab { border-color: var(--ink); color: var(--ink); }
+[data-theme="institute"] .role-tab[aria-selected="true"] { background: var(--lingon); border-color: var(--lingon); color: #fff; }
+[data-theme="dark"] .role-tab[aria-selected="true"] { background: var(--ink); color: #0d1620; }
+[data-theme="institute"] .section-cloud, [data-theme="institute"] .aside-box { background: var(--deep); }
+[data-theme="classic"] .role-tab[aria-selected="true"] { color: var(--on-deep); }

@@ -327,7 +327,12 @@ window.I18N_DICT = {
   "Short research stays or traineeships for PhD students at European universities, funded through your home university.": "Lyhyitä tutkimusjaksoja tai harjoitteluja eurooppalaisten yliopistojen väitöskirjatutkijoille, rahoitus kotiyliopistosi kautta.",
   "Erasmus+ research stay or traineeship": "Erasmus+-tutkimusjakso tai -harjoittelu",
   "Erasmus+ staff mobility": "Erasmus+-henkilöstöliikkuvuus",
-  "Short teaching or training visits between European universities, a simple way to start working together.": "Lyhyitä opetus- tai koulutusvierailuja eurooppalaisten yliopistojen välillä, helppo tapa aloittaa yhteistyö."
+  "Short teaching or training visits between European universities, a simple way to start working together.": "Lyhyitä opetus- tai koulutusvierailuja eurooppalaisten yliopistojen välillä, helppo tapa aloittaa yhteistyö.",
+  "Style": "Tyyli",
+  "Style: Paper": "Tyyli: Paperi",
+  "Style: Institute": "Tyyli: Instituutti",
+  "Style: Classic": "Tyyli: Klassinen",
+  "Style: Dark": "Tyyli: Tumma"
  },
  "sv": {
   "Skip to content": "Hoppa till innehållet",
@@ -653,6 +658,11 @@ window.I18N_DICT = {
   "Short research stays or traineeships for PhD students at European universities, funded through your home university.": "Korta forskningsvistelser eller praktik för doktorander vid europeiska universitet, finansierade via ditt hemuniversitet.",
   "Erasmus+ research stay or traineeship": "Erasmus+-forskningsvistelse eller praktik",
   "Erasmus+ staff mobility": "Erasmus+ personalrörlighet",
-  "Short teaching or training visits between European universities, a simple way to start working together.": "Korta undervisnings- eller utbildningsbesök mellan europeiska universitet, ett enkelt sätt att börja samarbeta."
+  "Short teaching or training visits between European universities, a simple way to start working together.": "Korta undervisnings- eller utbildningsbesök mellan europeiska universitet, ett enkelt sätt att börja samarbeta.",
+  "Style": "Stil",
+  "Style: Paper": "Stil: Papper",
+  "Style: Institute": "Stil: Institut",
+  "Style: Classic": "Stil: Klassisk",
+  "Style: Dark": "Stil: Mörk"
  }
 };

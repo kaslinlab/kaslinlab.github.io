@@ -19,7 +19,24 @@
   const failed = (el, what) => { if (el) el.innerHTML = `<p class="empty">Could not load ${what}. If you opened the file directly, run a local web server (see README).</p>`; };
 
   /* ---------- shared chrome ---------- */
+  function styleSwitch() {
+    const root = document.documentElement;
+    const sels = $$("[data-style-select]");
+    sels.forEach((sel) => {
+      sel.value = root.dataset.theme || "paper";
+      sel.addEventListener("change", () => {
+        const v = sel.value;
+        if (v === "paper") root.removeAttribute("data-theme"); else root.dataset.theme = v;
+        try { localStorage.setItem("kaslinlab-style", v); } catch (e) { /* private mode */ }
+        const u = new URL(location.href);
+        if (v === "paper") u.searchParams.delete("style"); else u.searchParams.set("style", v);
+        history.replaceState(history.state, "", u);
+        sels.forEach((o) => (o.value = v));
+      });
+    });
+  }
   function chrome() {
+    styleSwitch();
     const btn = $(".nav-toggle"), nav = $("#site-nav");
     btn?.addEventListener("click", () => {
       const open = nav.classList.toggle("open");
@@ -234,6 +251,8 @@
 
   /* region shapes reused as theme marks (same paths as the home-page brain) */
   const SHAPES = {
+    brain: ["4 12 198 92", "M9,64 A13,9 0 1,1 35,64 A13,9 0 1,1 9,64Z M26,60 A26,23 0 1,1 78,60 A26,23 0 1,1 26,60Z M65,48 A33,31 0 1,1 131,48 A33,31 0 1,1 65,48Z M121,44 A19,21 0 1,1 159,44 A19,21 0 1,1 121,44Z M75,84 A21,14 0 1,1 117,84 A21,14 0 1,1 75,84Z M126,52 C150,50 176,54 196,62 C199,66 199,72 195,75 C172,80 148,80 126,78 Z"],
+    neuron: ["0 2 202 134", "M38,70 A26,24 0 1,1 90,70 A26,24 0 1,1 38,70Z M50,56 L12,22 L22,12 L62,50 Z M44,64 L4,58 L4,74 L44,80 Z M50,84 L14,116 L24,126 L62,92 Z M62,50 L56,8 L70,6 L76,50 Z M72,90 L84,130 L70,133 L60,92 Z M84,62 L174,56 L175,70 L84,80 Z M166,58 L190,36 L199,45 L176,66 Z M168,62 L198,62 L198,74 L170,72 Z M166,66 L188,94 L178,101 L160,72 Z"],
     telencephalon: ["86 132 170 170", "M96,214 C92,160 140,136 190,142 C236,148 252,196 246,236 C238,280 180,298 134,284 C108,274 98,246 96,214Z"],
     tectum: ["212 70 250 200", "M222,178 C226,100 318,66 392,92 C440,110 456,160 444,202 C428,246 340,262 276,250 C240,242 220,214 222,178Z"],
     cerebellum: ["390 60 145 160", "M400,112 C418,70 486,64 512,104 C534,140 520,190 480,204 C450,214 418,200 408,176 C400,158 396,132 400,112Z"],
@@ -242,7 +261,9 @@
     shark: ["0 20 640 210", "M20,120 C60,96 140,84 240,86 L300,30 C310,26 318,30 318,40 L310,88 C380,92 450,100 520,112 L600,60 C610,56 616,62 612,72 L580,130 L612,190 C616,200 608,204 600,200 L520,150 C450,160 380,166 320,168 L330,200 C332,210 324,214 316,208 L280,170 C200,170 100,160 50,146 C30,140 16,130 20,120Z M200,160 C220,200 250,220 280,226 C276,206 268,186 258,168Z"],
     fish: ["30 60 920 370", "M40,250 C52,180 140,128 290,118 C450,108 600,140 720,196 C750,208 776,218 800,226 L800,274 C776,282 750,292 720,304 C600,356 450,384 290,376 C140,368 52,320 40,250Z M792,232 C830,200 880,150 940,118 C922,180 914,224 930,250 C914,276 922,320 942,384 C884,352 830,304 792,270Z M520,128 C548,80 620,66 668,74 C656,104 662,140 672,166 C620,150 566,136 520,128Z M520,368 C560,410 630,424 690,418 C672,390 664,360 666,330 C618,350 566,362 520,368Z"],
   };
-  const regionShape = (r, fill, cls) => {
+  const THEME_ICON = { telencephalon: "brain", tectum: "neuron" }; // theme icons; the home-page fish keeps the anatomical regions
+  const regionShape = (region, fill, cls) => {
+    const r = THEME_ICON[region] || region;
     const s = SHAPES[r] || SHAPES.fish;
     const grad = r === "shark" || r === "spinalcord" || !SHAPES[r] ? "g-shade" : "g-blob";
     return `<svg class="${cls}" data-shape="${SHAPES[r] ? r : "fish"}" viewBox="${s[0]}" aria-hidden="true"><path d="${s[1]}" fill="${fill}"/><path d="${s[1]}" fill="url(#${grad})"/></svg>`;

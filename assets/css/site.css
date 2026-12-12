@@ -553,3 +553,4 @@ p { margin: 0 0 1em; text-wrap: pretty; }
   .masthead svg.cut[viewBox^="86"], .masthead svg.cut[viewBox^="212"] { width: min(28vw, 7rem); }
 }
 @media (min-width: 801px) { .theme-block > div:first-child { position: sticky; top: 2rem; align-self: start; } }
+@media (max-width: 480px) { .hero h1 { font-size: min(var(--step-4), 11.2vw); } }
