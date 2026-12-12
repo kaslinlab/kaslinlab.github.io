@@ -23,7 +23,7 @@
     const root = document.documentElement;
     const sels = $$("[data-style-select]");
     sels.forEach((sel) => {
-      sel.value = root.dataset.theme || "paper";
+      sel.value = root.dataset.style || root.dataset.theme || "paper";
       sel.addEventListener("change", () => {
         const v = sel.value;
         try { localStorage.setItem("kaslinlab-style", v); } catch (e) { /* private mode */ }

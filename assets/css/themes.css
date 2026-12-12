@@ -433,3 +433,36 @@
 :is([data-theme="institute"], [data-theme="portal"]) .composer { border-radius: 2px; }
 [data-theme="institute"] .preview { border: 1px solid var(--birch-2); border-radius: 2px; }
 [data-theme="portal"] .preview { border: 1px solid var(--birch-2); background: #f9f9f9; border-radius: 3px; }
+
+/* =====================================================================
+   ATLAS: the Institute look with the zebrafish map drawn as a line atlas
+   in the banner (data-style="atlas" on top of data-theme="institute").
+   ===================================================================== */
+[data-style="atlas"] .hero .brainmap { display: block !important; }
+@media (min-width: 901px) { [data-style="atlas"] .hero .wrap { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); } }
+[data-style="atlas"] .hero::before { background:
+    radial-gradient(rgba(255,255,255,.12) 1.3px, transparent 1.6px) 0 0 / 20px 20px,
+    linear-gradient(105deg, #00573f 0%, #00573f 35%, #00785a 75%, #148a6a 100%); }
+[data-style="atlas"] .brainmap svg * { vector-effect: non-scaling-stroke; }
+[data-style="atlas"] .brainmap svg path, [data-style="atlas"] .brainmap svg ellipse, [data-style="atlas"] .brainmap svg circle:not(.cell) {
+  fill: none !important; stroke: rgba(255,255,255,.78); stroke-width: 1.6px; filter: none !important; }
+[data-style="atlas"] .brainmap svg rect { display: none; }
+[data-style="atlas"] .brainmap .fish g[clip-path] path { stroke: rgba(255,255,255,.16); stroke-width: 1px; }
+[data-style="atlas"] .brainmap .fish > ellipse:first-of-type { fill: rgba(0, 40, 28, .35) !important; stroke: none; }
+[data-style="atlas"] .brainmap .region-shark path { stroke: rgba(255,255,255,.4); stroke-dasharray: 5 6; }
+[data-style="atlas"] .brainmap .layer-brain path, [data-style="atlas"] .brainmap .layer-brain ellipse { stroke: #bdf0d9; stroke-width: 1.8px; fill: rgba(189,240,217,.08) !important; }
+[data-style="atlas"] .brainmap .region path { transition: fill .3s ease; }
+[data-style="atlas"] .brainmap .region:hover path, [data-style="atlas"] .brainmap .region.is-active path, [data-style="atlas"] .brainmap .region:focus-visible path { fill: rgba(189,240,217,.38) !important; stroke: #fff; stroke-width: 2.4px; }
+[data-style="atlas"] .brainmap .region-shark:hover path, [data-style="atlas"] .brainmap .region-shark.is-active path { fill: rgba(255,255,255,.12) !important; stroke-dasharray: none; }
+[data-style="atlas"] .brainmap .region-spine path:last-child { stroke: #bdf0d9; stroke-width: 3px; }
+[data-style="atlas"] .brainmap .region-spine path:first-child { stroke: transparent; stroke-width: 30px; }
+[data-style="atlas"] .brainmap .region-spine:hover path:last-child, [data-style="atlas"] .brainmap .region-spine.is-active path:last-child { stroke: #fff; stroke-width: 5px; }
+[data-style="atlas"] .brainmap .regions.has-active .region:not(.is-active) { filter: none; opacity: .6; }
+[data-style="atlas"] .brainmap .cell { fill: #e9ffb0; }
+[data-style="atlas"] .brainmap .label { fill: #fff; }
+[data-style="atlas"] .brainmap .leader { stroke: rgba(255,255,255,.6); }
+[data-style="atlas"] .region-card { border-top-color: rgba(255,255,255,.3); }
+[data-style="atlas"] .region-card h2 { color: #fff; }
+[data-style="atlas"] .region-card p, [data-style="atlas"] .brain-hint { color: rgba(255,255,255,.88); }
+[data-style="atlas"] .region-card a { color: #bdf0d9; }
+[data-style="atlas"] .region-card .swatch { background: #bdf0d9 !important; border-radius: 2px; }

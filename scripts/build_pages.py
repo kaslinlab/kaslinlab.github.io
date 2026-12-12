@@ -117,7 +117,7 @@ def page(fname, title, desc, body, page_id, scripts=("app.js",)):
         f'<li><a href="{h}"{" class=\"nav-join\"" if h == "join.html" else ""}{" aria-current=\"page\"" if h == fname else ""}>{t}</a></li>'
         for h, t in NAV)
     full_title = "Kaslin Lab · University of Turku" if fname == "index.html" else f"{title} · Kaslin Lab"
-    js = "".join(f'<script src="assets/js/{s}?v=202612121152" defer></script>' for s in ("config.js", "i18n.js", "themes.js") + tuple(scripts))
+    js = "".join(f'<script src="assets/js/{s}?v=202612121156" defer></script>' for s in ("config.js", "i18n.js", "themes.js") + tuple(scripts))
     url = SITE if fname == "index.html" else SITE + fname
     ld = JSONLD if fname == "index.html" else ""
     return f'''<!DOCTYPE html>
@@ -142,9 +142,9 @@ def page(fname, title, desc, body, page_id, scripts=("app.js",)):
 <meta name="theme-color" content="#0f2e4d">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/familjengrotesk-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/site.css?v=202612121152">
-<link rel="stylesheet" href="assets/css/themes.css?v=202612121152">
-<script>(function(d){{d.classList.add("js");try{{var st=new URLSearchParams(location.search).get("style")||localStorage.getItem("kaslinlab-style");if(st==="institute"||st==="portal")d.dataset.theme=st;}}catch(e){{}}try{{var l=new URLSearchParams(location.search).get("lang")||localStorage.getItem("kaslinlab-lang");if(l==="fi"||l==="sv"){{d.classList.add("i18n-wait");setTimeout(function(){{d.classList.remove("i18n-wait")}},1500)}}}}catch(e){{}}}})(document.documentElement)</script>
+<link rel="stylesheet" href="assets/css/site.css?v=202612121156">
+<link rel="stylesheet" href="assets/css/themes.css?v=202612121156">
+<script>(function(d){{d.classList.add("js");try{{var st=new URLSearchParams(location.search).get("style")||localStorage.getItem("kaslinlab-style");if(st==="institute"||st==="portal")d.dataset.theme=st;if(st==="atlas"){{d.dataset.theme="institute";d.dataset.style="atlas"}}}}catch(e){{}}try{{var l=new URLSearchParams(location.search).get("lang")||localStorage.getItem("kaslinlab-lang");if(l==="fi"||l==="sv"){{d.classList.add("i18n-wait");setTimeout(function(){{d.classList.remove("i18n-wait")}},1500)}}}}catch(e){{}}}})(document.documentElement)</script>
 {js}
 {ld}
 </head>
@@ -154,10 +154,10 @@ def page(fname, title, desc, body, page_id, scripts=("app.js",)):
 <header class="site-header">
   <div class="wrap">
     <a class="brand" href="index.html">{LOGO}<span>Kaslin Lab<small>University of Turku</small></span></a>
-    <div class="style-switch"><select aria-label="Style" data-style-select><option value="paper">Style: Paper</option><option value="institute">Style: Institute</option><option value="portal">Style: Portal</option></select></div>
+    <div class="style-switch"><select aria-label="Style" data-style-select><option value="paper">Style: Paper</option><option value="institute">Style: Institute</option><option value="atlas">Style: Atlas</option><option value="portal">Style: Portal</option></select></div>
     <div class="lang" role="group" aria-label="Language" translate="no"><button type="button" data-lang="en" lang="en" title="English">EN</button><button type="button" data-lang="fi" lang="fi" title="Suomi">FI</button><button type="button" data-lang="sv" lang="sv" title="Svenska">SV</button></div>
     <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav"><span class="visually-hidden">Menu</span>{ICON["menu"]}</button>
-    <nav class="nav" id="site-nav" aria-label="Main"><ul>{nav}<li class="style-switch"><select aria-label="Style" data-style-select><option value="paper">Style: Paper</option><option value="institute">Style: Institute</option><option value="portal">Style: Portal</option></select></li></ul></nav>
+    <nav class="nav" id="site-nav" aria-label="Main"><ul>{nav}<li class="style-switch"><select aria-label="Style" data-style-select><option value="paper">Style: Paper</option><option value="institute">Style: Institute</option><option value="atlas">Style: Atlas</option><option value="portal">Style: Portal</option></select></li></ul></nav>
   </div>
 </header>
 <main id="main">
