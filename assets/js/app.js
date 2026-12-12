@@ -261,6 +261,10 @@
     fish: ["30 60 920 370", "M40,250 C52,180 140,128 290,118 C450,108 600,140 720,196 C750,208 776,218 800,226 L800,274 C776,282 750,292 720,304 C600,356 450,384 290,376 C140,368 52,320 40,250Z M792,232 C830,200 880,150 940,118 C922,180 914,224 930,250 C914,276 922,320 942,384 C884,352 830,304 792,270Z M520,128 C548,80 620,66 668,74 C656,104 662,140 672,166 C620,150 566,136 520,128Z M520,368 C560,410 630,424 690,418 C672,390 664,360 666,330 C618,350 566,362 520,368Z"],
   };
   const THEME_ICON = { telencephalon: "brain", tectum: "neuron" }; // theme icons; the home-page fish keeps the anatomical regions
+  const themedSrc = (src) => { // placeholder images follow the chosen style
+    const th = document.documentElement.dataset.theme;
+    return th === "institute" || th === "portal" ? String(src).replace(/placeholder-(\d)\.svg$/, `placeholder-${th}-$1.svg`) : src;
+  };
   const LINE = {
     brain: '<ellipse cx="6.2" cy="13.2" rx="3.6" ry="3.2"/><circle cx="12.6" cy="10.6" r="4.1"/><path d="M16.4 9c2.2-.6 4.1.6 4.1 2.6s-1.9 3-4.3 2.3"/><path d="M8.6 16.4c1.6 1.9 4.6 2.2 6.9 1.3h5"/><path d="M11 9.2c.9-.9 2.3-1 3.3-.3"/>',
     neuron: '<circle cx="9" cy="10" r="3.2"/><path d="M11.4 12.2 20 19.5m0 0 1.6-.3m-1.6.3.2 1.6M7.2 7.4 4.6 3.6m0 0-1.4.6m1.4-.6.1-1.5M6.4 12.3 3 14.6M10.2 6.9l.9-3.6"/><path d="M14.6 15.2l1.4-.6m.8 2.4.3-1.5"/>',
@@ -312,7 +316,7 @@
       const p = await load("projects");
       pr.innerHTML = p.projects.map((x) => `
         <article class="project">
-          <figure>${x.image ? `<img src="${esc(x.image)}" alt="${x.placeholder ? "" : esc(x.title)}" loading="lazy">` : ""}</figure>
+          <figure>${x.image ? `<img src="${esc(themedSrc(x.image))}" alt="${x.placeholder ? "" : esc(x.title)}" loading="lazy">` : ""}</figure>
           <h3>${esc(x.title)}</h3>
           <p>${esc(x.summary)}</p>
           ${x.people ? `<p class="project-people">${esc(x.people)}</p>` : ""}
@@ -457,14 +461,14 @@
     try { imgs = (await load("gallery")).images; } catch (e) { return failed(host, "the gallery"); }
     host.innerHTML = imgs.map((im, i) => `
       <button type="button" data-i="${i}" aria-label="Open image: ${esc(im.caption)}">
-        <img src="${esc(im.src)}" width="${im.w || ""}" height="${im.h || ""}" alt="" loading="lazy">
+        <img src="${esc(themedSrc(im.src))}" width="${im.w || ""}" height="${im.h || ""}" alt="" loading="lazy">
         <span class="cap">${esc(im.caption)}</span>
       </button>`).join("") || `<p class="empty">Images coming soon.</p>`;
     let cur = 0;
     const show = (i) => {
       cur = (i + imgs.length) % imgs.length;
       const im = imgs[cur];
-      $("[data-lb-img]").src = im.src; $("[data-lb-img]").alt = im.caption;
+      $("[data-lb-img]").src = themedSrc(im.src); $("[data-lb-img]").alt = im.caption;
       $("[data-lb-cap]").textContent = im.caption;
       $("[data-lb-credit]").textContent = im.credit ? `Image: ${im.credit}` : "";
     };

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#f1f1f1"/>
+<g stroke="#e1e2e4" stroke-width="2"><path d="M100 0V800" /><path d="M200 0V800" /><path d="M300 0V800" /><path d="M400 0V800" /><path d="M500 0V800" /><path d="M600 0V800" /><path d="M700 0V800" /><path d="M800 0V800" /><path d="M900 0V800" /><path d="M1000 0V800" /><path d="M1100 0V800" /><path d="M0 100H1200" /><path d="M0 200H1200" /><path d="M0 300H1200" /><path d="M0 400H1200" /><path d="M0 500H1200" /><path d="M0 600H1200" /><path d="M0 700H1200" /></g>
+<rect x="3" y="3" width="1194" height="794" fill="none" stroke="#d6d7d9" stroke-width="6"/>
+<rect x="480" y="280" width="240" height="240" rx="10" fill="#205493"/>
+<g transform="translate(528.0 328.0) scale(6.000)" fill="none" stroke="#ffffff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21h14M8.5 21v-2.5h7.5"/><path d="M14.5 18.5a5.5 5.5 0 0 0-2.2-9.6"/><path d="m8.8 2.8 3.4 1.4-3 7.3-3.4-1.4z"/><path d="M6.2 13.4l2.6 1.1M3.5 17h6"/></g>
+<rect x="0" y="0" width="1200" height="64" fill="#112e51"/>
+<text x="130" y="43" font-family="Source Sans 3, Helvetica, Arial, sans-serif" font-size="30" font-weight="600" fill="#ffffff">Figure 5</text>
+<text x="130" y="764" font-family="Source Sans 3, Helvetica, Arial, sans-serif" font-size="30" fill="#5b616b">Placeholder image</text>
+</svg>
